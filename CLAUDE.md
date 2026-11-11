@@ -42,9 +42,9 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
   Roadmap → "Partially built".
 - No relational database: static JSON + MDX; Upstash Redis only for build
   tracking.
-- `main` matches `origin/main` at `8846396e` (the 10-31 syncs). The 11-03
-  talent sync is uncommitted on `main`
-  (`03-Handoffs/talents/2026-11-03-talentsforever-data-sync.md`).
+- `main` matches `origin/main` at `ae5b036b`: the 11-03 talent sync
+  (`ab9ea775`) and the arrow-rendering fix (`ae5b036b`), pushed 2026-11-03
+  (`03-Handoffs/2026-11-03-commit-and-push.md`).
 
 ## Standing rules
 - **No runtime-variable or full-file disk reads in server code.** Never read

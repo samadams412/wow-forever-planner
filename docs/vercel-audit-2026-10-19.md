@@ -16,8 +16,8 @@ Commands used (CLI 62.4.0, authenticated by the CLI's stored login because
 |---|---|
 | H1 tracking no-op | **Resolved.** `11f60aab` accepts `KV_REST_API_*`. Verified live: the event landed in Redis and the cron returned `ok`. Test data was cleaned up. |
 | M2 planner renders per request | **Resolved.** `d786051f` reads `?order=` client-side, and `/planner` plus the class pages are prerendered. Pushed 2026-10-19. Junk class slugs return 404 (`37dc3388`). |
-| OAI-SearchBot volume | **Deliberately deferred** (2026-10-19) until the usage re-check below. |
-| Savings from these changes | **Re-check scheduled for 2026-10-21 or later.** The baseline is below. |
+| OAI-SearchBot volume | **Re-checked 2026-10-22: 139/day (was 7.7k), with no change on our side.** Leave it allowed; see the re-check below. |
+| Savings from these changes | **Re-checked 2026-10-22** (table below). ISR Reads/Writes and Fast Origin Transfer still need the Usage dashboard. |
 | Firewall rate limit on `/api/builds/track` (carried over from CLAUDE.md) | **Resolved.** Live rule, 30 POST/60s/IP, then 429. Tested live: 30 passed, then 429. |
 | L1 crawler on item pages | **Mitigated.** `bc43b5da` robots.txt blocks `?from=` variants, catalog filter URLs, build URLs, MJ12bot and Amazonbot. The item route itself is unchanged (see below). |
 | M1, M3, L2–L7 | Still open. |
@@ -66,7 +66,7 @@ Plus):
     `dynamicParams = false` (`/planner/og/` is a sibling static segment, so the
     move needs care). Not done.
 
-### Usage re-check (scheduled, not yet measured)
+### Usage re-check (measured 2026-10-22)
 
 The planner, robots.txt and firewall changes were pushed 2026-10-19
 (`11f60aab..ffaa7ac9`, production deploy started about 23:20 UTC).
@@ -78,16 +78,83 @@ Baseline, captured 2026-10-19. The window is the 24h of `vercel firewall
 traffic list`, 2026-10-18 23:00 to 2026-10-20 00:00 UTC (the CLI's own label;
 the run happened about 23:00 UTC on 10-19):
 
-| Measure | Baseline (2026-10-19) | After (re-check date) | Delta |
+"After" window: `vercel firewall traffic list` run 2026-10-22 about 20:00 UTC,
+labelled 2026-10-21 20:00 to 2026-10-22 21:00 UTC (25 hourly points, the last
+one partial).
+
+| Measure | Baseline (2026-10-19) | After (2026-10-22) | Delta |
 |---|---|---|---|
-| Allowed requests / 24h | 27.4k | not measured yet | not measured yet |
-| Denied (DDoS mitigation) / 24h | 393 | not measured yet | not measured yet |
-| OAI-SearchBot | 7.7k | not measured yet | not measured yet |
-| Amazonbot (now robots-blocked) | 3.2k | not measured yet | not measured yet |
-| MJ12bot (now robots-blocked) | 1.8k | not measured yet | not measured yet |
-| Googlebot | 1.3k | not measured yet | not measured yet |
-| `/reference/items` (top path) | 1.3k | not measured yet | not measured yet |
-| `vercel metrics vercel.request.count --since 1d` | 28,421 (2026-10-18 22:00 to 10-19 23:00 UTC) | not measured yet | not measured yet |
+| Allowed requests / 24h | 27.4k | 22.2k | −5.2k (−19%) |
+| Denied (DDoS mitigation) / 24h | 393 | 120 | −273 (−69%) |
+| OAI-SearchBot | 7.7k | 139 | −98% |
+| Amazonbot (now robots-blocked) | 3.2k | 0 (no traffic in window) | −100% |
+| MJ12bot (now robots-blocked) | 1.8k | 10 (7 of them `/robots.txt`) | −99% |
+| Googlebot | 1.3k | 80 (26 of them `/robots.txt`) | −94% |
+| `/reference/items` (top path) | 1.3k | 516 (now #4; #1 is the analytics beacon, 1.1k) | −60% |
+| `vercel metrics vercel.request.count --since 1d` | 28,421 (2026-10-18 22:00 to 10-19 23:00 UTC) | 22,294 (2026-10-21 20:00 to 10-22 21:00 UTC) | −6.1k (−22%) |
+| CDN requests, daily avg (usage API, see below) | 34,284/day (Oct 13–19) | 25,041/day (Oct 20–21) | −27% |
+| Function invocations, daily avg (usage API) | 5,635/day (Oct 13–19) | 5,764/day (Oct 20–21) | +2% (no saving) |
+| Cache misses, daily avg (usage API) | 14,105/day (Oct 13–19) | 12,431/day (Oct 20–21) | −12% |
+| CDN Requests (Usage dashboard total) | not captured | 1.1M | over the 1M limit |
+| ISR Reads (Usage dashboard total) | not captured | 1.5M | over the 1M limit |
+| ISR Writes (Usage dashboard total) | not captured | 325K | over the 200K limit |
+| Fast Origin Transfer (Usage dashboard total) | not captured | 14.84 GB | over the 10 GB limit |
+
+**Usage dashboard, pasted by the owner 2026-10-22** (Hobby, presumably the
+default "Last 30 days"; the paste had no period and no "of N" limits, so the
+limits below are Vercel's published Hobby amounts):
+
+| Meter | Used | Hobby limit | Status |
+|---|---|---|---|
+| CDN Requests | 1.1M | 1M | over (~110%) |
+| ISR Reads | 1.5M | 1M | over (~150%) |
+| ISR Writes | 325K | 200K | over (~163%) |
+| Fast Origin Transfer | 14.84 GB | 10 GB | over (~148%) |
+| Function Invocations | 263K | 1M | under |
+| Fast Data Transfer | 11.82 GB | 100 GB | under |
+| Fluid Active CPU | 2h 7m | 4h | under |
+| Fluid Provisioned Memory | 5.3 GB-Hrs | 360 GB-Hrs | under |
+| Image Optimization: transformations / cache reads / cache writes | 2K / 15K / 5.6K | 5K / 300K / 100K | under |
+| Web Analytics Events | 16K | 50K | under |
+
+These are rolling totals, about 27 of whose 30 days predate the 2026-10-19
+deploy, so they can't show its effect yet. The daily ISR Writes and Fast
+Origin Transfer charts (Oct 13–22) would; they weren't captured. What the
+usage API shows since the deploy: CDN requests −27%/day, cache misses −12%/day,
+function invocations unchanged.
+
+New since the baseline (not in the 10-19 top lists):
+- `seranking-backlinks` (SE Ranking's backlink crawler, Hetzner
+  176.9.19.245): 1.6k, almost all `/items/<id>` in one burst around 22:00
+  UTC. Not blocked by robots.txt.
+- `amzn-searchbot` (Amazon's search crawler, separate from the blocked
+  Amazonbot): 1.4k, spread through the day over blog, raid comp and item pages.
+- Two Verizon IPs (1.5k and 1.1k) and one Netia IP (1.8k in a single hour):
+  page-view beacons, `/_next/image` and `/`, which looks like ordinary
+  browsing sessions, not crawlers.
+
+**Where the numbers come from (2026-10-22):**
+- **CDN requests** come from `vercel api "/v2/usage?teamId=<team>&type=requests&from=<ISO>&to=<ISO>"`
+  (ISO dates with milliseconds, e.g. `2026-09-22T00:00:00.000Z`). It
+  returns daily `request_hit_count`, `request_miss_count`, bandwidth and
+  function invocations per team (sams-blog is 0%). It has no ISR or Fast
+  Origin Transfer fields, and its counts run slightly above the firewall's.
+- **Rolling 30 days** (2026-09-23 to 2026-10-22, the last day partial):
+  965,117 requests against the 1M CDN Requests limit. Oct 1–22: 831,045. The
+  early-October spike days (45–69k/day, Oct 3–9) age out of the window by
+  about Nov 8. At the current ~25k/day, the window settles near 750k.
+- **ISR and Fast Origin Transfer:** `vercel metrics` for
+  `vercel.isr_operation.read_units` / `write_units` and
+  `vercel.function_invocation.fot_total_bytes` (and even
+  `function_invocation.count`) returns "Observability Plus is required" at
+  both 1d and 1h on Hobby. `vercel usage` returns "Billing cost data is
+  unavailable" (a Hobby team has no subscription). Those three only exist on
+  the Usage dashboard.
+- **Inference, not a measurement:** function invocations didn't fall
+  (5.6k → 5.8k/day). Invocations are server renders, and server renders are
+  what spend ISR Writes and Fast Origin Transfer, so those two probably
+  haven't dropped much. Crawlers on `/items/<id>` (SE Ranking now) remain
+  the likely driver (L1).
 
 How to re-check:
 1. `vercel firewall traffic list`: the totals, Verified Bots and Top Request
