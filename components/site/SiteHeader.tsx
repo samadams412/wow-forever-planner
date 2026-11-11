@@ -52,8 +52,9 @@ export default function SiteHeader() {
   // close it outright instead of only ever relying on hover-out.
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
+  // z-30: the nav dropdowns must cover page-level sticky bars (raid comp specs bar is z-20).
   return (
-    <header className="relative border-b border-border bg-surface">
+    <header className="relative z-30 border-b border-border bg-surface">
       <div className="relative mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <Link
           href="/"
