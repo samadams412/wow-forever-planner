@@ -32,12 +32,13 @@
      "requiredLevel": 37,
      "tooltip": [
       "Binds when picked up",
+      "Unique",
       "Shoulder\tCloth",
       "46 Armor",
       "+13 Intellect",
       "Requires Level 37",
-      "Equip: +22 Healing",
       "Equip: +7 Spell Damage",
+      "Equip: Increases damage and healing done by magical spells and effects by up to 9.",
       "Sell Price: 46s 30c"
      ],
      "tooltipSynthesized": false,
@@ -69,11 +70,13 @@
      "requiredLevel": 37,
      "tooltip": [
       "Binds when picked up",
+      "Unique",
       "Wrist\tLeather",
       "55 Armor",
       "+6 Stamina",
       "Requires Level 37",
       "Equip: +20 Attack Power",
+      "Equip: +14 Attack Power.",
       "Sell Price: 38s 89c"
      ],
      "tooltipSynthesized": false,
@@ -105,6 +108,7 @@
      "requiredLevel": 37,
      "tooltip": [
       "Binds when picked up",
+      "Unique",
       "Feet\tMail",
       "180 Armor",
       "+14 Stamina",
@@ -155,6 +159,7 @@
       "+7 Stamina",
       "Requires Level 39",
       "Equip: +32 Attack Power",
+      "Equip: +32 Attack Power.",
       "Sell Price: 54s 1c"
      ],
      "tooltipSynthesized": false,
@@ -274,8 +279,8 @@
       "Two-Hand\tMace",
       "105 - 159 Damage\tSpeed 3.40",
       "(38.8 damage per second)",
-      "+8 Strength",
       "+14 Stamina",
+      "+8 Strength",
       "+16 Intellect",
       "Requires Level 39",
       "Sell Price: 2g 25s 4c"
@@ -400,8 +405,7 @@
       "+8 Spirit",
       "+7 Stamina",
       "Requires Level 39",
-      "Equip: +94 Healing",
-      "Equip: +31 Spell Damage",
+      "Equip: Increases healing done by spells and effects by up to 15.",
       "Sell Price: 1g 80s 3c"
      ],
      "tooltipSynthesized": false,
@@ -1228,13 +1232,22 @@
       "75 - 113 Damage\tSpeed 2.70",
       "(34.8 damage per second)",
       "+8 Stamina",
+      "Requires Level 34",
+      "Equip: +38 Attack Power",
+      "Sell Price: 1g 53s 16c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when equipped",
+      "Two-Hand\tPolearm",
+      "75 - 113 Damage\tSpeed 2.70",
+      "(34.8 damage per second)",
+      "+8 Stamina",
       "+19 Strength",
       "Requires Level 34",
       "Sell Price: 1g 50s 74c"
      ],
-     "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -1259,6 +1272,7 @@
       "Requires Level 32",
       "Equip: +3 Spell Penetration",
       "Equip: +51 Arcane Spell Damage",
+      "Equip: Increases damage done by Arcane spells and effects by up to 14.",
       "Sell Price: 1g 31s 31c"
      ],
      "tooltipSynthesized": false,
@@ -1635,11 +1649,19 @@
       "(30.0 damage per second)",
       "+9 Stamina",
       "+4 Spirit",
-      "Sell Price: 1g 87s 14c"
+      "Sell Price: 1g 80s 3c"
      ],
      "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "classicTooltip": [
+      "Binds when picked up",
+      "One-Hand\tSword",
+      "46 - 86 Damage\tSpeed 2.20",
+      "(30.0 damage per second)",
+      "+9 Stamina",
+      "+4 Spirit",
+      "Sell Price: 1g 87s 14c"
+     ],
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -1662,11 +1684,19 @@
       "(38.8 damage per second)",
       "+20 Strength",
       "+10 Stamina",
-      "Sell Price: 2g 34s 76c"
+      "Sell Price: 2g 25s 4c"
      ],
      "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "classicTooltip": [
+      "Binds when picked up",
+      "Two-Hand\tAxe",
+      "105 - 159 Damage\tSpeed 3.40",
+      "(38.8 damage per second)",
+      "+20 Strength",
+      "+10 Stamina",
+      "Sell Price: 2g 34s 76c"
+     ],
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -1687,12 +1717,19 @@
       "One-Hand\tDagger",
       "31 - 58 Damage\tSpeed 1.50",
       "(29.7 damage per second)",
+      "Chance on hit: Sends a shadowy bolt at the enemy causing 77 Shadow damage.",
+      "Sell Price: 1g 80s 3c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "One-Hand\tDagger",
+      "31 - 58 Damage\tSpeed 1.50",
+      "(29.7 damage per second)",
       "Chance on hit: Sends a shadowy bolt at the enemy causing 30 Shadow damage.",
       "Sell Price: 1g 75s 22c"
      ],
-     "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -1711,13 +1748,19 @@
      "tooltip": [
       "Binds when picked up",
       "Held In Off-hand",
+      "+10 Intellect",
+      "Equip: +6 Spell Damage",
+      "Sell Price: 72s 1c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
       "+11 Spirit",
       "+6 Intellect",
       "Sell Price: 81s 42c"
      ],
-     "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -2024,6 +2067,7 @@
       "Held In Off-hand",
       "Equip: +9 Spell Power",
       "Equip: +3 Mana Regeneration",
+      "Equip: Increases damage and healing done by magical spells and effects by up to 11.",
       "Sell Price: 52s 93c"
      ],
      "tooltipSynthesized": false,
@@ -2127,11 +2171,20 @@
       "+9 Strength",
       "+4 Stamina",
       "+3 Agility",
-      "Sell Price: 1g 82s 55c"
+      "Sell Price: 1g 80s 3c"
      ],
      "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "classicTooltip": [
+      "Binds when picked up",
+      "One-Hand\tSword",
+      "39 - 74 Damage\tSpeed 1.90",
+      "(29.7 damage per second)",
+      "+9 Strength",
+      "+4 Stamina",
+      "+3 Agility",
+      "Sell Price: 1g 82s 55c"
+     ],
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -2150,13 +2203,21 @@
      "tooltip": [
       "Binds when picked up",
       "Held In Off-hand",
+      "+8 Intellect",
+      "+5 Stamina",
+      "Equip: +18 Healing",
+      "Equip: +6 Spell Damage",
+      "Sell Price: 72s 1c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
       "+12 Intellect",
       "+5 Stamina",
       "Sell Price: 48s 85c"
      ],
-     "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,
@@ -2176,12 +2237,18 @@
       "Binds when picked up",
       "Neck",
       "+12 Stamina",
+      "Equip: +8 Block Value",
+      "Sell Price: 72s 1c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+12 Stamina",
       "+5 Spirit",
       "Sell Price: 83s 77c"
      ],
-     "tooltipSynthesized": false,
-     "classicTooltip": null,
-     "status": "missing",
+     "status": "changed",
      "dropChance": null,
      "dropChanceUnder": false,
      "unknown": false,

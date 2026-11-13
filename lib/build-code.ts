@@ -24,7 +24,7 @@ function orderedTalents(classData: ClassTalentData) {
 // (pre-versioning) code -- no new characters needed in the format, just
 // one more segment, so codes stay plain base36+"-" and drop safely into
 // any URL segment or the OG image route's path with no escaping questions.
-const CURRENT_VERSION = 9;
+const CURRENT_VERSION = 10;
 
 // One base36 digit per talent (max rank is well under 36), trees separated by "-".
 export function encodeBuild(classData: ClassTalentData, ranks: RankState): string {
@@ -60,23 +60,30 @@ export function decodeBuild(classData: ClassTalentData, code: string): RankState
       // an older snapshot of the same tree (V2 Paladin, V6 Mage Frost) wins.
       // Every version below 9 predates the 2026-11-03 reshape (V8_TREE_ORDER);
       // likewise older snapshots of Warrior Fury and Shaman Elemental win.
+      // Every version below 10 predates the 2026-11-11 reshape (V9_TREE_ORDER);
+      // older snapshots of Warrior Fury and Rogue Combat/Subtlety win.
       const orders = mergeOrders(
-        V8_TREE_ORDER,
-        version < 8
+        V9_TREE_ORDER,
+        version < 9
           ? mergeOrders(
-              V7_TREE_ORDER,
-              version < 7
+              V8_TREE_ORDER,
+              version < 8
                 ? mergeOrders(
-                    V6_TREE_ORDER,
-                    version < 3
-                      ? mergeOrders(V5_TREE_ORDER, V2_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
-                      : version < 4
-                        ? mergeOrders(V5_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
-                        : version < 5
-                          ? mergeOrders(V5_TREE_ORDER, V4_TREE_ORDER)
-                          : version < 6
-                            ? V5_TREE_ORDER
-                            : {}
+                    V7_TREE_ORDER,
+                    version < 7
+                      ? mergeOrders(
+                          V6_TREE_ORDER,
+                          version < 3
+                            ? mergeOrders(V5_TREE_ORDER, V2_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
+                            : version < 4
+                              ? mergeOrders(V5_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
+                              : version < 5
+                                ? mergeOrders(V5_TREE_ORDER, V4_TREE_ORDER)
+                                : version < 6
+                                  ? V5_TREE_ORDER
+                                  : {}
+                        )
+                      : {}
                   )
                 : {}
             )
@@ -299,6 +306,8 @@ const LEGACY_ID_TRANSLATION: Record<string, string | null> = {
   combat_improved_eviscerate: "combat_coup_de_grace",
   combat_improved_sinister_strike: "combat_efficient_strikes",
   elemental_elemental_mastery: "elemental_lightning_mastery",
+  // Removed 2026-11-11, server hotfixes of 3-10 Nov (see V9_TREE_ORDER below).
+  fury_raging_blows: null,
 };
 
 // Keys above are class-agnostic, but a removed id can still be live in
@@ -1047,6 +1056,87 @@ const V8_TREE_ORDER: Record<string, Record<string, string[]>> = {
   },
 };
 
+// --- v9 tree shape (2026-11-03 .. 2026-11-11) ---------------------------------
+//
+// The 2026-11-11 sync (hotfixes of 3-10 Nov, launch build 70790 to 70888)
+// removed Raging Blows from Warrior Fury and moved Reckless Swings, Flurry and
+// Improved Whirlwind to new columns; Rogue Combat (Aggression, Weapon
+// Expertise, Dual Wield Specialization) and Subtlety (Camouflage, Dirty
+// Deeds, Dirty Tricks, Improved Ambush, Ghostly Strike, Elusiveness) swapped
+// columns, which reorders those trees.
+//
+// V9_TREE_ORDER freezes those trees' tier/col-sorted id order as it stood at
+// CURRENT_VERSION 9 (generated from the talent files at commit ae5b036b).
+// Never edit after the fact, same rule as the other frozen orders above.
+const V9_TREE_ORDER: Record<string, Record<string, string[]>> = {
+  warrior: {
+    Fury: [
+      "fury_booming_voice",
+      "fury_cruelty",
+      "fury_lingering_rage",
+      "fury_unbridled_wrath",
+      "fury_furious_precision",
+      "fury_piercing_howl",
+      "fury_blood_craze",
+      "fury_enrage",
+      "fury_dual_wield_specialization",
+      "fury_raging_blows",
+      "fury_reckless_swings",
+      "fury_improved_execute",
+      "fury_improved_berserker_rage",
+      "fury_death_wish",
+      "fury_gore_drinker",
+      "fury_improved_intercept",
+      "fury_flurry",
+      "fury_improved_whirlwind",
+      "fury_bloodthirst",
+    ],
+  },
+  rogue: {
+    Combat: [
+      "combat_coup_de_grace",
+      "combat_efficient_strikes",
+      "combat_lightning_reflexes",
+      "combat_puncturing_wounds",
+      "combat_deflection",
+      "combat_precision",
+      "combat_improved_sprint",
+      "combat_endurance",
+      "combat_riposte",
+      "combat_composure",
+      "combat_improved_kick",
+      "combat_flawless_execution",
+      "combat_aggression",
+      "combat_weapon_expertise",
+      "combat_blade_flurry",
+      "combat_hack_and_slash",
+      "combat_dual_wield_specialization",
+      "combat_flash_of_steel",
+      "combat_adrenaline_rush",
+    ],
+    Subtlety: [
+      "subtlety_setup",
+      "subtlety_master_of_deception",
+      "subtlety_opportunity",
+      "subtlety_camouflage",
+      "subtlety_dirty_deeds",
+      "subtlety_dirty_tricks",
+      "subtlety_improved_ambush",
+      "subtlety_initiative",
+      "subtlety_premeditation",
+      "subtlety_serrated_blades",
+      "subtlety_ghostly_strike",
+      "subtlety_elusiveness",
+      "subtlety_quick_getaway",
+      "subtlety_heightened_senses",
+      "subtlety_preparation",
+      "subtlety_hemorrhage",
+      "subtlety_boot_knife",
+      "subtlety_death_mark",
+    ],
+  },
+};
+
 type FrozenOrders = Record<string, Record<string, string[]>>;
 function mergeOrders(...orders: FrozenOrders[]): FrozenOrders {
   const out: FrozenOrders = {};
@@ -1102,7 +1192,8 @@ function decodeLegacyBuild(classData: ClassTalentData, treeCodes: string[]): Ran
       V5_TREE_ORDER[classData.class]?.[tree.name] ??
       V6_TREE_ORDER[classData.class]?.[tree.name] ??
       V7_TREE_ORDER[classData.class]?.[tree.name] ??
-      V8_TREE_ORDER[classData.class]?.[tree.name];
+      V8_TREE_ORDER[classData.class]?.[tree.name] ??
+      V9_TREE_ORDER[classData.class]?.[tree.name];
     const order = legacyOrder ?? orderedTalents(classData)[i].map((t) => t.id);
     const treeCode = treeCodes[i] ?? "";
     order.forEach((oldId, j) => {

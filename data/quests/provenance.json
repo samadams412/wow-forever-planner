@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-01T00:22:04.032Z",
+ "generatedAt": "2026-11-11T22:04:36.916Z",
  "precedence": {
   "name": [
    "foreverchanges",
@@ -77,8 +77,8 @@
  },
  "fields": {
   "name": {
-   "fromPrimary": 5183,
-   "fromFallback": 27,
+   "fromPrimary": 5704,
+   "fromFallback": 25,
    "fromNone": 0,
    "conflicts": 18,
    "examples": [
@@ -140,9 +140,9 @@
    ]
   },
   "level": {
-   "fromPrimary": 5019,
-   "fromFallback": 7,
-   "fromNone": 184,
+   "fromPrimary": 5537,
+   "fromFallback": 5,
+   "fromNone": 187,
    "conflicts": 3,
    "examples": [
     {
@@ -181,9 +181,9 @@
    ]
   },
   "requiredLevel": {
-   "fromPrimary": 5178,
-   "fromFallback": 21,
-   "fromNone": 11,
+   "fromPrimary": 5698,
+   "fromFallback": 19,
+   "fromNone": 12,
    "conflicts": 1,
    "examples": [
     {
@@ -200,10 +200,10 @@
    ]
   },
   "side": {
-   "fromPrimary": 5183,
-   "fromFallback": 27,
+   "fromPrimary": 5704,
+   "fromFallback": 25,
    "fromNone": 0,
-   "conflicts": 23,
+   "conflicts": 9,
    "examples": [
     {
      "id": 6606,
@@ -239,40 +239,40 @@
      }
     },
     {
-     "id": 94004,
+     "id": 94229,
      "winner": {
       "source": "foreverchanges",
       "value": "Both"
      },
      "rival": {
       "source": "list",
-      "value": "Alliance"
+      "value": "Horde"
      }
     },
     {
-     "id": 94212,
+     "id": 94231,
      "winner": {
       "source": "foreverchanges",
-      "value": "Horde"
+      "value": "Both"
      },
      "rival": {
       "source": "list",
-      "value": "Both"
+      "value": "Horde"
      }
     }
    ]
   },
   "typeTag": {
-   "fromPrimary": 1187,
-   "fromFallback": 2,
-   "fromNone": 4021,
+   "fromPrimary": 1289,
+   "fromFallback": 0,
+   "fromNone": 4440,
    "conflicts": 0,
    "examples": []
   },
   "xp": {
-   "fromPrimary": 3894,
+   "fromPrimary": 4146,
    "fromFallback": 357,
-   "fromNone": 959,
+   "fromNone": 1226,
    "conflicts": 104,
    "examples": [
     {
@@ -333,17 +333,17 @@
    ]
   },
   "money": {
-   "fromPrimary": 1151,
+   "fromPrimary": 1297,
    "fromFallback": 0,
-   "fromNone": 4059,
+   "fromNone": 4432,
    "conflicts": 0,
    "examples": []
   },
   "rewards": {
-   "fromPrimary": 2046,
-   "fromFallback": 33,
-   "fromNone": 3131,
-   "conflicts": 90,
+   "fromPrimary": 2234,
+   "fromFallback": 32,
+   "fromNone": 3463,
+   "conflicts": 97,
    "examples": [
     {
      "id": 31,
@@ -374,16 +374,16 @@
   },
   "reputation": {
    "fromPrimary": 475,
-   "fromFallback": 2570,
-   "fromNone": 2165,
+   "fromFallback": 2723,
+   "fromNone": 2531,
    "conflicts": 0,
    "examples": []
   },
   "narrative.details": {
-   "fromPrimary": 4528,
+   "fromPrimary": 5038,
    "fromFallback": 2,
-   "fromNone": 680,
-   "conflicts": 105,
+   "fromNone": 689,
+   "conflicts": 138,
    "examples": [
     {
      "id": 23,
@@ -443,9 +443,9 @@
    ]
   },
   "narrative.objectives": {
-   "fromPrimary": 4523,
+   "fromPrimary": 5035,
    "fromFallback": 0,
-   "fromNone": 687,
+   "fromNone": 694,
    "conflicts": 244,
    "examples": [
     {
@@ -506,9 +506,9 @@
    ]
   },
   "narrative.offerRewardText": {
-   "fromPrimary": 4676,
-   "fromFallback": 53,
-   "fromNone": 481,
+   "fromPrimary": 4776,
+   "fromFallback": 39,
+   "fromNone": 914,
    "conflicts": 130,
    "examples": [
     {
@@ -569,10 +569,10 @@
    ]
   },
   "narrative.requestItemsText": {
-   "fromPrimary": 3506,
-   "fromFallback": 58,
-   "fromNone": 1646,
-   "conflicts": 86,
+   "fromPrimary": 3572,
+   "fromFallback": 44,
+   "fromNone": 2113,
+   "conflicts": 89,
    "examples": [
     {
      "id": 269,
@@ -634,14 +634,14 @@
   "narrative.endText": {
    "fromPrimary": 206,
    "fromFallback": 0,
-   "fromNone": 5004,
+   "fromNone": 5523,
    "conflicts": 0,
    "examples": []
   },
   "startNpc": {
-   "fromPrimary": 4590,
-   "fromFallback": 29,
-   "fromNone": 591,
+   "fromPrimary": 4806,
+   "fromFallback": 27,
+   "fromNone": 896,
    "conflicts": 244,
    "examples": [
     {
@@ -702,9 +702,9 @@
    ]
   },
   "endNpc": {
-   "fromPrimary": 4838,
+   "fromPrimary": 5045,
    "fromFallback": 0,
-   "fromNone": 372,
+   "fromNone": 684,
    "conflicts": 8,
    "examples": [
     {
@@ -765,30 +765,30 @@
    ]
   },
   "mapPoints": {
-   "fromPrimary": 4403,
-   "fromFallback": 285,
-   "fromNone": 522,
+   "fromPrimary": 4619,
+   "fromFallback": 302,
+   "fromNone": 808,
    "conflicts": 0,
    "examples": []
   },
   "chain": {
-   "fromPrimary": 3471,
+   "fromPrimary": 3638,
    "fromFallback": 1,
-   "fromNone": 1738,
+   "fromNone": 2090,
    "conflicts": 0,
    "examples": []
   },
   "mentionedItems": {
-   "fromPrimary": 500,
+   "fromPrimary": 501,
    "fromFallback": 0,
-   "fromNone": 4710,
+   "fromNone": 5228,
    "conflicts": 0,
    "examples": []
   },
   "requirements": {
-   "fromPrimary": 5183,
+   "fromPrimary": 5704,
    "fromFallback": 1,
-   "fromNone": 26,
+   "fromNone": 24,
    "conflicts": 2,
    "examples": [
     {

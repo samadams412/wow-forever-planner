@@ -44,7 +44,9 @@ const RAW_DIR = path.join(__dirname, "..", "data", "sources", "foreverchanges", 
 // 2026-10-02 (levels 40-60 new zones, "Not open in the beta yet") -- skip
 // fetching these by default; re-run with an explicit --slugs= once beta
 // reaches them.
-const NOT_OPEN_YET = new Set(["alcaz-prison", "blackmaw-hold", "kroldok-stronghold", "shapers-terrace", "drowned-city"]);
+// fc slugs (compared against DUNGEON_SOURCE_MAP[id].fc). 2026-11-11: these two
+// pages still have no #loot chapter; the other three launch dungeons parse.
+const NOT_OPEN_YET = new Set(["kroldok-stronghold", "the-drowned-city"]);
 
 const DELAY_MS = 1500;
 

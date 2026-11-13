@@ -12,9 +12,543 @@
  "confidence": null,
  "authorNotes": null,
  "backgroundImage": "https://foreverchanges.pro/wow-ui/dungeons/art-the-drowned-city.webp",
- "bossLootSource": null,
- "bosses": [],
- "questSource": null,
- "quests": [],
+ "bossLootSource": "foreverchanges",
+ "bosses": [
+  {
+   "name": "Zul'Alai",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Var'Taka",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Captain Dreadrise",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Deathless Guardians",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Primeval Elemental",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Min'loth the Serpent",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  }
+ ],
+ "questSource": "foreverchanges",
+ "quests": [
+  {
+   "id": "quest-95789",
+   "faction": "Both",
+   "name": "Shady Saltseers",
+   "level": 40,
+   "minLevel": 34,
+   "text": "Collect 10 Voodoo Infused Artifacts from Saltseer pirates in the Drowned City.",
+   "giver": {
+    "name": "Krazek",
+    "location": "Krazek, Stranglethorn Vale",
+    "mapRef": {
+     "name": "Krazek",
+     "href": "/map/eastern-kingdoms#pin=Krazek"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Voodoo-Infused Artifact ×10",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/270333/voodoo-infused-artifact",
+       "name": "Voodoo-Infused Artifact",
+       "qty": "×10",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "10,450 XP in WoW Forever",
+   "money": "1g",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Rusted Troll War Belt",
+     "slot": "Waist",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 279882,
+     "icon": "inv_belt_09",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Waist\tMail",
+      "147 Armor",
+      "+6 Stamina",
+      "+12 Intellect",
+      "Equip: +18 Attack Power",
+      "Sell Price: 46s 30c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Saltseer's Helm",
+     "slot": "Head",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279930,
+     "icon": "inv_helmet_15",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Head\tLeather",
+      "103 Armor",
+      "+18 Intellect",
+      "+7 Spirit",
+      "Equip: +12 Spell Power",
+      "Sell Price: 58s 3c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95791",
+   "faction": "Both",
+   "name": "The Saltseer Captain",
+   "level": 40,
+   "minLevel": 34,
+   "text": "Slay 3 Saltseer Coroners and Captain Dreadrise in the Drowned City.",
+   "giver": {
+    "name": "Krazek",
+    "location": "Krazek, Stranglethorn Vale",
+    "mapRef": {
+     "name": "Krazek",
+     "href": "/map/eastern-kingdoms#pin=Krazek"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Slay",
+     "value": "Captain Dreadrise, Saltseer Coroner ×3",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "10,450 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Mutinous Cuffs",
+     "slot": "Wrist",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279883,
+     "icon": "inv_bracer_07",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Wrist\tCloth",
+      "27 Armor",
+      "+9 Stamina",
+      "+8 Intellect",
+      "Sell Price: 30s 87c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "South Seas Shroud",
+     "slot": "Back",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279884,
+     "icon": "inv_misc_cape_02",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Back\tCloth",
+      "30 Armor",
+      "+9 Stamina",
+      "+3 Spirit",
+      "Equip: +4 Defense Rating",
+      "Sell Price: 46s 30c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95788",
+   "faction": "Alliance",
+   "name": "Magics of the Drowned City",
+   "level": 40,
+   "minLevel": 30,
+   "text": "Collect 5 I'lalai Fetishes from trolls in the Drowned City.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "I'lalai Fetish ×5",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/270343/ilalai-fetish",
+       "name": "I'lalai Fetish",
+       "qty": "×5",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "8,450 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95787",
+   "faction": "Alliance",
+   "name": "Take Two With Water",
+   "level": 40,
+   "minLevel": 30,
+   "text": "Use the hide and charcoal to create rubbings of the tablets found in the Drowned City.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "The First Tablet of I'lalaiThe Second Tablet of I'lalaiThe Third Tablet of I'lalaiThe Fourth Tablet of I'lalai",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/270308/the-first-tablet-of-ilalai",
+       "name": "The First Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270309/the-second-tablet-of-ilalai",
+       "name": "The Second Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270310/the-third-tablet-of-ilalai",
+       "name": "The Third Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270311/the-fourth-tablet-of-ilalai",
+       "name": "The Fourth Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "8,450 XP in WoW Forever",
+   "money": "1g 50s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-97130",
+   "faction": "Alliance",
+   "name": "Ancient Gurubashi Secrets",
+   "level": 40,
+   "minLevel": 34,
+   "text": "Recover an Ancient Gurubashi Idol from the Drowned City.",
+   "giver": {
+    "name": "Archmage Timear",
+    "location": "Archmage Timear, Alterac Mountains",
+    "mapRef": {
+     "name": "Archmage Timear",
+     "href": "/map/eastern-kingdoms#pin=Archmage%20Timear"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Ancient Gurubashi Idol",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/276894/ancient-gurubashi-idol",
+       "name": "Ancient Gurubashi Idol",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "10,450 XP in WoW Forever",
+   "money": "50s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95776",
+   "faction": "Horde",
+   "name": "The Only Good Brinescale...",
+   "level": 38,
+   "minLevel": 30,
+   "text": "Slay Var'Taka in the Drowned City.",
+   "giver": {
+    "name": "Commander Aggro'gosh",
+    "location": "Commander Aggro'gosh, Stranglethorn Vale",
+    "mapRef": {
+     "name": "Commander Aggro'gosh",
+     "href": "/map/eastern-kingdoms#pin=Commander%20Aggro&#x27;gosh"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Slay",
+     "value": "Var'Taka",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "9,500 XP in WoW Forever",
+   "money": "1g 30s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Tidesoaked Leggings",
+     "slot": "Legs",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279888,
+     "icon": "inv_pants_13",
+     "quality": 2,
+     "itemLevel": 40,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Legs\tLeather",
+      "96 Armor",
+      "+8 Stamina",
+      "+5 Strength",
+      "+7 Spirit",
+      "Equip: +14 Attack Power Vs Undead",
+      "Sell Price: 53s 7c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Naga Priestess's Mantle",
+     "slot": "Shoulder",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279889,
+     "icon": "inv_shoulder_18",
+     "quality": 2,
+     "itemLevel": 40,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tCloth",
+      "40 Armor",
+      "+8 Stamina",
+      "+6 Spirit",
+      "Equip: +10 Healing",
+      "Equip: +3 Spell Damage",
+      "Sell Price: 31s 96c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96774",
+   "faction": "Horde",
+   "name": "Ancient Gurubashi Idol",
+   "level": 40,
+   "minLevel": 30,
+   "text": "Recover an Ancient Gurubashi Idol from the Drowned City.",
+   "giver": {
+    "name": "Mazu'kon",
+    "location": "Mazu'kon, Mulgore",
+    "mapRef": {
+     "name": "Mazu'kon",
+     "href": "/map/kalimdor#pin=Mazu&#x27;kon"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Ancient Gurubashi Idol",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/276894/ancient-gurubashi-idol",
+       "name": "Ancient Gurubashi Idol",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "8,800 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95775",
+   "faction": "Horde",
+   "name": "The Drowned City",
+   "level": 40,
+   "minLevel": 30,
+   "text": "Use the hide and charcoal to create rubbings of the tablets found in the Drowned City.",
+   "giver": {
+    "name": "Kin'weelay",
+    "location": "Kin'weelay, Stranglethorn Vale",
+    "mapRef": {
+     "name": "Kin'weelay",
+     "href": "/map/eastern-kingdoms#pin=Kin&#x27;weelay"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "The First Tablet of I'lalaiThe Second Tablet of I'lalaiThe Third Tablet of I'lalaiThe Fourth Tablet of I'lalai",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/270308/the-first-tablet-of-ilalai",
+       "name": "The First Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270309/the-second-tablet-of-ilalai",
+       "name": "The Second Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270310/the-third-tablet-of-ilalai",
+       "name": "The Third Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/270311/the-fourth-tablet-of-ilalai",
+       "name": "The Fourth Tablet of I'lalai",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "8,450 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  }
+ ],
  "pinMap": null
 }

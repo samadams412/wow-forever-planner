@@ -118,7 +118,7 @@
   "_excludeEnchants": [
     {
       "enchantId": 273618,
-      "reason": "2H Weapon - Lesser Strength: its formula (249513) has no known source in our data, and foreverchanges marks it not known."
+      "reason": "2H Weapon - Lesser Strength: its formula (249513) drops only from Hatecrest Sorceress in Feralas (foreverchanges sources.json since build 70888), a level 40-50 zone, out of reach for a level-30 plan. Dropping this exclude switches 17 two-hand preset sides to it (checked 2026-11-11)."
     },
     {
       "enchantId": 273617,

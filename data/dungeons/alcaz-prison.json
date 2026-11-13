@@ -12,9 +12,594 @@
  "confidence": null,
  "authorNotes": null,
  "backgroundImage": "https://foreverchanges.pro/wow-ui/dungeons/art-alcaz-prison.webp",
- "bossLootSource": null,
- "bosses": [],
- "questSource": null,
- "quests": [],
+ "bossLootSource": "foreverchanges",
+ "bosses": [
+  {
+   "name": "Overseer Wrex",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Tidemistress Ca'zass",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Katerina the Cleaner",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "The Questioner",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Blazeroar",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  }
+ ],
+ "questSource": "foreverchanges",
+ "quests": [
+  {
+   "id": "quest-96337",
+   "faction": "Both",
+   "name": "More Valuable Than Gold",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Use the note provided by Mason Connery to find his hidden treasure.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [],
+   "experience": "11,550 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96335",
+   "faction": "Both",
+   "name": "The Man in the Iron Chains",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Ornate Shackle Key",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/274029/ornate-shackle-key",
+       "name": "Ornate Shackle Key",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "2,850 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96772",
+   "faction": "Alliance",
+   "name": "The Dragon's Journal",
+   "level": 53,
+   "minLevel": 46,
+   "text": "Recover Zarla's Journal from the depths of Alcaz Prison.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Zarla's Journal",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/276890/zarlas-journal",
+       "name": "Zarla's Journal",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "14,400 XP in WoW Forever",
+   "money": "80s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96381",
+   "faction": "Alliance",
+   "name": "A Bit of Wet Work",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Enter the Alcaz Prison and slay 15  Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Ca'zass's Head",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/273883/cazasss-head",
+       "name": "Ca'zass's Head",
+       "qty": null,
+       "source": null
+      }
+     ]
+    },
+    {
+     "label": "Slay",
+     "value": "Strashaz Soldier ×15, Strashaz Enchantress ×8",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "11,550 XP in WoW Forever",
+   "money": "80s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Theramore Defender's Gauntlets",
+     "slot": "Hands",
+     "type": "Plate",
+     "itemClass": 4,
+     "itemId": 279825,
+     "icon": "inv_gauntlets_03",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Hands\tPlate",
+      "328 Armor",
+      "+9 Stamina",
+      "+8 Intellect",
+      "+6 Strength",
+      "Equip: +7 Critical Strike Rating",
+      "Sell Price: 1g 13s 95c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Marshdweller's Pants",
+     "slot": "Legs",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279826,
+     "icon": "inv_pants_10",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Legs\tCloth",
+      "62 Armor",
+      "+13 Stamina",
+      "+10 Spirit",
+      "+8 Intellect",
+      "Equip: +11 Spell Power",
+      "Sell Price: 1g 20s 66c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Naga Scale Spaulders",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 279829,
+     "icon": "inv_shoulder_07",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "223 Armor",
+      "+14 Stamina",
+      "+3 Spirit",
+      "Equip: +8 Hit Rating",
+      "Sell Price: 1g 37s 92c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96377",
+   "faction": "Alliance",
+   "name": "State Secrets",
+   "level": 53,
+   "minLevel": 48,
+   "text": null,
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Document Box",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/274041/document-box",
+       "name": "Document Box",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "6,550 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96332",
+   "faction": "Horde",
+   "name": "A Little Payback",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sergeant Ulka.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Ca'zass's Head",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/273883/cazasss-head",
+       "name": "Ca'zass's Head",
+       "qty": null,
+       "source": null
+      }
+     ]
+    },
+    {
+     "label": "Slay",
+     "value": "Strashaz Soldier ×15, Strashaz Enchantress ×8",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "9,700 XP in WoW Forever",
+   "money": "80s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Kor'kron Battle Gauntlets",
+     "slot": "Hands",
+     "type": "Plate",
+     "itemClass": 4,
+     "itemId": 279824,
+     "icon": "inv_gauntlets_03",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Hands\tPlate",
+      "328 Armor",
+      "+9 Stamina",
+      "+8 Intellect",
+      "+6 Strength",
+      "Equip: +7 Critical Strike Rating",
+      "Sell Price: 1g 13s 55c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Marshdweller's Pants",
+     "slot": "Legs",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279826,
+     "icon": "inv_pants_10",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Legs\tCloth",
+      "62 Armor",
+      "+13 Stamina",
+      "+10 Spirit",
+      "+8 Intellect",
+      "Equip: +11 Spell Power",
+      "Sell Price: 1g 20s 66c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Naga Scale Spaulders",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 279829,
+     "icon": "inv_shoulder_07",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "223 Armor",
+      "+14 Stamina",
+      "+3 Spirit",
+      "Equip: +8 Hit Rating",
+      "Sell Price: 1g 37s 92c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96334",
+   "faction": "Horde",
+   "name": "Blood Red Bandanas",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Blood Red Bandana ×8",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/274028/blood-red-bandana",
+       "name": "Blood Red Bandana",
+       "qty": "×8",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "9,700 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Bloodsplattered Bandana",
+     "slot": "Head",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279448,
+     "icon": "inv_misc_bandana_03",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Head\tLeather",
+      "117 Armor",
+      "+17 Stamina",
+      "Equip: +14 Critical Strike Rating",
+      "Sell Price: 1g 22s 63c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Makeshift Belt",
+     "slot": "Waist",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279473,
+     "icon": "inv_misc_clothscrap_02",
+     "quality": 2,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Waist\tCloth",
+      "40 Armor",
+      "+12 Intellect",
+      "+10 Spirit",
+      "Equip: +6 Spell Power",
+      "Sell Price: 61s 73c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95483",
+   "faction": "Horde",
+   "name": "Thrall Needs to Know",
+   "level": 53,
+   "minLevel": 48,
+   "text": "Bring word of Varian Wrynn's fate to Thrall in Orgrimmar.",
+   "giver": null,
+   "prereq": "Step 3 of a chain that starts with The Honor of the Kor'kron",
+   "objectives": [],
+   "experience": "2,400 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Fatebound Buckler",
+     "slot": "Shield",
+     "type": "Shield",
+     "itemClass": 4,
+     "itemId": 279831,
+     "icon": "inv_shield_02",
+     "quality": 3,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Off Hand\tShield",
+      "1898 Armor",
+      "34 Block",
+      "+9 Stamina",
+      "+8 Strength",
+      "+5 Agility",
+      "Equip: +12 Block Value",
+      "Sell Price: 2g 36s 13c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Courier's Clasp",
+     "slot": "Neck",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 279833,
+     "icon": "inv_jewelry_necklace_15",
+     "quality": 3,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+7 Spirit",
+      "+10 Intellect",
+      "Equip: +10 Spell Damage Vs Humanoids",
+      "Equip: +8 Spell Power",
+      "Sell Price: 1g 48s 69c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Dustwallow Dirk",
+     "slot": "One-Hand",
+     "type": "Dagger",
+     "itemClass": 2,
+     "itemId": 279474,
+     "icon": "inv_sword_13",
+     "quality": 3,
+     "itemLevel": 55,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tDagger",
+      "43 - 81 Damage\tSpeed 1.70",
+      "(36.5 damage per second)",
+      "+10 Stamina",
+      "+6 Agility",
+      "Sell Price: 3g 71s 80c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  }
+ ],
  "pinMap": null
 }

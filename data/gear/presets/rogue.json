@@ -4,7 +4,7 @@
  "generatedBy": "scripts/build-gear-presets.js",
  "confidence": "estimated",
  "disclaimer": "These sets are generated from stat weights plus a few hand corrections: a starting point, not a definitive best-in-slot list. Build your own and share it.",
- "candidates": 12475,
+ "candidates": 12599,
  "variants": [
   {
    "key": "pve",
@@ -16,7 +16,7 @@
     "a": {
      "items": {
       "head": 15339,
-      "neck": 19537,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 13108,
       "chest": 7374,
@@ -62,7 +62,7 @@
     "h": {
      "items": {
       "head": 15339,
-      "neck": 19537,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 13108,
       "chest": 7374,
@@ -176,6 +176,10 @@
     "neck": {
      "a": [
       {
+       "itemId": 286984,
+       "score": 10.5
+      },
+      {
        "itemId": 19537,
        "score": 8.5
       },
@@ -196,15 +200,14 @@
       {
        "itemId": 7731,
        "score": 7.9
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12727,
-       "score": 7.5
       }
      ],
      "h": [
       {
+       "itemId": 286984,
+       "score": 10.5
+      },
+      {
        "itemId": 19537,
        "score": 8.5
       },
@@ -225,11 +228,6 @@
       {
        "itemId": 7731,
        "score": 7.9
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12727,
-       "score": 7.5
       }
      ]
     },
@@ -238,6 +236,10 @@
       {
        "itemId": 2278,
        "score": 13.5
+      },
+      {
+       "itemId": 279879,
+       "score": 12.2
       },
       {
        "itemId": 15357,
@@ -256,11 +258,6 @@
       {
        "itemId": 15357,
        "suffixId": 12728,
-       "score": 10
-      },
-      {
-       "itemId": 15357,
-       "suffixId": 12733,
        "score": 10
       }
      ],
@@ -633,8 +630,8 @@
        "score": 14
       },
       {
-       "itemId": 15456,
-       "score": 13.5
+       "itemId": 270057,
+       "score": 13.6
       }
      ],
      "h": [
@@ -856,15 +853,15 @@
        "score": 93.6
       },
       {
+       "itemId": 286996,
+       "score": 90.2
+      },
+      {
        "itemId": 7752,
        "score": 89.1
       },
       {
        "itemId": 19553,
-       "score": 89
-      },
-      {
-       "itemId": 19557,
        "score": 89
       }
      ],
@@ -886,12 +883,12 @@
        "score": 93.6
       },
       {
-       "itemId": 16886,
-       "score": 89.6
+       "itemId": 286996,
+       "score": 90.2
       },
       {
-       "itemId": 7752,
-       "score": 89.1
+       "itemId": 16886,
+       "score": 89.6
       }
      ]
     },
@@ -960,6 +957,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -970,10 +971,6 @@
       {
        "itemId": 4127,
        "score": 9.2
-      },
-      {
-       "itemId": 3463,
-       "score": 8.9
       }
      ],
      "h": [
@@ -986,6 +983,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -994,12 +995,8 @@
        "score": 11
       },
       {
-       "itemId": 3463,
-       "score": 8.9
-      },
-      {
-       "itemId": 13037,
-       "score": 8.8
+       "itemId": 287071,
+       "score": 9.2
       }
      ]
     }
@@ -1015,7 +1012,7 @@
     "a": {
      "items": {
       "head": 15339,
-      "neck": 19537,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 13108,
       "chest": 7374,
@@ -1061,7 +1058,7 @@
     "h": {
      "items": {
       "head": 15339,
-      "neck": 19537,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 13108,
       "chest": 7374,
@@ -1175,6 +1172,10 @@
     "neck": {
      "a": [
       {
+       "itemId": 286984,
+       "score": 10.5
+      },
+      {
        "itemId": 19537,
        "score": 8.5
       },
@@ -1195,15 +1196,14 @@
       {
        "itemId": 7731,
        "score": 7.9
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12727,
-       "score": 7.5
       }
      ],
      "h": [
       {
+       "itemId": 286984,
+       "score": 10.5
+      },
+      {
        "itemId": 19537,
        "score": 8.5
       },
@@ -1224,11 +1224,6 @@
       {
        "itemId": 7731,
        "score": 7.9
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12727,
-       "score": 7.5
       }
      ]
     },
@@ -1237,6 +1232,10 @@
       {
        "itemId": 2278,
        "score": 13.5
+      },
+      {
+       "itemId": 279879,
+       "score": 12.2
       },
       {
        "itemId": 15357,
@@ -1255,11 +1254,6 @@
       {
        "itemId": 15357,
        "suffixId": 12728,
-       "score": 10
-      },
-      {
-       "itemId": 15357,
-       "suffixId": 12733,
        "score": 10
       }
      ],
@@ -1632,8 +1626,8 @@
        "score": 14
       },
       {
-       "itemId": 15456,
-       "score": 13.5
+       "itemId": 270057,
+       "score": 13.6
       }
      ],
      "h": [
@@ -1959,6 +1953,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -1969,10 +1967,6 @@
       {
        "itemId": 4127,
        "score": 9.2
-      },
-      {
-       "itemId": 3463,
-       "score": 8.9
       }
      ],
      "h": [
@@ -1985,6 +1979,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -1993,12 +1991,8 @@
        "score": 11
       },
       {
-       "itemId": 3463,
-       "score": 8.9
-      },
-      {
-       "itemId": 13037,
-       "score": 8.8
+       "itemId": 287071,
+       "score": 9.2
       }
      ]
     }
@@ -2018,7 +2012,7 @@
      "items": {
       "head": 252512,
       "neck": 7731,
-      "shoulder": 273047,
+      "shoulder": 279879,
       "back": 13108,
       "chest": 4119,
       "wrist": 9428,
@@ -2199,13 +2193,12 @@
        "score": 11.3
       },
       {
-       "itemId": 274068,
-       "score": 9.8
+       "itemId": 286984,
+       "score": 10.5
       },
       {
-       "itemId": 12029,
-       "suffixId": 12752,
-       "score": 9.3
+       "itemId": 274068,
+       "score": 9.8
       }
      ],
      "h": [
@@ -2227,18 +2220,21 @@
        "score": 11.3
       },
       {
-       "itemId": 274068,
-       "score": 9.8
+       "itemId": 286984,
+       "score": 10.5
       },
       {
-       "itemId": 12029,
-       "suffixId": 12752,
-       "score": 9.3
+       "itemId": 274068,
+       "score": 9.8
       }
      ]
     },
     "shoulder": {
      "a": [
+      {
+       "itemId": 279879,
+       "score": 22.5
+      },
       {
        "itemId": 273047,
        "score": 15.4
@@ -2259,10 +2255,6 @@
       {
        "itemId": 15357,
        "suffixId": 12751,
-       "score": 14.1
-      },
-      {
-       "itemId": 277043,
        "score": 14.1
       }
      ],
@@ -2623,9 +2615,8 @@
        "score": 19.9
       },
       {
-       "itemId": 15358,
-       "suffixId": 12751,
-       "score": 19.3
+       "itemId": 270057,
+       "score": 19.6
       }
      ],
      "h": [
@@ -2964,8 +2955,8 @@
        "score": 49.8
       },
       {
-       "itemId": 7687,
-       "score": 49.3
+       "itemId": 286996,
+       "score": 49.6
       }
      ],
      "h": [
@@ -2990,8 +2981,8 @@
        "score": 49.8
       },
       {
-       "itemId": 7687,
-       "score": 49.3
+       "itemId": 286996,
+       "score": 49.6
       }
      ]
     },
@@ -3006,6 +2997,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -3015,10 +3010,6 @@
       },
       {
        "itemId": 19565,
-       "score": 11
-      },
-      {
-       "itemId": 273029,
        "score": 11
       }
      ],
@@ -3032,6 +3023,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -3041,10 +3036,6 @@
       },
       {
        "itemId": 19565,
-       "score": 11
-      },
-      {
-       "itemId": 273029,
        "score": 11
       }
      ]
@@ -3065,7 +3056,7 @@
      "items": {
       "head": 252512,
       "neck": 7731,
-      "shoulder": 273047,
+      "shoulder": 279879,
       "back": 13108,
       "chest": 4119,
       "wrist": 9428,
@@ -3246,13 +3237,12 @@
        "score": 11.3
       },
       {
-       "itemId": 274068,
-       "score": 9.8
+       "itemId": 286984,
+       "score": 10.5
       },
       {
-       "itemId": 12029,
-       "suffixId": 12752,
-       "score": 9.3
+       "itemId": 274068,
+       "score": 9.8
       }
      ],
      "h": [
@@ -3274,18 +3264,21 @@
        "score": 11.3
       },
       {
-       "itemId": 274068,
-       "score": 9.8
+       "itemId": 286984,
+       "score": 10.5
       },
       {
-       "itemId": 12029,
-       "suffixId": 12752,
-       "score": 9.3
+       "itemId": 274068,
+       "score": 9.8
       }
      ]
     },
     "shoulder": {
      "a": [
+      {
+       "itemId": 279879,
+       "score": 22.5
+      },
       {
        "itemId": 273047,
        "score": 15.4
@@ -3306,10 +3299,6 @@
       {
        "itemId": 15357,
        "suffixId": 12751,
-       "score": 14.1
-      },
-      {
-       "itemId": 277043,
        "score": 14.1
       }
      ],
@@ -3670,9 +3659,8 @@
        "score": 19.9
       },
       {
-       "itemId": 15358,
-       "suffixId": 12751,
-       "score": 19.3
+       "itemId": 270057,
+       "score": 19.6
       }
      ],
      "h": [
@@ -3945,6 +3933,10 @@
        "score": 95.1
       },
       {
+       "itemId": 286996,
+       "score": 94.4
+      },
+      {
        "itemId": 7683,
        "score": 93.6
       },
@@ -3955,10 +3947,6 @@
       {
        "itemId": 19557,
        "score": 91.1
-      },
-      {
-       "itemId": 7752,
-       "score": 89.1
       }
      ],
      "h": [
@@ -3975,15 +3963,15 @@
        "score": 95.1
       },
       {
+       "itemId": 286996,
+       "score": 94.4
+      },
+      {
        "itemId": 7683,
        "score": 93.6
       },
       {
        "itemId": 19553,
-       "score": 91.1
-      },
-      {
-       "itemId": 19557,
        "score": 91.1
       }
      ]
@@ -4011,8 +3999,8 @@
        "score": 49.8
       },
       {
-       "itemId": 7687,
-       "score": 49.3
+       "itemId": 286996,
+       "score": 49.6
       }
      ],
      "h": [
@@ -4037,8 +4025,8 @@
        "score": 49.8
       },
       {
-       "itemId": 7687,
-       "score": 49.3
+       "itemId": 286996,
+       "score": 49.6
       }
      ]
     },
@@ -4053,6 +4041,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -4062,10 +4054,6 @@
       },
       {
        "itemId": 19565,
-       "score": 11
-      },
-      {
-       "itemId": 273029,
        "score": 11
       }
      ],
@@ -4079,6 +4067,10 @@
        "score": 11.8
       },
       {
+       "itemId": 287068,
+       "score": 11.8
+      },
+      {
        "itemId": 9456,
        "score": 11.4
       },
@@ -4088,10 +4080,6 @@
       },
       {
        "itemId": 19565,
-       "score": 11
-      },
-      {
-       "itemId": 273029,
        "score": 11
       }
      ]

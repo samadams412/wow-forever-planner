@@ -1,0 +1,103 @@
+{
+ "id": "kroldok-stronghold",
+ "bosses": [
+  {
+   "name": "Slavecrusher Grox",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Twilight Commander Zarmok",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Handler Ashka",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Nar'gurk",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Overseer Mugg",
+   "kind": "boss",
+   "items": []
+  }
+ ],
+ "hints": [
+  {
+   "i": 267089,
+   "n": "Krol'dok Compound Key",
+   "q": 1,
+   "l": 1,
+   "r": 0,
+   "s": null,
+   "c": 13,
+   "u": 0,
+   "t": "new",
+   "k": "inv_misc_key_11",
+   "x": [
+    "Binds when picked up",
+    "Unique",
+    "\tKey"
+   ]
+  },
+  {
+   "i": 271721,
+   "n": "Krol'dok Ogre Key",
+   "q": 1,
+   "l": 1,
+   "r": 0,
+   "s": null,
+   "c": 13,
+   "u": 0,
+   "t": "new",
+   "k": "inv_hammer_16",
+   "x": [
+    "Binds when picked up",
+    "Unique",
+    "\tKey",
+    "\"It get job done.\""
+   ]
+  },
+  {
+   "i": 267137,
+   "n": "Krol'dok Moulding",
+   "q": 1,
+   "l": 1,
+   "r": 1,
+   "s": null,
+   "c": 12,
+   "u": 0,
+   "t": "new",
+   "k": "inv_ingot_platinum",
+   "x": [
+    "Binds when picked up",
+    "Unique",
+    "This Item Begins a Quest",
+    "\tQuest"
+   ]
+  },
+  {
+   "i": 267138,
+   "n": "Krol'dok Moulding",
+   "q": 1,
+   "l": 1,
+   "r": 1,
+   "s": null,
+   "c": 12,
+   "u": 0,
+   "t": "new",
+   "k": "inv_ingot_platinum",
+   "x": [
+    "Binds when picked up",
+    "Unique",
+    "This Item Begins a Quest",
+    "\tQuest"
+   ]
+  }
+ ]
+}

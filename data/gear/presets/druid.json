@@ -4,7 +4,7 @@
  "generatedBy": "scripts/build-gear-presets.js",
  "confidence": "estimated",
  "disclaimer": "These sets are generated from stat weights plus a few hand corrections: a starting point, not a definitive best-in-slot list. Build your own and share it.",
- "candidates": 12515,
+ "candidates": 12603,
  "variants": [
   {
    "key": "feral",
@@ -19,7 +19,7 @@
     "a": {
      "items": {
       "head": 15339,
-      "neck": 12029,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 7436,
       "chest": 7407,
@@ -37,7 +37,6 @@
      },
      "suffixes": {
       "head": 12727,
-      "neck": 12727,
       "back": 12727,
       "chest": 12727,
       "wrist": 13018,
@@ -64,7 +63,7 @@
     "h": {
      "items": {
       "head": 15339,
-      "neck": 12029,
+      "neck": 286984,
       "shoulder": 2278,
       "back": 7436,
       "chest": 7407,
@@ -82,7 +81,6 @@
      },
      "suffixes": {
       "head": 12727,
-      "neck": 12727,
       "back": 12727,
       "chest": 12727,
       "wrist": 13018,
@@ -175,6 +173,10 @@
     "neck": {
      "a": [
       {
+       "itemId": 286984,
+       "score": 13
+      },
+      {
        "itemId": 12029,
        "suffixId": 12727,
        "score": 10
@@ -196,15 +198,15 @@
       },
       {
        "itemId": 19537,
-       "score": 8.5
-      },
-      {
-       "itemId": 19541,
        "score": 8.5
       }
      ],
      "h": [
       {
+       "itemId": 286984,
+       "score": 13
+      },
+      {
        "itemId": 12029,
        "suffixId": 12727,
        "score": 10
@@ -226,10 +228,6 @@
       },
       {
        "itemId": 19537,
-       "score": 8.5
-      },
-      {
-       "itemId": 19541,
        "score": 8.5
       }
      ]
@@ -251,17 +249,16 @@
        "score": 14
       },
       {
+       "itemId": 279879,
+       "score": 12.2
+      },
+      {
        "itemId": 7408,
        "suffixId": 12727,
        "score": 12
       },
       {
        "itemId": 9834,
-       "suffixId": 12727,
-       "score": 12
-      },
-      {
-       "itemId": 15345,
        "suffixId": 12727,
        "score": 12
       }
@@ -637,8 +634,8 @@
        "score": 18
       },
       {
-       "itemId": 252516,
-       "score": 16.7
+       "itemId": 270057,
+       "score": 17.6
       }
      ],
      "h": [
@@ -1003,7 +1000,7 @@
      "items": {
       "head": 252455,
       "neck": 7731,
-      "shoulder": 2278,
+      "shoulder": 279879,
       "back": 13108,
       "chest": 4119,
       "wrist": 9428,
@@ -1166,6 +1163,10 @@
        "score": 15.1
       },
       {
+       "itemId": 286984,
+       "score": 13
+      },
+      {
        "itemId": 13084,
        "score": 12.8
       },
@@ -1180,11 +1181,6 @@
       {
        "itemId": 13087,
        "score": 12.1
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12751,
-       "score": 11.9
       }
      ],
      "h": [
@@ -1193,6 +1189,10 @@
        "score": 15.1
       },
       {
+       "itemId": 286984,
+       "score": 13
+      },
+      {
        "itemId": 13084,
        "score": 12.8
       },
@@ -1207,16 +1207,15 @@
       {
        "itemId": 13087,
        "score": 12.1
-      },
-      {
-       "itemId": 12029,
-       "suffixId": 12751,
-       "score": 11.9
       }
      ]
     },
     "shoulder": {
      "a": [
+      {
+       "itemId": 279879,
+       "score": 24.6
+      },
       {
        "itemId": 2278,
        "score": 18.3
@@ -1238,10 +1237,6 @@
        "itemId": 15140,
        "suffixId": 12727,
        "score": 16.3
-      },
-      {
-       "itemId": 2264,
-       "score": 15.9
       }
      ],
      "h": [
@@ -1576,6 +1571,10 @@
        "score": 26.5
       },
       {
+       "itemId": 270057,
+       "score": 25.2
+      },
+      {
        "itemId": 252516,
        "score": 25
       },
@@ -1586,10 +1585,6 @@
       {
        "itemId": 4108,
        "score": 22.8
-      },
-      {
-       "itemId": 252445,
-       "score": 22.1
       }
      ],
      "h": [
@@ -1888,6 +1883,10 @@
        "score": 25.4
       },
       {
+       "itemId": 279885,
+       "score": 24.5
+      },
+      {
        "itemId": 279841,
        "score": 23.4
       },
@@ -1902,10 +1901,6 @@
       {
        "itemId": 3203,
        "score": 19
-      },
-      {
-       "itemId": 279844,
-       "score": 18.6
       }
      ]
     },
@@ -2007,7 +2002,7 @@
      "items": {
       "head": 252512,
       "neck": 7731,
-      "shoulder": 273047,
+      "shoulder": 279879,
       "back": 13108,
       "chest": 4119,
       "wrist": 9428,
@@ -2063,13 +2058,11 @@
       "trinket1": 4381,
       "trinket2": 21568,
       "ranged": 263411,
-      "main": 19545,
-      "off": 7609
+      "main": 279885
      },
      "suffixes": {
       "wrist": 13014,
-      "feet": 12721,
-      "off": 12721
+      "feet": 12721
      },
      "enchants": {
       "neck": 273634,
@@ -2212,6 +2205,10 @@
     "shoulder": {
      "a": [
       {
+       "itemId": 279879,
+       "score": 32.2
+      },
+      {
        "itemId": 273047,
        "score": 19.7
       },
@@ -2231,11 +2228,6 @@
       {
        "itemId": 277051,
        "score": 18.7
-      },
-      {
-       "itemId": 15140,
-       "suffixId": 12721,
-       "score": 18.6
       }
      ],
      "h": [
@@ -2587,11 +2579,11 @@
        "score": 24.9
       },
       {
-       "itemId": 9509,
-       "score": 24.4
+       "itemId": 270057,
+       "score": 24.6
       },
       {
-       "itemId": 273022,
+       "itemId": 9509,
        "score": 24.4
       }
      ],
@@ -2815,6 +2807,10 @@
      ],
      "h": [
       {
+       "itemId": 279885,
+       "score": 19.4
+      },
+      {
        "itemId": 279841,
        "score": 17.5
       },
@@ -2834,10 +2830,6 @@
       },
       {
        "itemId": 3203,
-       "score": 15
-      },
-      {
-       "itemId": 2549,
        "score": 15
       }
      ]
@@ -2947,7 +2939,7 @@
       "shoulder": 7684,
       "back": 7436,
       "chest": 7353,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 286989,
       "waist": 252522,
       "legs": 286988,
@@ -2964,7 +2956,6 @@
       "head": 12734,
       "back": 12734,
       "chest": 12734,
-      "wrist": 13055,
       "feet": 12734
      },
      "enchants": {
@@ -2993,7 +2984,7 @@
       "shoulder": 7684,
       "back": 7436,
       "chest": 7353,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 286989,
       "waist": 252522,
       "legs": 286988,
@@ -3010,7 +3001,6 @@
       "head": 12734,
       "back": 12734,
       "chest": 12734,
-      "wrist": 13055,
       "feet": 12734
      },
      "enchants": {
@@ -3355,6 +3345,10 @@
     "wrist": {
      "a": [
       {
+       "itemId": 9448,
+       "score": 12.6
+      },
+      {
        "itemId": 9428,
        "suffixId": 13055,
        "score": 11
@@ -3363,10 +3357,6 @@
        "itemId": 9455,
        "suffixId": 13055,
        "score": 11
-      },
-      {
-       "itemId": 9448,
-       "score": 10.8
       },
       {
        "itemId": 9428,
@@ -3385,6 +3375,10 @@
      ],
      "h": [
       {
+       "itemId": 9448,
+       "score": 12.6
+      },
+      {
        "itemId": 9428,
        "suffixId": 13055,
        "score": 11
@@ -3393,10 +3387,6 @@
        "itemId": 9455,
        "suffixId": 13055,
        "score": 11
-      },
-      {
-       "itemId": 9448,
-       "score": 10.8
       },
       {
        "itemId": 9428,
@@ -3876,20 +3866,19 @@
        "score": 8.8
       },
       {
-       "itemId": 15935,
-       "suffixId": 12734,
-       "score": 8
+       "itemId": 279880,
+       "score": 8.6
       },
       {
        "itemId": 15935,
-       "suffixId": 12760,
+       "suffixId": 12734,
        "score": 8
       }
      ],
      "h": [
       {
        "itemId": 7749,
-       "score": 10.8
+       "score": 21.8
       },
       {
        "itemId": 273027,
@@ -3955,7 +3944,7 @@
       "shoulder": 4197,
       "back": 277206,
       "chest": 252510,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 273034,
       "waist": 252522,
       "legs": 270031,
@@ -3967,9 +3956,6 @@
       "ranged": 249396,
       "main": 6691,
       "off": 273027
-     },
-     "suffixes": {
-      "wrist": 13055
      },
      "enchants": {
       "neck": 273631,
@@ -4003,7 +3989,7 @@
       "shoulder": 4197,
       "back": 277206,
       "chest": 252510,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 273034,
       "waist": 252522,
       "legs": 270031,
@@ -4014,10 +4000,7 @@
       "trinket2": 21120,
       "ranged": 249396,
       "main": 6691,
-      "off": 273027
-     },
-     "suffixes": {
-      "wrist": 13055
+      "off": 7749
      },
      "enchants": {
       "neck": 273631,
@@ -4171,7 +4154,34 @@
        "score": 15.2
       },
       {
+       "itemId": 284399,
+       "score": 14.7
+      },
+      {
        "itemId": 11884,
+       "score": 14.7
+      },
+      {
+       "itemId": 279879,
+       "score": 13.9
+      },
+      {
+       "itemId": 15357,
+       "suffixId": 12745,
+       "score": 13.7
+      }
+     ],
+     "h": [
+      {
+       "itemId": 4197,
+       "score": 18.8
+      },
+      {
+       "itemId": 7684,
+       "score": 15.2
+      },
+      {
+       "itemId": 284399,
        "score": 14.7
       },
       {
@@ -4186,36 +4196,6 @@
       },
       {
        "itemId": 15357,
-       "suffixId": 12734,
-       "score": 13.5
-      }
-     ],
-     "h": [
-      {
-       "itemId": 4197,
-       "score": 18.8
-      },
-      {
-       "itemId": 7684,
-       "score": 15.2
-      },
-      {
-       "itemId": 15357,
-       "suffixId": 12745,
-       "score": 13.7
-      },
-      {
-       "itemId": 15140,
-       "suffixId": 12745,
-       "score": 13.7
-      },
-      {
-       "itemId": 15357,
-       "suffixId": 12734,
-       "score": 13.5
-      },
-      {
-       "itemId": 15140,
        "suffixId": 12734,
        "score": 13.5
       }
@@ -4341,6 +4321,10 @@
     "wrist": {
      "a": [
       {
+       "itemId": 9448,
+       "score": 14.2
+      },
+      {
        "itemId": 9428,
        "suffixId": 13055,
        "score": 12
@@ -4349,10 +4333,6 @@
        "itemId": 9455,
        "suffixId": 13055,
        "score": 12
-      },
-      {
-       "itemId": 9448,
-       "score": 11.8
       },
       {
        "itemId": 9428,
@@ -4372,6 +4352,10 @@
      ],
      "h": [
       {
+       "itemId": 9448,
+       "score": 14.2
+      },
+      {
        "itemId": 9428,
        "suffixId": 13055,
        "score": 12
@@ -4380,10 +4364,6 @@
        "itemId": 9455,
        "suffixId": 13055,
        "score": 12
-      },
-      {
-       "itemId": 9448,
-       "score": 11.8
       },
       {
        "itemId": 9428,
@@ -4524,6 +4504,10 @@
        "score": 24.8
       },
       {
+       "itemId": 270056,
+       "score": 21.3
+      },
+      {
        "itemId": 286988,
        "score": 21.2
       },
@@ -4538,10 +4522,6 @@
       {
        "itemId": 252502,
        "score": 19.6
-      },
-      {
-       "itemId": 253987,
-       "score": 19.5
       }
      ],
      "h": [
@@ -4878,6 +4858,10 @@
        "score": 10.6
       },
       {
+       "itemId": 279880,
+       "score": 10.4
+      },
+      {
        "itemId": 7609,
        "suffixId": 12748,
        "score": 9.8
@@ -4891,21 +4875,16 @@
        "itemId": 7609,
        "suffixId": 12747,
        "score": 9.3
-      },
-      {
-       "itemId": 7609,
-       "suffixId": 12734,
-       "score": 9
       }
      ],
      "h": [
       {
-       "itemId": 273027,
-       "score": 14.4
+       "itemId": 7749,
+       "score": 22.4
       },
       {
-       "itemId": 7749,
-       "score": 11.4
+       "itemId": 273027,
+       "score": 14.4
       },
       {
        "itemId": 249394,
@@ -4967,12 +4946,12 @@
       "shoulder": 4197,
       "back": 7436,
       "chest": 9623,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 9395,
       "waist": 252523,
       "legs": 252519,
       "feet": 254001,
-      "finger1": 11985,
+      "finger1": 273031,
       "finger2": 11985,
       "trinket1": 274152,
       "trinket2": 4381,
@@ -4983,8 +4962,6 @@
      "suffixes": {
       "neck": 12749,
       "back": 12749,
-      "wrist": 13056,
-      "finger1": 12749,
       "finger2": 12749
      },
      "enchants": {
@@ -5013,24 +4990,22 @@
       "shoulder": 4197,
       "back": 7436,
       "chest": 9623,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 9395,
       "waist": 252523,
       "legs": 252519,
       "feet": 254001,
-      "finger1": 11985,
+      "finger1": 273031,
       "finger2": 11985,
       "trinket1": 274152,
       "trinket2": 4381,
       "ranged": 249396,
       "main": 9457,
-      "off": 273052
+      "off": 7749
      },
      "suffixes": {
       "neck": 12749,
       "back": 12749,
-      "wrist": 13056,
-      "finger1": 12749,
       "finger2": 12749
      },
      "enchants": {
@@ -5356,6 +5331,10 @@
     "wrist": {
      "a": [
       {
+       "itemId": 9448,
+       "score": 12.9
+      },
+      {
        "itemId": 9428,
        "suffixId": 13056,
        "score": 10.5
@@ -5377,17 +5356,16 @@
       },
       {
        "itemId": 9846,
-       "suffixId": 12749,
-       "score": 10.5
-      },
-      {
-       "itemId": 14221,
        "suffixId": 12749,
        "score": 10.5
       }
      ],
      "h": [
       {
+       "itemId": 9448,
+       "score": 12.9
+      },
+      {
        "itemId": 9428,
        "suffixId": 13056,
        "score": 10.5
@@ -5409,11 +5387,6 @@
       },
       {
        "itemId": 9846,
-       "suffixId": 12749,
-       "score": 10.5
-      },
-      {
-       "itemId": 14221,
        "suffixId": 12749,
        "score": 10.5
       }
@@ -5558,16 +5531,15 @@
        "score": 21.2
       },
       {
+       "itemId": 279878,
+       "score": 20
+      },
+      {
        "itemId": 252503,
        "score": 18.6
       },
       {
        "itemId": 14203,
-       "suffixId": 12749,
-       "score": 18.2
-      },
-      {
-       "itemId": 15358,
        "suffixId": 12749,
        "score": 18.2
       }
@@ -5664,16 +5636,16 @@
     "finger": {
      "a": [
       {
+       "itemId": 273031,
+       "score": 14.1
+      },
+      {
        "itemId": 11985,
        "suffixId": 12749,
        "score": 10.5
       },
       {
        "itemId": 9447,
-       "score": 9.8
-      },
-      {
-       "itemId": 273031,
        "score": 9.8
       },
       {
@@ -5693,16 +5665,16 @@
      ],
      "h": [
       {
+       "itemId": 273031,
+       "score": 14.1
+      },
+      {
        "itemId": 11985,
        "suffixId": 12749,
        "score": 10.5
       },
       {
        "itemId": 9447,
-       "score": 9.8
-      },
-      {
-       "itemId": 273031,
        "score": 9.8
       },
       {
@@ -5887,6 +5859,10 @@
      ],
      "h": [
       {
+       "itemId": 7749,
+       "score": 14.2
+      },
+      {
        "itemId": 273052,
        "score": 12.9
       },
@@ -5908,11 +5884,6 @@
        "itemId": 15934,
        "suffixId": 12749,
        "score": 9.1
-      },
-      {
-       "itemId": 7609,
-       "suffixId": 12735,
-       "score": 9
       }
      ]
     },
@@ -5955,12 +5926,12 @@
       "shoulder": 4197,
       "back": 19529,
       "chest": 9623,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 9861,
       "waist": 252523,
       "legs": 252519,
       "feet": 254001,
-      "finger1": 11985,
+      "finger1": 273031,
       "finger2": 11985,
       "trinket1": 18863,
       "trinket2": 21119,
@@ -5970,9 +5941,7 @@
      },
      "suffixes": {
       "neck": 12748,
-      "wrist": 13096,
       "hands": 12748,
-      "finger1": 12748,
       "finger2": 12748,
       "off": 12748
      },
@@ -6008,7 +5977,7 @@
       "shoulder": 4197,
       "back": 19529,
       "chest": 9623,
-      "wrist": 9428,
+      "wrist": 9448,
       "hands": 9861,
       "waist": 252523,
       "legs": 252519,
@@ -6019,13 +5988,11 @@
       "trinket2": 21120,
       "ranged": 249396,
       "main": 9457,
-      "off": 7609
+      "off": 7749
      },
      "suffixes": {
       "neck": 12748,
-      "wrist": 13096,
-      "hands": 12748,
-      "off": 12748
+      "hands": 12748
      },
      "enchants": {
       "neck": 273632,
@@ -6353,6 +6320,10 @@
     "wrist": {
      "a": [
       {
+       "itemId": 9448,
+       "score": 12.1
+      },
+      {
        "itemId": 9428,
        "suffixId": 13096,
        "score": 11.8
@@ -6374,17 +6345,16 @@
       },
       {
        "itemId": 9846,
-       "suffixId": 12748,
-       "score": 11.2
-      },
-      {
-       "itemId": 14221,
        "suffixId": 12748,
        "score": 11.2
       }
      ],
      "h": [
       {
+       "itemId": 9448,
+       "score": 12.1
+      },
+      {
        "itemId": 9428,
        "suffixId": 13096,
        "score": 11.8
@@ -6406,11 +6376,6 @@
       },
       {
        "itemId": 9846,
-       "suffixId": 12748,
-       "score": 11.2
-      },
-      {
-       "itemId": 14221,
        "suffixId": 12748,
        "score": 11.2
       }
@@ -6655,16 +6620,16 @@
     "finger": {
      "a": [
       {
+       "itemId": 273031,
+       "score": 11.1
+      },
+      {
        "itemId": 11985,
        "suffixId": 12748,
        "score": 10.8
       },
       {
        "itemId": 9447,
-       "score": 10.2
-      },
-      {
-       "itemId": 273031,
        "score": 10.2
       },
       {
@@ -6686,16 +6651,16 @@
        "score": 11.4
       },
       {
+       "itemId": 273031,
+       "score": 11.1
+      },
+      {
        "itemId": 11985,
        "suffixId": 12748,
        "score": 10.8
       },
       {
        "itemId": 9447,
-       "score": 10.2
-      },
-      {
-       "itemId": 273031,
        "score": 10.2
       },
       {
@@ -6933,6 +6898,10 @@
      ],
      "h": [
       {
+       "itemId": 7749,
+       "score": 13.6
+      },
+      {
        "itemId": 7609,
        "suffixId": 12748,
        "score": 10.8
@@ -6951,11 +6920,6 @@
       },
       {
        "itemId": 15935,
-       "suffixId": 12748,
-       "score": 9.4
-      },
-      {
-       "itemId": 15934,
        "suffixId": 12748,
        "score": 9.4
       }

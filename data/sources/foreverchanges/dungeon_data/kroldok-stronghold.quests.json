@@ -2,5 +2,489 @@
  "id": "kroldok-stronghold",
  "source": "foreverchanges.pro",
  "section": "quests",
- "groups": []
+ "groups": [
+  {
+   "groupNameFull": "Both factions3 quests",
+   "quests": [
+    {
+     "id": "quest-94981",
+     "name": "Key Ingredients",
+     "levelText": "Level 41, from level 38",
+     "questText": "Bring 4 Thick Leather and 12 Iron Bars to Alphonse Dumas.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Thick Leather ×4Iron Bar ×12",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/4304/thick-leather",
+         "name": "Thick Leather",
+         "qty": "×4",
+         "source": null
+        },
+        {
+         "itemHref": "/item/3575/iron-bar",
+         "name": "Iron Bar",
+         "qty": "×12",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "3,300 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "55s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Reward",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/267089/kroldok-compound-key",
+       "name": "Krol'dok Compound Key",
+       "type": "Key"
+      }
+     ]
+    },
+    {
+     "id": "quest-94984",
+     "name": "Tome of Twilight",
+     "levelText": "Level 44, from level 39",
+     "questText": "Kill Nar'gurk within Krol'dok Stronghold and recover any valuable information.",
+     "fields": [
+      {
+       "label": "Comes after",
+       "value": "Tome of Twilight",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267104/tome-of-twilight",
+         "name": "Tome of Twilight",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Starts",
+       "value": "11,050 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279854/twilight-initiates-belt",
+       "name": "Twilight Initiate's Belt",
+       "type": "Waist, Leather"
+      },
+      {
+       "itemHref": "/item/279855/torn-cultist-cloak",
+       "name": "Torn Cultist Cloak",
+       "type": "Back, Cloth"
+      },
+      {
+       "itemHref": "/item/279859/indoctrinated-choker",
+       "name": "Indoctrinated Choker",
+       "type": ""
+      },
+      {
+       "itemHref": "/item/279860/converts-bindings",
+       "name": "Convert's Bindings",
+       "type": "Wrist, Cloth"
+      }
+     ]
+    },
+    {
+     "id": "quest-94982",
+     "name": "Eye of Mugg",
+     "levelText": "Level 45, from level 40",
+     "questText": "Infiltrate Krol'dok Stronghold and return to Commander Brant with proof of their leader's demise.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Eye of Mugg",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267086/eye-of-mugg",
+         "name": "Eye of Mugg",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "11,500 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "1g 30s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279852/rock-on-stick",
+       "name": "Rock on Stick",
+       "type": "One-Hand, Mace"
+      },
+      {
+       "itemHref": "/item/279853/stick-no-rock",
+       "name": "Stick No Rock",
+       "type": "Two-Hand, Staff"
+      },
+      {
+       "itemHref": "/item/279480/bigger-rock-on-bigger-stick",
+       "name": "Bigger Rock on Bigger Stick",
+       "type": "Two-Hand, Mace"
+      },
+      {
+       "itemHref": "/item/279852/rock-on-stick",
+       "name": "Rock on Stick",
+       "type": "One-Hand, Mace"
+      },
+      {
+       "itemHref": "/item/279480/bigger-rock-on-bigger-stick",
+       "name": "Bigger Rock on Bigger Stick",
+       "type": "Two-Hand, Mace"
+      },
+      {
+       "itemHref": "/item/279853/stick-no-rock",
+       "name": "Stick No Rock",
+       "type": "Two-Hand, Staff"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Alliance5 quests",
+   "quests": [
+    {
+     "id": "quest-96771",
+     "name": "Vengeance of the Highborne",
+     "levelText": "Level 45, from level 37",
+     "questText": "Travel to Krol'dok Stronghold and slay Zalfan Moonshadow.",
+     "fields": [
+      {
+       "label": "Slay",
+       "value": "Zalfan Moonshadow",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "11,500 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "65s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-94980",
+     "name": "Krol'dok Moulding",
+     "levelText": "Level 41, from level 38",
+     "questText": "Find someone in Farholde Keep who may know about the mould.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "From the item Krol'dok Moulding",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Krol'dok Moulding",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267138/kroldok-moulding",
+         "name": "Krol'dok Moulding",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "3,300 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "55s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-94998",
+     "name": "Curios of Curiosity",
+     "levelText": "Level 42, from level 38",
+     "questText": "Bring the Satchel of Mementos to Melanie Sable.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Ashe Amberhall, Riverglades",
+       "mapRef": {
+        "name": "Ashe Amberhall",
+        "href": "/map/eastern-kingdoms#pin=Ashe%20Amberhall"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Satchel of Mementos",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/268036/satchel-of-mementos",
+         "name": "Satchel of Mementos",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "3,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "55s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Reward",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279850/curio-adorned-necklace",
+       "name": "Curio-Adorned Necklace",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "id": "quest-94997",
+     "name": "Lingering Essence",
+     "levelText": "Level 42, from level 38",
+     "questText": "Bring the Satchel of Cursed Mementos to Ashe Amberhall in Farholde Keep.",
+     "fields": [
+      {
+       "label": "Comes after",
+       "value": "Step 2 of a chain that starts with Twilight Mementos (Sergeant Riftan, Riverglades)",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Starts",
+       "value": "Sergeant Riftan, Riverglades",
+       "mapRef": {
+        "name": "Sergeant Riftan",
+        "href": "/map/eastern-kingdoms#pin=Sergeant%20Riftan"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Satchel of Cursed Mementos",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/268035/satchel-of-cursed-mementos",
+         "name": "Satchel of Cursed Mementos",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "3,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "55s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-94983",
+     "name": "Twilight Mementos",
+     "levelText": "Level 42, from level 38",
+     "questText": "Collect 8 Cultist Bangles from the Twilight's Hammer in Krol'dok Stronghold.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Sergeant Riftan, Riverglades",
+       "mapRef": {
+        "name": "Sergeant Riftan",
+        "href": "/map/eastern-kingdoms#pin=Sergeant%20Riftan"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Twilight Bangle ×8",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267234/twilight-bangle",
+         "name": "Twilight Bangle",
+         "qty": "×8",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "10,200 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Horde2 quests",
+   "quests": [
+    {
+     "id": "quest-94973",
+     "name": "Krol'dok Moulding",
+     "levelText": "Level 41, from level 38",
+     "questText": "Find someone in Rog'mar who may know about the mould.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "From the item Krol'dok Moulding",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Krol'dok Moulding",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267137/kroldok-moulding",
+         "name": "Krol'dok Moulding",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "3,300 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "55s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-94975",
+     "name": "A Token of Vengeance",
+     "levelText": "Level 42, from level 38",
+     "questText": "Collect 15 Cultist Ears from the Twilight's Hammer in Krol'dok Stronghold.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Cultist Ear ×15",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/267091/cultist-ear",
+         "name": "Cultist Ear",
+         "qty": "×15",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "8,200 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Reward",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/267090/semblance-of-twilight",
+       "name": "Semblance of Twilight",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

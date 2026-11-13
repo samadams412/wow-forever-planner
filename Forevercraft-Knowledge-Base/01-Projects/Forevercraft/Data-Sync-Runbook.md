@@ -1,7 +1,7 @@
 ---
 type: project
 created: 2026-10-31
-updated: 2026-11-03
+updated: 2026-11-11
 tags: [forevercraft, data-pipeline, runbook]
 status: active
 ---
@@ -53,11 +53,21 @@ in that folder). **Outputs:** `data/talents/<class>.json`, `data/racials.json`,
      Light → Unsealed Wrath was only on talentsforever's hotfix sheet).
    - **"Ahead of the game data" placements.** Since 2026-11-03 the vendor
      can follow Blizzard's notes before the client has them, and when the notes
-     give a row but no column, the column is the vendor's guess. Neither `src`
-     nor any other field marks it; its `changelog` and per-class `source`
-     line say so. Read the official post and give each talent whose column the
-     notes don't state `confidence: "estimated"` plus a `confidenceNote`
-     (the planner tooltip shows the note, not the badge).
+     give a row but no column, the column is the vendor's guess. Give each such
+     talent `confidence: "estimated"` plus a `confidenceNote` (the planner
+     tooltip shows the note, not the badge). **Provenance per item, not per
+     class:** a talent's `hotfix` field and a `spell_desc` entry's `src` say
+     where it came from (`src` "… Blizzard's notes 2026-11-02" = notes only;
+     "… server hotfix 2026-11-03" = read from the game's hotfix cache). Count
+     both kinds on every pull; when no notes-only entry is left, flip the
+     `estimated` talents back to `confirmed` and delete their notes by hand (the
+     apply script keeps both). 2026-11-11: all 15 flipped.
+   - **The per-class `source` line and `_readme` can be stale.** On 2026-11-11
+     both still said "beta client, build 70755 … ahead of any game data",
+     while the data was launch build 70888 plus the 10 Nov hotfixes. The
+     vendor's real build history is `window.UPDATES` on any talentsforever.com
+     calculator page (not in `data.json`): read it in a browser to label the
+     snapshot.
    - `spell_desc` "Changed" counts are mostly noise on a client-build bump: every
      entry's `src` string changes (2026-11-03: 1,679 of 1,750). Diff with `src`
      ignored before reading.
@@ -82,10 +92,20 @@ in that folder). **Outputs:** `data/talents/<class>.json`, `data/racials.json`,
      vendor's own `classic` changed since `--prev`**, which keeps our hand
      edits (the 4 `renamedFrom` mismatches from 10-22). It keeps `confidence`,
      `confidenceNote` and `reqText` as they are.
-   - **Validate first:** apply the previous pair (e.g. `<prev> --prev <prev-1>`)
-     to a copy of HEAD's `data/talents`; it must reproduce every file. The one
-     known exception is `rogue.json`, whose hand-wrapped inline array doesn't
-     survive `JSON.stringify` (semantically equal).
+   - **Validate first, both ways:** (a) apply the previous pair (e.g.
+     `<prev> --prev <prev-1>`) to a copy of HEAD's `data/talents`: nothing may
+     change. (b) The stronger check: `git archive <last sync commit>^
+     data/talents` into a scratch folder, apply the previous pair there with
+     `--repo`, and deep-diff against HEAD. The only differences allowed are the
+     hand edits that sync made after the script ran (2026-11-11: the 15
+     `confidence`/`confidenceNote` edits of 11-03). `rogue.json` is plain
+     `JSON.stringify` output since 11-03, so it reproduces byte for byte now.
+   - **Field check after applying:** an independent script (not the apply
+     script's logic) comparing every talent's tree, tier, col, maxRank, ranks,
+     icon, passive, cost, status, classic and prereq with the snapshot. Key ids
+     **per class**: the same id in two classes is normal
+     (`protection_shield_specialization`). Expected residue: the 4 deliberate
+     `renamedFrom` edits of 10-22.
 4. **Build codes, if any tree's membership or order changed** (`lib/build-code.ts`):
    - bump `CURRENT_VERSION`;
    - add `V<old>_TREE_ORDER` with each affected tree's tier/col-sorted ids
@@ -97,7 +117,13 @@ in that folder). **Outputs:** `data/talents/<class>.json`, `data/racials.json`,
      tree → new id (points carry over);
    - wire the new snapshot into `decodeBuild`'s merge chain (older snapshots of
      the same tree win) and the legacy fallback;
-   - add a decode test for the old version in `lib/build-code.test.ts`.
+   - add a decode test for the old version in `lib/build-code.test.ts`, and
+     update the `^<version>-` assertion in the round-trip test;
+   - don't run `npx prettier` on `lib/build-code.ts`: the repo has no
+     Prettier config and it reflows untouched code (2026-11-11);
+   - tests that pin a live talent's position break when the data moves
+     (2026-11-11: `prereqConnector` in `lib/talent-rules.test.ts`); make such
+     cases fixtures derived from a real tree, not live positions.
    - **Pitfall:** `LEGACY_ID_TRANSLATION` is one table for all classes, so a
      removed id can equal a live id in another class (Warrior's removed
      `protection_toughness` is Paladin's Toughness). `translateId()` never
@@ -112,13 +138,30 @@ in that folder). **Outputs:** `data/talents/<class>.json`, `data/racials.json`,
 6. **Regenerate:** `node scripts/build-spellbooks.js` (newest snapshot by
    default), then `node scripts/build-talent-spell-links.js`. Compare against a
    rebuild from the *old* snapshot to see the real spell changes, ignoring the
-   `source`/`src` strings.
+   `source`/`src` strings. **Key spells by name** in that comparison: a removed
+   spell shifts its tab's array, and a positional diff then reports every
+   later spell as changed (2026-11-11: Binding Heal's removal made Priest Holy
+   look like 500 changes; the real total was 292 across about 60 spells).
 7. **Bump the planner's snapshot import** in
    `components/planner/TalentTreeGrid.tsx` to the new file.
 8. **Raid comp:** `node scripts/check-raid-buffs.js` (names only), then re-read
    every effect's Forever text for changed numbers and scope, remove effects
    whose spells left the spellbook (and fix `lib/raid-comp.test.ts`), and update
-   `build` in `data/raid-buffs.json`.
+   `build` in `data/raid-buffs.json`. Fast way to find what to re-read:
+   intersect every effect's source spell/talent with the name-keyed spellbook
+   diff and the talent diff's changed list.
+9. **What's New:** check `pendingInData` in the newest `data/patch-notes/*.json`
+   against the new numbers and drop what has landed; add a
+   `data/site-changelog.json` entry for user-visible changes.
+10. **Rendered check** (replaces a small spot-check sample): `npm run build`,
+   `next start`, then in the browser load each `/planner/<class>` and compare
+   every node's grid row/col and icon, and every tooltip (rank-1 text, rank
+   cap, each cost part, prereq name, no "estimated"), with
+   `https://talentsforever.com/data.json` fetched in the page (CORS allows
+   it). Tooltips open on `focus()`, not synthetic `mouseover`, and not inside
+   an iframe; the container is `div.fixed.z-50`. Also confirm the live
+   calculator's own `window.TALENT_DATA`, `SPELLBOOKS`, `SPELL_DESC`,
+   `RACIALS` and `LEGACY` equal the export (2026-11-11: all equal).
 
 ### Done when
 The diff (and its blind spots) is reviewed; a field check of every talent
@@ -158,6 +201,12 @@ then every consumer in step 6.
    share a name (2026-10-31: Serrated Knife), leave it. Don't change the resolver's
    precedence: a blanket "prefer Classic" rule relinked correct Forever recipes
    (Crusader's Boots, Radiant Gloves).
+   - **A same-named second tier isn't a duplicate.** 2026-11-11: 60 of 63 hits
+     were item level 65 versions of the crafted Artisan sets (Glory, Justice,
+     Manaflare and so on: no "Artisan's Tier" line, no class restriction, about
+     6% more armor, no source). Leave them out of `known-duplicate-ids.json`,
+     then confirm in step 8 that no recipe relinked. None did, but only because
+     the crafted ids come first in `new.json`; the resolver is order-dependent.
 5. **Build the catalog:** `node scripts/build-items.js` (count = previous + added
    − removed − newly skipped duplicates).
 6. **Propagate**, in this order:
@@ -167,19 +216,37 @@ then every consumer in step 6.
       `scripts/lib/profession-categories/*` name lists. Rename whole JSON string
       values only (`Name`, `Nx Name`, `Namex2`), never substrings. Skip
       ambiguous renames (old name still on another item).
-   2. `node scripts/check-dungeon-drift.js` (read-only, exit 1 on drift), then
+   2. **Dungeons that weren't open yet** (`bosses: []` stubs): run
+      `node scripts/extract-foreverchanges-quests.js --slugs=<fc>` and
+      `curl https://foreverchanges.pro/dungeons/<fc>.json`. A non-empty
+      `bosses` array no longer means loot is published: on 2026-11-11 all five
+      launch dungeons had rosters with every `items` array empty. Onboard the
+      roster and quests anyway (`fetch-foreverchanges-dungeon-loot.js`, then
+      `extract-foreverchanges-dungeon-maps.js --slugs=<our id>`, then trim
+      `NOT_OPEN_YET` in that script, which holds **fc** slugs). The boss card
+      says "No loot recorded … yet". Never infer drops from item names.
+   3. **Quests change with the game too.** Re-fetch
+      `https://foreverchanges.pro/quests/list.json` into `quests/list.json` and
+      diff it by id. Then run `scrape-foreverchanges-quest-pages.js --build-manifest`,
+      the default scrape (new ids only), and `--ids=<changed ids>` (the default
+      run never re-scrapes a changed quest). Since launch, quest links carry a
+      slug (`/quest/<id>/<name>`). A manifest with 0 ids means the listing
+      regex broke; the crawl still overwrites `_manifest.json`, so restore it
+      from git.
+   4. `node scripts/check-dungeon-drift.js` (read-only, exit 1 on drift), then
       `node scripts/fetch-foreverchanges-dungeon-loot.js --slugs=<printed list>`
       for whatever drifted. Re-pulling is safe: `build-dungeons.js` always takes
       the catalog's record for an item it has.
-   3. `node scripts/build-dungeons.js` (bakes item records into all 35 files).
-   4. `node scripts/build-professions.js` and
+   5. `node scripts/build-dungeons.js` (bakes item records into all 35 files).
+   6. `node scripts/build-professions.js` and
       `node scripts/build-gathering-professions.js`.
-   5. `node scripts/build-quests.js` and
+   7. `node scripts/build-quests.js` and
       `node scripts/build-quest-dungeon-index.js` (quest shards bake reward
       items).
-   6. `node scripts/report-item-stat-coverage.js` (equipment must stay at 0
+   8. `node scripts/report-item-stat-coverage.js` (equipment must stay at 0
       unparsed lines; a test enforces it).
-   7. `node scripts/build-gear-enchants.js`,
+   9. After quests, because gear availability reads `data/quests/index.json`:
+      `node scripts/build-gear-enchants.js`,
       `node scripts/build-gear-presets.js`,
       `node scripts/build-gear-pool.js warrior` (one per class in
       `GEAR_PLANNER_CLASSES`).
@@ -193,7 +260,14 @@ then every consumer in step 6.
    recipe *and* position, not by name alone. Diff preset loadouts per variant
    and side. Every change should trace back to the item diff.
 9. **Spot-check** a sample of changed and new items against
-   `https://foreverchanges.pro/item/<id>` (name plus every tooltip line).
+   `https://foreverchanges.pro/item/<id>` (name plus every tooltip line). The
+   item pages carry the tooltip in their HTML, so script it: compare each
+   **catalog** (`data/items.json`) tooltip line with the decoded page, about
+   1.2 s apart, on a stratified sample (new, bucket-moved, changed in place,
+   plus every id flagged by hand).
+10. **Re-check `_excludeEnchants` reasons** in `data/gear/preset-overrides.json`
+   against the new `sources.json`: "no known source" goes stale when a formula
+   gets a source (2026-11-11: 249513).
 
 ### Done when
 The diff is reviewed in full; duplicates and removals are decided; the catalog

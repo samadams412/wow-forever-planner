@@ -2,5 +2,218 @@
  "id": "blackmaw-hold",
  "source": "foreverchanges.pro",
  "section": "quests",
- "groups": []
+ "groups": [
+  {
+   "groupNameFull": "Both factions5 quests",
+   "quests": [
+    {
+     "id": "quest-92344",
+     "name": "Get to the Roots of It",
+     "levelText": "Level 55, from level 45",
+     "questText": "Gather 10 Nordrassil Root Caps inside Blackmaw Hold for Mathrengyl Bearwalker in Darnassus.",
+     "fields": [
+      {
+       "label": "Comes after",
+       "value": "Nordrassil Root Cap ×10",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/250773/nordrassil-root-cap",
+         "name": "Nordrassil Root Cap",
+         "qty": "×10",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Bring back",
+       "value": "11,300 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-92069",
+     "name": "Claws That Rend, Tusks that Gore",
+     "levelText": "Level 58, from level 45",
+     "questText": "Bring the Claws of the Great Bear and the Tusks of the Unbroken to Ogtinc, in Azshara.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Claws of the Great BearTusks of the Unbroken",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/249697/claws-of-the-great-bear",
+         "name": "Claws of the Great Bear",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/249696/tusks-of-the-unbroken",
+         "name": "Tusks of the Unbroken",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "12,400 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/260213/great-bear-claw",
+       "name": "Great Bear Claw",
+       "type": "One-Hand, Fist Weapon"
+      },
+      {
+       "itemHref": "/item/260214/staff-of-wild-beasts",
+       "name": "Staff of Wild Beasts",
+       "type": "Two-Hand, Staff"
+      },
+      {
+       "itemHref": "/item/260215/wild-malleus",
+       "name": "Wild Malleus",
+       "type": "Two-Hand, Mace"
+      }
+     ]
+    },
+    {
+     "id": "quest-92066",
+     "name": "The Twin Bears",
+     "levelText": "Level 55, from level 47",
+     "questText": "Find the Totem of Ursoc and the Totem of Ursol inside Blackmaw Hold. Then, return them to Lorekeeper Nok at Ursolan.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Totem of UrsocTotem of Ursol",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/249694/totem-of-ursoc",
+         "name": "Totem of Ursoc",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/249693/totem-of-ursol",
+         "name": "Totem of Ursol",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "11,300 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279891/guidance-of-ursoc",
+       "name": "Guidance of Ursoc",
+       "type": "Back, Cloth"
+      },
+      {
+       "itemHref": "/item/279892/wisdom-of-ursol",
+       "name": "Wisdom of Ursol",
+       "type": "Back, Cloth"
+      }
+     ]
+    },
+    {
+     "id": "quest-97173",
+     "name": "Blackmaw Magic",
+     "levelText": "Level 59, from level 52",
+     "questText": "Recover a Blackmaw Ritual Totem from Blackmaw Hold.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Blackmaw Ritual Totem",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/276893/blackmaw-ritual-totem",
+         "name": "Blackmaw Ritual Totem",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "90s",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-97327",
+     "name": "Blackmaw Pouches",
+     "levelText": "Level 60, from level 55",
+     "questText": "Enter Blackmaw Hold and recover 5 Blackmaw Pouches for Ekkal at the Ruins of Eldarath in Azshara.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Blackmaw Pouch ×5",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/273050/blackmaw-pouch",
+         "name": "Blackmaw Pouch",
+         "qty": "×5",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "13,200 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "90s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  }
+ ]
 }

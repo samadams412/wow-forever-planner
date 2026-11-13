@@ -28,23 +28,30 @@ and update this file only for rules or architecture that changed.
 Forensic history: `03-Handoffs/project-history/2026-09-30-claude-md-archive.md`
 and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
 
-## Current state (2026-11-03)
-- Talent planner (9 classes, build codes v9), raid comp, reference section
+## Current state (2026-11-11)
+- Talent planner (9 classes, build codes v10), raid comp, reference section
   (racials, legacy perks, spellbooks, dungeons and loot, professions, crafting
   calculator, items, quests, world map), Beta Wrapped, blog: live.
-- Data: talents/spellbooks/racials from talentsforever 2026-11-03 (client build
-  70753; some talents follow Blizzard's 2 Nov notes ahead of the game data, and
-  14 vendor-placed talents carry `confidence: "estimated"`); items from foreverchanges 1.60.1.70707
-  (21,809 items); map data from client extract 70009.
+- Data: talents/spellbooks/racials from talentsforever 2026-11-11 (live build
+  1.60.1.70888 plus the 10 Nov hotfixes, all read from the game; the vendor's
+  `source` lines still say 70755, see Data-Sync-Runbook §1.2; no talent is
+  `estimated`); items from foreverchanges 1.60.1.70888
+  (22,300 items; quests 5,729); map data from client extract 70009. The 5
+  launch dungeons have rosters and quests but no loot yet (foreverchanges
+  publishes none).
 - **Partial:** gear planner (Warrior, level 30 only, not in nav/sitemap),
   guides (none written), Popular Builds (collection only), profession leveling
-  (2 of 11 verified), What's New (missing 70374/70425), world map (paused). Details:
+  (2 of 11 verified), What's New (missing 70374/70425 and the launch builds 70790–70888), world map (paused). Details:
   Roadmap → "Partially built".
 - No relational database: static JSON + MDX; Upstash Redis only for build
   tracking.
-- `main` matches `origin/main` at `ae5b036b`: the 11-03 talent sync
-  (`ab9ea775`) and the arrow-rendering fix (`ae5b036b`), pushed 2026-11-03
-  (`03-Handoffs/2026-11-03-commit-and-push.md`).
+- `origin/main` is at `ae5b036b` (pushed 2026-11-03). Branch
+  `talent-sync-2026-11-11` adds two commits (docs, header `z-30`) and the
+  **uncommitted** 11-11 talent sync and 11-11 item sync, both awaiting the
+  owner's review (`03-Handoffs/talents/2026-11-11-full-launch-talentsforever-sync.md`,
+  `03-Handoffs/data-pipeline/2026-11-11-full-launch-item-sync.md`; each lists
+  its own files).
+  Vercel deploys are live again (paid plan): a push to `main` ships.
 
 ## Standing rules
 - **No runtime-variable or full-file disk reads in server code.** Never read
@@ -102,11 +109,11 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
 
 ### Build codes (`lib/build-code.ts`)
 Positional: one base36 digit per talent, tier then col order, trees joined by
-`-`, with a leading version segment (currently **9**). Any change to a tree's
+`-`, with a leading version segment (currently **10**). Any change to a tree's
 membership **or order** needs a version bump, or old links decode onto the
 wrong talents.
 - Older versions decode against frozen orders `LEGACY_TREE_ORDER`,
-  `V2`…`V8_TREE_ORDER`, merged **per tree** (`mergeOrders`; an older snapshot of
+  `V2`…`V9_TREE_ORDER`, merged **per tree** (`mergeOrders`; an older snapshot of
   the same tree wins), then `LEGACY_ID_TRANSLATION` (removed → `null`; renamed
   or moved tree → new id), clamp to `maxRank`, and `repairPrereqs` drops points
   whose prereq is no longer met.
@@ -209,7 +216,9 @@ shared components. Steps use a functional `setIndex`. Banner dismissal key:
 - **Dungeons** (`data/dungeons/<id>.json`, 35): foreverchanges primary,
   wowtbc fallback, chosen **per dungeon per data type**, never blended per item
   (`bossLootSource`/`questSource`). Item records are baked in from the catalog,
-  so rebuild after every item pull. Change quest 96403's faction in the
+  so rebuild after every item pull. A dungeon whose foreverchanges roster has
+  empty `items` is onboarded anyway (boss cards say "No loot recorded … yet");
+  never attach drops by item name. Change quest 96403's faction in the
   foreverchanges source, not the generated file.
 - **Professions:** 8 crafting (Recipes/Leveling/Merchant's Favor/Camp) and 3
   gathering (separate page type, excluded from `getProfessionIds()`); fully

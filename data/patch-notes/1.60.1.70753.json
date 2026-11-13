@@ -5,14 +5,12 @@
   "summary": "Blizzard's last beta notes before launch cover every change since the October 15 update, including the October 28 and 30 hotfixes and the late-October racial pass. All three Rogue trees are reworked around a new Shank ability, Warrior Fury gains Reckless Swings and Improved Whirlwind, Shaman Elemental trades Lava Burst for Call of Thunder and renames Elemental Mastery to Lightning Mastery, the Paladin trees are rebuilt, Feral and Restoration Druid are reshaped, and damage goes up across the classes, with more health for higher level creatures to match.",
   "sourceLabel": "Blizzard's beta development notes (November 2)",
   "sourceUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9",
-  "sourceNote": "Blizzard's notes cover everything since the October 15 update, so this entry also covers build 70630 and the October 28 and 30 hotfixes. Entries ending in \"Not in Blizzard's notes\" are tooltip changes found only in the game data (talentsforever.com's 2026-11-03 pull of client build 70753). Where the notes give a new talent's row but not its column, the planner uses talentsforever's placement and the talent's tooltip says so.",
+  "sourceNote": "Blizzard's notes cover everything since the October 15 update, so this entry also covers build 70630 and the October 28 and 30 hotfixes. Entries ending in \"Not in Blizzard's notes\" are tooltip changes found only in the game data (talentsforever.com's 2026-11-03 pull of client build 70753). Where the notes gave a new talent's row but not its column, the planner first used talentsforever's placement; since the live realms' 3 Nov hotfixes it uses the game's own spots.",
   "pendingInData": [
-    "Shaman: Lightning Bolt's higher base damage, and Chain Lightning's higher damage and Mana cost. Only Chain Lightning's 2.5 sec cast time is in the tooltips so far.",
-    "Druid: Rip, Rake, Ferocious Bite and Pounce (about 25% more) and Starfire (about 40% more base damage). The tooltips still show the old numbers.",
     "Druid: Bear Form and Dire Bear Form's threat bonus (50% to 115%). Their tooltips don't show threat.",
-    "Hunter: Aimed Shot (about 110% more), Arcane Shot (about 30% more, 0.15 Attack Power coefficient), Serpent Sting (about 20% more, 5% Attack Power per tick) and Sniper Shot (100% more). The tooltips still show the old numbers.",
-    "Rogue: Deadly Poison and Instant Poison's doubled Attack Power coefficients, and Mutilate's higher flat damage per weapon (Blizzard gives no number).",
-    "Shaman: Maelstrom Weapon's doubled chance to trigger. It has no trainer tooltip to check against."
+    "Hunter: Arcane Shot's 0.15 Attack Power coefficient and Serpent Sting's 5% Attack Power per tick. The tooltips show the new base damage but not Attack Power.",
+    "Rogue: Deadly Poison and Instant Poison's doubled Attack Power coefficients. The tooltips don't show Attack Power.",
+    "Shaman: Maelstrom Weapon's doubled chance to trigger. The tooltip now gives a rate per minute but not the old one to compare."
   ],
   "classes": {
     "warrior": [

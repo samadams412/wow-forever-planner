@@ -87,31 +87,6 @@
       "icon": "spell_nature_enchantarmor"
     }
   ],
-  "warrior:fury_booming_voice": [
-    {
-      "name": "Piercing Howl",
-      "kind": "talent",
-      "source": "Talent · Fury, row 3",
-      "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
-      "icon": "spell_shadow_deathscream"
-    }
-  ],
-  "warrior:fury_raging_blows": [
-    {
-      "name": "Cleave",
-      "kind": "spell",
-      "source": "Warrior spell, rank 5",
-      "description": "A sweeping attack that does your weapon damage plus 50 to the target and a second nearby enemy.",
-      "icon": "ability_warrior_cleave"
-    },
-    {
-      "name": "Whirlwind",
-      "kind": "spell",
-      "source": "Warrior spell",
-      "description": "In a whirlwind of steel you attack up to 4 enemies within 8 yards, causing weapon damage from both melee weapons to each enemy.",
-      "icon": "ability_whirlwind"
-    }
-  ],
   "warrior:fury_improved_execute": [
     {
       "name": "Execute",
@@ -167,6 +142,13 @@
       "source": "Talent · Fury, row 5",
       "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
       "icon": "spell_shadow_deathpact"
+    },
+    {
+      "name": "Reckless Swings",
+      "kind": "talent",
+      "source": "Talent · Fury, row 4",
+      "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
+      "icon": "ability_warrior_bloodfrenzy"
     },
     {
       "name": "Bloodthirst",
@@ -820,7 +802,7 @@
       "name": "Arcane Shot",
       "kind": "spell",
       "source": "Hunter spell, rank 8",
-      "description": "An instant shot that causes 217 Arcane damage.",
+      "description": "An instant shot that causes 280 Arcane damage.",
       "icon": "ability_impalingbolt"
     }
   ],
@@ -838,7 +820,7 @@
       "name": "Serpent Sting",
       "kind": "spell",
       "source": "Hunter spell, rank 9",
-      "description": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+      "description": "Stings the target, causing 675 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
       "icon": "ability_hunter_quickshot"
     },
     {
@@ -877,7 +859,7 @@
       "name": "Serpent Sting",
       "kind": "spell",
       "source": "Hunter spell, rank 9",
-      "description": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+      "description": "Stings the target, causing 675 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
       "icon": "ability_hunter_quickshot"
     }
   ],
@@ -886,7 +868,7 @@
       "name": "Arcane Shot",
       "kind": "spell",
       "source": "Hunter spell, rank 8",
-      "description": "An instant shot that causes 217 Arcane damage.",
+      "description": "An instant shot that causes 280 Arcane damage.",
       "icon": "ability_impalingbolt"
     }
   ],
@@ -904,7 +886,7 @@
       "name": "Serpent Sting",
       "kind": "spell",
       "source": "Hunter spell, rank 9",
-      "description": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
+      "description": "Stings the target, causing 675 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
       "icon": "ability_hunter_quickshot"
     },
     {
@@ -927,7 +909,7 @@
       "name": "Aimed Shot",
       "kind": "spell",
       "source": "Hunter spell, rank 6",
-      "description": "An aimed shot that increases ranged damage by 166. Aimed Shot shares its cooldown with Multi-Shot.",
+      "description": "An aimed shot that increases ranged damage by 350. Aimed Shot shares its cooldown with Multi-Shot.",
       "icon": "inv_spear_07"
     },
     {
@@ -1050,14 +1032,14 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional amount with each weapon (Blizzard: the amount was also increased). Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     },
     {
       "name": "Ghostly Strike",
       "kind": "talent",
       "source": "Talent · Subtlety, row 4",
-      "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point. Also causes your next Ambush or Garrote cast within 7 seconds to not require Stealth.",
+      "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth. Awards 1 combo point.",
       "icon": "spell_shadow_curse"
     }
   ],
@@ -1105,21 +1087,21 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional amount with each weapon (Blizzard: the amount was also increased). Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     },
     {
       "name": "Ghostly Strike",
       "kind": "talent",
       "source": "Talent · Subtlety, row 4",
-      "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point. Also causes your next Ambush or Garrote cast within 7 seconds to not require Stealth.",
+      "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth. Awards 1 combo point.",
       "icon": "spell_shadow_curse"
     },
     {
       "name": "Hemorrhage",
       "kind": "talent",
       "source": "Talent · Subtlety, row 5",
-      "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and increases the damage of the caster's Rupture and Garrote abilities by 15%. Lasts 15 sec. Awards 1 Combo Point.",
+      "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
       "icon": "spell_shadow_lifedrain"
     }
   ],
@@ -1156,7 +1138,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional amount with each weapon (Blizzard: the amount was also increased). Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1175,7 +1157,7 @@
       "kind": "spell",
       "source": "Rogue spell, rank 2",
       "description": "Instantly strike with your off-hand weapon, dealing 50% weapon damage and generating 25 Energy. Shank cannot Miss.",
-      "icon": "inv_throwingknife_04"
+      "icon": "ability_theblackarrow"
     }
   ],
   "rogue:assassination_blood_splatter": [
@@ -1215,7 +1197,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional amount with each weapon (Blizzard: the amount was also increased). Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1299,7 +1281,7 @@
       "name": "Death Mark",
       "kind": "talent",
       "source": "Talent · Subtlety, row 7",
-      "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt up to a maximum increased by Attack Power and Critical Strike chance.",
+      "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n 1 point : 12% stored, 165 damage cap\n 2 points: 24% stored, 267 damage cap\n 3 points: 36% stored, 369 damage cap\n 4 points: 48% stored, 471 damage cap\n 5 points: 60% stored, 573 damage cap",
       "icon": "ability_creature_cursed_02"
     }
   ],
@@ -1315,7 +1297,7 @@
       "name": "Hemorrhage",
       "kind": "talent",
       "source": "Talent · Subtlety, row 5",
-      "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and increases the damage of the caster's Rupture and Garrote abilities by 15%. Lasts 15 sec. Awards 1 Combo Point.",
+      "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
       "icon": "spell_shadow_lifedrain"
     }
   ],
@@ -1324,7 +1306,7 @@
       "name": "Poised",
       "kind": "spell",
       "source": "Rogue spell",
-      "description": "When you are not in combat and have your maximum Energy, you will gain Poised. Poised reduces the Energy cost of your next Energy ability by 10.",
+      "description": "While at maximum Energy, and out of combat, reduce the Energy cost of your next ability by 10.",
       "icon": "ability_rogue_fleetfooted"
     }
   ],
@@ -1334,7 +1316,16 @@
       "kind": "spell",
       "source": "Rogue spell, rank 2",
       "description": "Instantly strike with your off-hand weapon, dealing 50% weapon damage and generating 25 Energy. Shank cannot Miss.",
-      "icon": "inv_throwingknife_04"
+      "icon": "ability_theblackarrow"
+    }
+  ],
+  "rogue:subtlety_camouflage": [
+    {
+      "name": "Stealth",
+      "kind": "spell",
+      "source": "Rogue spell, rank 4",
+      "description": "Allows the rogue to sneak around, but reduces your speed by 30%. Lasts until cancelled.",
+      "icon": "ability_stealth"
     }
   ],
   "rogue:subtlety_master_of_deception": [
@@ -1372,7 +1363,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional amount with each weapon (Blizzard: the amount was also increased). Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1519,7 +1510,7 @@
       "kind": "spell",
       "source": "Rogue spell, rank 2",
       "description": "Instantly strike with your off-hand weapon, dealing 50% weapon damage and generating 25 Energy. Shank cannot Miss.",
-      "icon": "inv_throwingknife_04"
+      "icon": "ability_theblackarrow"
     }
   ],
   "rogue:subtlety_death_mark": [
@@ -1895,14 +1886,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -1911,14 +1902,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     },
     {
@@ -1966,14 +1957,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -1982,14 +1973,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     },
     {
@@ -2005,14 +1996,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -2030,14 +2021,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -2046,14 +2037,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -2062,14 +2053,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     }
   ],
@@ -2183,14 +2174,14 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     },
     {
       "name": "Chain Lightning",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Hurls a lightning bolt at the enemy, dealing 119 to 133 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
+      "description": "Hurls a lightning bolt at the enemy, dealing 495 to 551 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
       "icon": "spell_nature_chainlightning"
     },
     {
@@ -2215,7 +2206,7 @@
       "name": "Stormstrike",
       "kind": "talent",
       "source": "Talent · Enhancement, row 4",
-      "description": "Instantly strike for 150% normalized weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
+      "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
       "icon": "ability_shaman_stormstrike"
     },
     {
@@ -2231,7 +2222,7 @@
       "name": "Lightning Bolt",
       "kind": "spell",
       "source": "Shaman spell, rank 10",
-      "description": "Casts a bolt of lightning at the target for 189 to 211 Nature damage.",
+      "description": "Casts a bolt of lightning at the target for 342 to 380 Nature damage.",
       "icon": "spell_nature_lightning"
     }
   ],
@@ -2723,7 +2714,7 @@
       "name": "Wrack",
       "kind": "talent",
       "source": "Talent · Affliction, row 7",
-      "description": "Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec.",
+      "description": "Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
       "icon": "ability_deathknight_hemorrhagicfever"
     }
   ],
@@ -2797,7 +2788,7 @@
       "name": "Wrack",
       "kind": "talent",
       "source": "Talent · Affliction, row 7",
-      "description": "Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec.",
+      "description": "Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
       "icon": "ability_deathknight_hemorrhagicfever"
     }
   ],
@@ -2827,7 +2818,7 @@
       "name": "Wrack",
       "kind": "talent",
       "source": "Talent · Affliction, row 7",
-      "description": "Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec.",
+      "description": "Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
       "icon": "ability_deathknight_hemorrhagicfever"
     },
     {
@@ -2857,8 +2848,52 @@
       "name": "Wrack",
       "kind": "talent",
       "source": "Talent · Affliction, row 7",
-      "description": "Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec.",
+      "description": "Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
       "icon": "ability_deathknight_hemorrhagicfever"
+    },
+    {
+      "name": "Corruption",
+      "kind": "spell",
+      "source": "Warlock spell, rank 7",
+      "description": "Corrupts the target, causing 438 Shadow damage over 18 sec.",
+      "icon": "spell_shadow_abominationexplosion"
+    },
+    {
+      "name": "Siphon Life",
+      "kind": "talent",
+      "source": "Talent · Affliction, row 5",
+      "description": "Transfers 11 health from the target to the caster every 3 sec. Lasts 30 sec.",
+      "icon": "spell_shadow_requiem"
+    },
+    {
+      "name": "Bane of Agony",
+      "kind": "spell",
+      "source": "Warlock spell, rank 6",
+      "description": "Afflicts the target with agony, causing 552 Shadow damage over 24 sec. This damage is dealt slowly at first, and builds up as the Bane reaches its full duration. Only one Bane per Warlock can be active on any one target.",
+      "icon": "spell_shadow_curseofsargeras"
+    }
+  ],
+  "warlock:affliction_wrack": [
+    {
+      "name": "Siphon Life",
+      "kind": "talent",
+      "source": "Talent · Affliction, row 5",
+      "description": "Transfers 11 health from the target to the caster every 3 sec. Lasts 30 sec.",
+      "icon": "spell_shadow_requiem"
+    },
+    {
+      "name": "Corruption",
+      "kind": "spell",
+      "source": "Warlock spell, rank 7",
+      "description": "Corrupts the target, causing 438 Shadow damage over 18 sec.",
+      "icon": "spell_shadow_abominationexplosion"
+    },
+    {
+      "name": "Bane of Agony",
+      "kind": "spell",
+      "source": "Warlock spell, rank 6",
+      "description": "Afflicts the target with agony, causing 552 Shadow damage over 24 sec. This damage is dealt slowly at first, and builds up as the Bane reaches its full duration. Only one Bane per Warlock can be active on any one target.",
+      "icon": "spell_shadow_curseofsargeras"
     }
   ],
   "warlock:demonology_improved_health_funnel": [
@@ -2875,7 +2910,7 @@
       "name": "Firebolt",
       "kind": "spell",
       "source": "Warlock spell, rank 7",
-      "description": "Deals 42 to 48 Fire damage to a target.",
+      "description": "Deals 43 to 47 Fire damage to a target.",
       "icon": "spell_fire_firebolt"
     },
     {
@@ -3257,7 +3292,7 @@
       "name": "Starfire",
       "kind": "spell",
       "source": "Druid spell, rank 7",
-      "description": "Causes 350 to 412 Arcane damage to the target.",
+      "description": "Causes 490 to 576 Arcane damage to the target.",
       "icon": "spell_arcane_starfire"
     }
   ],
@@ -3282,7 +3317,7 @@
       "name": "Starfire",
       "kind": "spell",
       "source": "Druid spell, rank 7",
-      "description": "Causes 350 to 412 Arcane damage to the target.",
+      "description": "Causes 490 to 576 Arcane damage to the target.",
       "icon": "spell_arcane_starfire"
     }
   ],
@@ -3328,7 +3363,7 @@
       "name": "Rake",
       "kind": "spell",
       "source": "Druid spell, rank 4",
-      "description": "Rake the target for 61 damage and an additional 102 damage over 9 sec. Awards 1 combo point.",
+      "description": "Rake the target for 76 damage and an additional 126 damage over 9 sec. Awards 1 combo point.",
       "icon": "ability_druid_disembowel"
     }
   ],
@@ -3369,7 +3404,7 @@
       "name": "Pounce",
       "kind": "spell",
       "source": "Druid spell, rank 3",
-      "description": "Pounce, stunning the target for 2 sec and causing 150 damage over 18 sec. Must be prowling and behind the target. Awards 1 combo point.",
+      "description": "Pounce, stunning the target for 2 sec and causing 186 damage over 18 sec. Must be prowling and behind the target. Awards 1 combo point.",
       "icon": "ability_druid_supriseattack"
     }
   ],
@@ -3378,7 +3413,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3415,7 +3450,7 @@
       "name": "Rake",
       "kind": "spell",
       "source": "Druid spell, rank 4",
-      "description": "Rake the target for 61 damage and an additional 102 damage over 9 sec. Awards 1 combo point.",
+      "description": "Rake the target for 76 damage and an additional 126 damage over 9 sec. Awards 1 combo point.",
       "icon": "ability_druid_disembowel"
     },
     {
@@ -3454,7 +3489,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3507,7 +3542,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3523,7 +3558,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3553,7 +3588,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3569,7 +3604,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {
@@ -3592,7 +3627,7 @@
       "name": "Ferocious Bite",
       "kind": "spell",
       "source": "Druid spell, rank 6",
-      "description": "Finishing move that causes damage per combo point and converts each extra point of energy into 2.7 additional damage. Damage is increased by your Attack Power.\n 1 point : 199-259 damage\n 2 points: 346-406 damage\n 3 points: 493-553 damage\n 4 points: 640-700 damage\n 5 points: 787-847 damage",
+      "description": "Finishing move that causes damage per combo point and converts each extra point of energy into 3.3 additional damage. Damage is increased by your Attack Power.\n 1 point : 245-321 damage\n 2 points: 426-502 damage\n 3 points: 607-683 damage\n 4 points: 788-864 damage\n 5 points: 969-1045 damage",
       "icon": "ability_druid_ferociousbite"
     }
   ],
@@ -3676,7 +3711,7 @@
       "name": "Bear Form",
       "kind": "spell",
       "source": "Druid spell",
-      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 180. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Bear Form, increasing Attack Power by 120, Armor contribution from items by 180%, and Health by 560. Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "ability_racial_bearform"
     },
     {

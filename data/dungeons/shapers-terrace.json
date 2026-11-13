@@ -12,9 +12,583 @@
  "confidence": null,
  "authorNotes": null,
  "backgroundImage": "https://foreverchanges.pro/wow-ui/dungeons/art-shapers-terrace.webp",
- "bossLootSource": null,
- "bosses": [],
- "questSource": null,
- "quests": [],
+ "bossLootSource": "foreverchanges",
+ "bosses": [
+  {
+   "name": "Titanosaur",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Ravasaur Hunters",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Thunderhoof",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Venomridge",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Direhorn Matriarch",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Cinder",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "King Op",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Snowtalon",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Bolt",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Vitrix",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Nanaya",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  }
+ ],
+ "questSource": "foreverchanges",
+ "quests": [
+  {
+   "id": "quest-95925",
+   "faction": "Alliance",
+   "name": "Mapping the Way Forward",
+   "level": null,
+   "minLevel": null,
+   "text": "Find Interesting Landmarks in Shaper's Terrace and fill out the explorer's map at each.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [],
+   "experience": "17,650 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Crystal-Infused Cleaver",
+     "slot": "One-Hand",
+     "type": "Axe",
+     "itemClass": 2,
+     "itemId": 279908,
+     "icon": "inv_axe_21",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tAxe",
+      "71 - 133 Damage\tSpeed 2.50",
+      "(40.8 damage per second)",
+      "+9 Spirit",
+      "+6 Strength",
+      "Equip: +7 Critical Strike Rating",
+      "Sell Price: 5g 42s 31c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Beastslayer's Trident",
+     "slot": "Two-Hand",
+     "type": "Polearm",
+     "itemClass": 2,
+     "itemId": 279910,
+     "icon": "inv_spear_04",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tPolearm",
+      "140 - 210 Damage\tSpeed 3.30",
+      "(53.0 damage per second)",
+      "+26 Agility",
+      "Equip: +33 Attack Power Vs Beasts",
+      "Equip: +16 Hit Rating",
+      "Sell Price: 6g 82s 97c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Faintly Glowing Orb",
+     "slot": "Held In Off-hand",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 279912,
+     "icon": "inv_misc_orb_01",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
+      "+8 Spirit",
+      "+13 Stamina",
+      "Equip: +11 Spell Power",
+      "Sell Price: 2g 20s 15c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95924",
+   "faction": "Alliance",
+   "name": "Panic at the Digsite",
+   "level": null,
+   "minLevel": null,
+   "text": "Slay 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge in Shaper's Terrace.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Slay",
+     "value": "Venomridge, Ravasaur Matriarch ×6, Ironhide Ravasaur ×8",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "17,650 XP in WoW Forever",
+   "money": "90s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Diemetradon Scale Spaulders",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 279903,
+     "icon": "inv_shoulder_28",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "274 Armor",
+      "+19 Stamina",
+      "Equip: +7 Critical Strike Rating",
+      "Equip: +15 Spell Power",
+      "Sell Price: 2g 58s 83c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Ravasaur Hide Footpads",
+     "slot": "Feet",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279905,
+     "icon": "inv_boots_05",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Feet\tLeather",
+      "120 Armor",
+      "+9 Strength",
+      "+14 Stamina",
+      "+11 Intellect",
+      "Equip: +7 Defense Rating",
+      "Sell Price: 1g 96s 17c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95928",
+   "faction": "Horde",
+   "name": "Crystalline Elements",
+   "level": null,
+   "minLevel": null,
+   "text": "Bring Mayena Earthseeker a Moist Crystal, a Charged Crystal, a Noxious Crystal and a Fiery Crystal from Shaper's Terrace.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Fiery CrystalCharged CrystalNoxious CrystalMoist Crystal",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/271894/fiery-crystal",
+       "name": "Fiery Crystal",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/271898/charged-crystal",
+       "name": "Charged Crystal",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/271902/noxious-crystal",
+       "name": "Noxious Crystal",
+       "qty": null,
+       "source": null
+      },
+      {
+       "itemHref": "/item/271912/moist-crystal",
+       "name": "Moist Crystal",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "17,650 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Crystalline Pauldrons",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 279904,
+     "icon": "inv_shoulder_26",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "274 Armor",
+      "+19 Stamina",
+      "Equip: +7 Critical Strike Rating",
+      "Equip: +15 Spell Power",
+      "Sell Price: 2g 59s 72c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Potent Treads",
+     "slot": "Feet",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279906,
+     "icon": "inv_boots_05",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Feet\tLeather",
+      "120 Armor",
+      "+9 Strength",
+      "+14 Stamina",
+      "+11 Intellect",
+      "Equip: +7 Defense Rating",
+      "Sell Price: 1g 96s 94c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-97049",
+   "faction": "Horde",
+   "name": "Essence of Seeping Slimes",
+   "level": null,
+   "minLevel": null,
+   "text": "Gather 8 Seeping Slime Essence in the Shaper's Terrace.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Seeping Slime Essence ×8",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/276235/seeping-slime-essence",
+       "name": "Seeping Slime Essence",
+       "qty": "×8",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "17,650 XP in WoW Forever",
+   "money": "90s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Slime-Resistant Shroud",
+     "slot": "Head",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279932,
+     "icon": "inv_helmet_29",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Head\tCloth",
+      "71 Armor",
+      "+16 Stamina",
+      "+19 Intellect",
+      "+11 Nature Resistance",
+      "Equip: +29 Healing",
+      "Equip: +10 Spell Damage",
+      "Sell Price: 1g 65s 9c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Reinforced Muck Protectors",
+     "slot": "Legs",
+     "type": "Plate",
+     "itemClass": 4,
+     "itemId": 279902,
+     "icon": "inv_pants_04",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Legs\tPlate",
+      "566 Armor",
+      "+22 Stamina",
+      "+18 Strength",
+      "Equip: +8 Defense Rating",
+      "Sell Price: 3g 99s 43c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-95926",
+   "faction": "Horde",
+   "name": "The Dark Crystal",
+   "level": null,
+   "minLevel": null,
+   "text": "Gather a colorless Drained Crystal Fragment near the Achromatic Crystal in the Shaper's Terrace.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [],
+   "experience": "6,600 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Crystal-Infused Cleaver",
+     "slot": "One-Hand",
+     "type": "Axe",
+     "itemClass": 2,
+     "itemId": 279908,
+     "icon": "inv_axe_21",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tAxe",
+      "71 - 133 Damage\tSpeed 2.50",
+      "(40.8 damage per second)",
+      "+9 Spirit",
+      "+6 Strength",
+      "Equip: +7 Critical Strike Rating",
+      "Sell Price: 5g 42s 31c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Beastslayer's Trident",
+     "slot": "Two-Hand",
+     "type": "Polearm",
+     "itemClass": 2,
+     "itemId": 279910,
+     "icon": "inv_spear_04",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tPolearm",
+      "140 - 210 Damage\tSpeed 3.30",
+      "(53.0 damage per second)",
+      "+26 Agility",
+      "Equip: +33 Attack Power Vs Beasts",
+      "Equip: +16 Hit Rating",
+      "Sell Price: 6g 82s 97c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Faintly Glowing Orb",
+     "slot": "Held In Off-hand",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 279912,
+     "icon": "inv_misc_orb_01",
+     "quality": 3,
+     "itemLevel": 62,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
+      "+8 Spirit",
+      "+13 Stamina",
+      "Equip: +11 Spell Power",
+      "Sell Price: 2g 20s 15c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  }
+ ],
  "pinMap": null
 }

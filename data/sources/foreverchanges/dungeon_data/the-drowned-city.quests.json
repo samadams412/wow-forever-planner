@@ -2,5 +2,394 @@
  "id": "the-drowned-city",
  "source": "foreverchanges.pro",
  "section": "quests",
- "groups": []
+ "groups": [
+  {
+   "groupNameFull": "Both factions2 quests",
+   "quests": [
+    {
+     "id": "quest-95789",
+     "name": "Shady Saltseers",
+     "levelText": "Level 40, from level 34",
+     "questText": "Collect 10 Voodoo Infused Artifacts from Saltseer pirates in the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Krazek, Stranglethorn Vale",
+       "mapRef": {
+        "name": "Krazek",
+        "href": "/map/eastern-kingdoms#pin=Krazek"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Voodoo-Infused Artifact ×10",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/270333/voodoo-infused-artifact",
+         "name": "Voodoo-Infused Artifact",
+         "qty": "×10",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "10,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "1g",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279882/rusted-troll-war-belt",
+       "name": "Rusted Troll War Belt",
+       "type": "Waist, Mail"
+      },
+      {
+       "itemHref": "/item/279930/saltseers-helm",
+       "name": "Saltseer's Helm",
+       "type": "Head, Leather"
+      }
+     ]
+    },
+    {
+     "id": "quest-95791",
+     "name": "The Saltseer Captain",
+     "levelText": "Level 40, from level 34",
+     "questText": "Slay 3 Saltseer Coroners and Captain Dreadrise in the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Krazek, Stranglethorn Vale",
+       "mapRef": {
+        "name": "Krazek",
+        "href": "/map/eastern-kingdoms#pin=Krazek"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Slay",
+       "value": "Captain Dreadrise, Saltseer Coroner ×3",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "10,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279883/mutinous-cuffs",
+       "name": "Mutinous Cuffs",
+       "type": "Wrist, Cloth"
+      },
+      {
+       "itemHref": "/item/279884/south-seas-shroud",
+       "name": "South Seas Shroud",
+       "type": "Back, Cloth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Alliance3 quests",
+   "quests": [
+    {
+     "id": "quest-95788",
+     "name": "Magics of the Drowned City",
+     "levelText": "Level 40, from level 30",
+     "questText": "Collect 5 I'lalai Fetishes from trolls in the Drowned City.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "I'lalai Fetish ×5",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/270343/ilalai-fetish",
+         "name": "I'lalai Fetish",
+         "qty": "×5",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "8,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-95787",
+     "name": "Take Two With Water",
+     "levelText": "Level 40, from level 30",
+     "questText": "Use the hide and charcoal to create rubbings of the tablets found in the Drowned City.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "The First Tablet of I'lalaiThe Second Tablet of I'lalaiThe Third Tablet of I'lalaiThe Fourth Tablet of I'lalai",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/270308/the-first-tablet-of-ilalai",
+         "name": "The First Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270309/the-second-tablet-of-ilalai",
+         "name": "The Second Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270310/the-third-tablet-of-ilalai",
+         "name": "The Third Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270311/the-fourth-tablet-of-ilalai",
+         "name": "The Fourth Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "8,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "1g 50s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-97130",
+     "name": "Ancient Gurubashi Secrets",
+     "levelText": "Level 40, from level 34",
+     "questText": "Recover an Ancient Gurubashi Idol from the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Archmage Timear, Alterac Mountains",
+       "mapRef": {
+        "name": "Archmage Timear",
+        "href": "/map/eastern-kingdoms#pin=Archmage%20Timear"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Ancient Gurubashi Idol",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/276894/ancient-gurubashi-idol",
+         "name": "Ancient Gurubashi Idol",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "10,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "50s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Horde3 quests",
+   "quests": [
+    {
+     "id": "quest-95776",
+     "name": "The Only Good Brinescale...",
+     "levelText": "Level 38, from level 30",
+     "questText": "Slay Var'Taka in the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Commander Aggro'gosh, Stranglethorn Vale",
+       "mapRef": {
+        "name": "Commander Aggro'gosh",
+        "href": "/map/eastern-kingdoms#pin=Commander%20Aggro&#x27;gosh"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Slay",
+       "value": "Var'Taka",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "9,500 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "1g 30s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279888/tidesoaked-leggings",
+       "name": "Tidesoaked Leggings",
+       "type": "Legs, Leather"
+      },
+      {
+       "itemHref": "/item/279889/naga-priestesss-mantle",
+       "name": "Naga Priestess's Mantle",
+       "type": "Shoulder, Cloth"
+      }
+     ]
+    },
+    {
+     "id": "quest-96774",
+     "name": "Ancient Gurubashi Idol",
+     "levelText": "Level 40, from level 30",
+     "questText": "Recover an Ancient Gurubashi Idol from the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Mazu'kon, Mulgore",
+       "mapRef": {
+        "name": "Mazu'kon",
+        "href": "/map/kalimdor#pin=Mazu&#x27;kon"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "Ancient Gurubashi Idol",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/276894/ancient-gurubashi-idol",
+         "name": "Ancient Gurubashi Idol",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "8,800 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-95775",
+     "name": "The Drowned City",
+     "levelText": "Level 40, from level 30",
+     "questText": "Use the hide and charcoal to create rubbings of the tablets found in the Drowned City.",
+     "fields": [
+      {
+       "label": "Starts",
+       "value": "Kin'weelay, Stranglethorn Vale",
+       "mapRef": {
+        "name": "Kin'weelay",
+        "href": "/map/eastern-kingdoms#pin=Kin&#x27;weelay"
+       },
+       "needItems": null
+      },
+      {
+       "label": "Bring back",
+       "value": "The First Tablet of I'lalaiThe Second Tablet of I'lalaiThe Third Tablet of I'lalaiThe Fourth Tablet of I'lalai",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/270308/the-first-tablet-of-ilalai",
+         "name": "The First Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270309/the-second-tablet-of-ilalai",
+         "name": "The Second Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270310/the-third-tablet-of-ilalai",
+         "name": "The Third Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/270311/the-fourth-tablet-of-ilalai",
+         "name": "The Fourth Tablet of I'lalai",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "8,450 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  }
+ ]
 }

@@ -2,5 +2,330 @@
  "id": "alcaz-prison",
  "source": "foreverchanges.pro",
  "section": "quests",
- "groups": []
+ "groups": [
+  {
+   "groupNameFull": "Both factions2 quests",
+   "quests": [
+    {
+     "id": "quest-96337",
+     "name": "More Valuable Than Gold",
+     "levelText": "Level 53, from level 48",
+     "questText": "Use the note provided by Mason Connery to find his hidden treasure.",
+     "fields": [
+      {
+       "label": "Experience",
+       "value": "11,550 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-96335",
+     "name": "The Man in the Iron Chains",
+     "levelText": "Level 53, from level 48",
+     "questText": "Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Ornate Shackle Key",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/274029/ornate-shackle-key",
+         "name": "Ornate Shackle Key",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "2,850 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Alliance3 quests",
+   "quests": [
+    {
+     "id": "quest-96772",
+     "name": "The Dragon's Journal",
+     "levelText": "Level 53, from level 46",
+     "questText": "Recover Zarla's Journal from the depths of Alcaz Prison.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Zarla's Journal",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/276890/zarlas-journal",
+         "name": "Zarla's Journal",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "14,400 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "80s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    },
+    {
+     "id": "quest-96381",
+     "name": "A Bit of Wet Work",
+     "levelText": "Level 53, from level 48",
+     "questText": "Enter the Alcaz Prison and slay 15  Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Ca'zass's Head",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/273883/cazasss-head",
+         "name": "Ca'zass's Head",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Slay",
+       "value": "Strashaz Soldier ×15, Strashaz Enchantress ×8",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "11,550 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "80s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279825/theramore-defenders-gauntlets",
+       "name": "Theramore Defender's Gauntlets",
+       "type": "Hands, Plate"
+      },
+      {
+       "itemHref": "/item/279826/marshdwellers-pants",
+       "name": "Marshdweller's Pants",
+       "type": "Legs, Cloth"
+      },
+      {
+       "itemHref": "/item/279829/naga-scale-spaulders",
+       "name": "Naga Scale Spaulders",
+       "type": "Shoulder, Mail"
+      }
+     ]
+    },
+    {
+     "id": "quest-96377",
+     "name": "State Secrets",
+     "levelText": "Level 53, from level 48",
+     "questText": null,
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Document Box",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/274041/document-box",
+         "name": "Document Box",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "6,550 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": null,
+     "rewardNotes": [],
+     "rewards": []
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Horde3 quests",
+   "quests": [
+    {
+     "id": "quest-96332",
+     "name": "A Little Payback",
+     "levelText": "Level 53, from level 48",
+     "questText": "Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sergeant Ulka.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Ca'zass's Head",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/273883/cazasss-head",
+         "name": "Ca'zass's Head",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Slay",
+       "value": "Strashaz Soldier ×15, Strashaz Enchantress ×8",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "9,700 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "80s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279824/korkron-battle-gauntlets",
+       "name": "Kor'kron Battle Gauntlets",
+       "type": "Hands, Plate"
+      },
+      {
+       "itemHref": "/item/279826/marshdwellers-pants",
+       "name": "Marshdweller's Pants",
+       "type": "Legs, Cloth"
+      },
+      {
+       "itemHref": "/item/279829/naga-scale-spaulders",
+       "name": "Naga Scale Spaulders",
+       "type": "Shoulder, Mail"
+      }
+     ]
+    },
+    {
+     "id": "quest-96334",
+     "name": "Blood Red Bandanas",
+     "levelText": "Level 53, from level 48",
+     "questText": "Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Blood Red Bandana ×8",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/274028/blood-red-bandana",
+         "name": "Blood Red Bandana",
+         "qty": "×8",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "9,700 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279448/bloodsplattered-bandana",
+       "name": "Bloodsplattered Bandana",
+       "type": "Head, Leather"
+      },
+      {
+       "itemHref": "/item/279473/makeshift-belt",
+       "name": "Makeshift Belt",
+       "type": "Waist, Cloth"
+      }
+     ]
+    },
+    {
+     "id": "quest-95483",
+     "name": "Thrall Needs to Know",
+     "levelText": "Level 53, from level 48",
+     "questText": "Bring word of Varian Wrynn's fate to Thrall in Orgrimmar.",
+     "fields": [
+      {
+       "label": "Comes after",
+       "value": "Step 3 of a chain that starts with The Honor of the Kor'kron",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "2,400 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279831/fatebound-buckler",
+       "name": "Fatebound Buckler",
+       "type": "Off Hand, Shield"
+      },
+      {
+       "itemHref": "/item/279833/couriers-clasp",
+       "name": "Courier's Clasp",
+       "type": ""
+      },
+      {
+       "itemHref": "/item/279474/dustwallow-dirk",
+       "name": "Dustwallow Dirk",
+       "type": "One-Hand, Dagger"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

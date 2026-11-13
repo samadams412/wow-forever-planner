@@ -2,5 +2,228 @@
  "id": "shapers-terrace",
  "source": "foreverchanges.pro",
  "section": "quests",
- "groups": []
+ "groups": [
+  {
+   "groupNameFull": "Alliance2 quests",
+   "quests": [
+    {
+     "id": "quest-95925",
+     "name": "Mapping the Way Forward",
+     "levelText": null,
+     "questText": "Find Interesting Landmarks in Shaper's Terrace and fill out the explorer's map at each.",
+     "fields": [
+      {
+       "label": "Experience",
+       "value": "17,650 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279908/crystal-infused-cleaver",
+       "name": "Crystal-Infused Cleaver",
+       "type": "One-Hand, Axe"
+      },
+      {
+       "itemHref": "/item/279910/beastslayers-trident",
+       "name": "Beastslayer's Trident",
+       "type": "Two-Hand, Polearm"
+      },
+      {
+       "itemHref": "/item/279912/faintly-glowing-orb",
+       "name": "Faintly Glowing Orb",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "id": "quest-95924",
+     "name": "Panic at the Digsite",
+     "levelText": null,
+     "questText": "Slay 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge in Shaper's Terrace.",
+     "fields": [
+      {
+       "label": "Slay",
+       "value": "Venomridge, Ravasaur Matriarch ×6, Ironhide Ravasaur ×8",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Experience",
+       "value": "17,650 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "90s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279903/diemetradon-scale-spaulders",
+       "name": "Diemetradon Scale Spaulders",
+       "type": "Shoulder, Mail"
+      },
+      {
+       "itemHref": "/item/279905/ravasaur-hide-footpads",
+       "name": "Ravasaur Hide Footpads",
+       "type": "Feet, Leather"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "groupNameFull": "Horde3 quests",
+   "quests": [
+    {
+     "id": "quest-95928",
+     "name": "Crystalline Elements",
+     "levelText": null,
+     "questText": "Bring Mayena Earthseeker a Moist Crystal, a Charged Crystal, a Noxious Crystal and a Fiery Crystal from Shaper's Terrace.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Fiery CrystalCharged CrystalNoxious CrystalMoist Crystal",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/271894/fiery-crystal",
+         "name": "Fiery Crystal",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/271898/charged-crystal",
+         "name": "Charged Crystal",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/271902/noxious-crystal",
+         "name": "Noxious Crystal",
+         "qty": null,
+         "source": null
+        },
+        {
+         "itemHref": "/item/271912/moist-crystal",
+         "name": "Moist Crystal",
+         "qty": null,
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "17,650 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279904/crystalline-pauldrons",
+       "name": "Crystalline Pauldrons",
+       "type": "Shoulder, Mail"
+      },
+      {
+       "itemHref": "/item/279906/potent-treads",
+       "name": "Potent Treads",
+       "type": "Feet, Leather"
+      }
+     ]
+    },
+    {
+     "id": "quest-97049",
+     "name": "Essence of Seeping Slimes",
+     "levelText": null,
+     "questText": "Gather 8 Seeping Slime Essence in the Shaper's Terrace.",
+     "fields": [
+      {
+       "label": "Bring back",
+       "value": "Seeping Slime Essence ×8",
+       "mapRef": null,
+       "needItems": [
+        {
+         "itemHref": "/item/276235/seeping-slime-essence",
+         "name": "Seeping Slime Essence",
+         "qty": "×8",
+         "source": null
+        }
+       ]
+      },
+      {
+       "label": "Experience",
+       "value": "17,650 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      },
+      {
+       "label": "Money",
+       "value": "90s",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279932/slime-resistant-shroud",
+       "name": "Slime-Resistant Shroud",
+       "type": "Head, Cloth"
+      },
+      {
+       "itemHref": "/item/279902/reinforced-muck-protectors",
+       "name": "Reinforced Muck Protectors",
+       "type": "Legs, Plate"
+      }
+     ]
+    },
+    {
+     "id": "quest-95926",
+     "name": "The Dark Crystal",
+     "levelText": null,
+     "questText": "Gather a colorless Drained Crystal Fragment near the Achromatic Crystal in the Shaper's Terrace.",
+     "fields": [
+      {
+       "label": "Experience",
+       "value": "6,600 XP in WoW Forever",
+       "mapRef": null,
+       "needItems": null
+      }
+     ],
+     "rewardHeading": "Choose one of",
+     "rewardNotes": [],
+     "rewards": [
+      {
+       "itemHref": "/item/279908/crystal-infused-cleaver",
+       "name": "Crystal-Infused Cleaver",
+       "type": "One-Hand, Axe"
+      },
+      {
+       "itemHref": "/item/279910/beastslayers-trident",
+       "name": "Beastslayer's Trident",
+       "type": "Two-Hand, Polearm"
+      },
+      {
+       "itemHref": "/item/279912/faintly-glowing-orb",
+       "name": "Faintly Glowing Orb",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

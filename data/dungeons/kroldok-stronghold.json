@@ -12,9 +12,751 @@
  "confidence": null,
  "authorNotes": null,
  "backgroundImage": "https://foreverchanges.pro/wow-ui/dungeons/art-kroldok-stronghold.webp",
- "bossLootSource": null,
- "bosses": [],
- "questSource": null,
- "quests": [],
+ "bossLootSource": "foreverchanges",
+ "bosses": [
+  {
+   "name": "Slavecrusher Grox",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Twilight Commander Zarmok",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Handler Ashka",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Nar'gurk",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  },
+  {
+   "name": "Overseer Mugg",
+   "kind": "boss",
+   "level": null,
+   "portraitUrl": null,
+   "items": [],
+   "trigger": null,
+   "abilities": []
+  }
+ ],
+ "questSource": "foreverchanges",
+ "quests": [
+  {
+   "id": "quest-94981",
+   "faction": "Both",
+   "name": "Key Ingredients",
+   "level": 41,
+   "minLevel": 38,
+   "text": "Bring 4 Thick Leather and 12 Iron Bars to Alphonse Dumas.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Thick Leather ×4Iron Bar ×12",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/4304/thick-leather",
+       "name": "Thick Leather",
+       "qty": "×4",
+       "source": null
+      },
+      {
+       "itemHref": "/item/3575/iron-bar",
+       "name": "Iron Bar",
+       "qty": "×12",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "3,300 XP in WoW Forever",
+   "money": "55s",
+   "rewardHeading": "Reward",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Krol'dok Compound Key",
+     "slot": null,
+     "type": "Key",
+     "itemClass": 13,
+     "itemId": 267089,
+     "icon": "inv_misc_key_11",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique",
+      "\tKey"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94984",
+   "faction": "Both",
+   "name": "Tome of Twilight",
+   "level": 44,
+   "minLevel": 39,
+   "text": "Kill Nar'gurk within Krol'dok Stronghold and recover any valuable information.",
+   "giver": {
+    "name": "11",
+    "location": "11,050 XP in WoW Forever",
+    "mapRef": null
+   },
+   "prereq": "Tome of Twilight",
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "",
+   "money": null,
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Twilight Initiate's Belt",
+     "slot": "Waist",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 279854,
+     "icon": "inv_belt_26",
+     "quality": 3,
+     "itemLevel": 46,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Waist\tLeather",
+      "77 Armor",
+      "+6 Stamina",
+      "+15 Agility",
+      "+7 Spirit",
+      "Sell Price: 52s 91c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Torn Cultist Cloak",
+     "slot": "Back",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279855,
+     "icon": "inv_misc_cape_19",
+     "quality": 3,
+     "itemLevel": 46,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Back\tCloth",
+      "33 Armor",
+      "+6 Stamina",
+      "+9 Intellect",
+      "Equip: +3 Mana Regeneration",
+      "Sell Price: 62s 99c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Indoctrinated Choker",
+     "slot": "Neck",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 279859,
+     "icon": "inv_jewelry_necklace_11",
+     "quality": 2,
+     "itemLevel": 46,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+6 Spirit",
+      "+5 Stamina",
+      "Equip: +8 Attack Power",
+      "Sell Price: 72s 7c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Convert's Bindings",
+     "slot": "Wrist",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 279860,
+     "icon": "inv_bracer_07",
+     "quality": 2,
+     "itemLevel": 46,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Wrist\tCloth",
+      "26 Armor",
+      "+7 Spirit",
+      "+5 Stamina",
+      "Equip: +5 Spell Power",
+      "Sell Price: 36s 16c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94982",
+   "faction": "Both",
+   "name": "Eye of Mugg",
+   "level": 45,
+   "minLevel": 40,
+   "text": "Infiltrate Krol'dok Stronghold and return to Commander Brant with proof of their leader's demise.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Eye of Mugg",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/267086/eye-of-mugg",
+       "name": "Eye of Mugg",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "11,500 XP in WoW Forever",
+   "money": "1g 30s",
+   "rewardHeading": "Choose one of",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Rock on Stick",
+     "slot": "One-Hand",
+     "type": "Mace",
+     "itemClass": 2,
+     "itemId": 279852,
+     "icon": "inv_hammer_09",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tMace",
+      "57 - 107 Damage\tSpeed 2.60",
+      "(31.5 damage per second)",
+      "+4 Strength",
+      "Chance on hit: Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec.",
+      "\"Need bigger rock. Maybe bigger stick too?\"",
+      "Sell Price: 2g 21s 68c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Stick No Rock",
+     "slot": "Two-Hand",
+     "type": "Staff",
+     "itemClass": 2,
+     "itemId": 279853,
+     "icon": "inv_staff_22",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tStaff",
+      "80 - 121 Damage\tSpeed 3.30",
+      "(30.5 damage per second)",
+      "+18 Spirit",
+      "+10 Strength",
+      "Equip: +22 Health Regeneration",
+      "Equip: +99 Healing",
+      "Equip: +33 Spell Damage",
+      "\"Need rock.\"",
+      "Sell Price: 2g 78s 15c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Bigger Rock on Bigger Stick",
+     "slot": "Two-Hand",
+     "type": "Mace",
+     "itemClass": 2,
+     "itemId": 279480,
+     "icon": "inv_mace_04",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tMace",
+      "112 - 168 Damage\tSpeed 3.40",
+      "(41.2 damage per second)",
+      "+14 Strength",
+      "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec.",
+      "\"That's more like it!\"",
+      "Sell Price: 2g 84s 48c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Rock on Stick",
+     "slot": "One-Hand",
+     "type": "Mace",
+     "itemClass": 2,
+     "itemId": 279852,
+     "icon": "inv_hammer_09",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tMace",
+      "57 - 107 Damage\tSpeed 2.60",
+      "(31.5 damage per second)",
+      "+4 Strength",
+      "Chance on hit: Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec.",
+      "\"Need bigger rock. Maybe bigger stick too?\"",
+      "Sell Price: 2g 21s 68c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Bigger Rock on Bigger Stick",
+     "slot": "Two-Hand",
+     "type": "Mace",
+     "itemClass": 2,
+     "itemId": 279480,
+     "icon": "inv_mace_04",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tMace",
+      "112 - 168 Damage\tSpeed 3.40",
+      "(41.2 damage per second)",
+      "+14 Strength",
+      "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec.",
+      "\"That's more like it!\"",
+      "Sell Price: 2g 84s 48c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    },
+    {
+     "name": "Stick No Rock",
+     "slot": "Two-Hand",
+     "type": "Staff",
+     "itemClass": 2,
+     "itemId": 279853,
+     "icon": "inv_staff_22",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tStaff",
+      "80 - 121 Damage\tSpeed 3.30",
+      "(30.5 damage per second)",
+      "+18 Spirit",
+      "+10 Strength",
+      "Equip: +22 Health Regeneration",
+      "Equip: +99 Healing",
+      "Equip: +33 Spell Damage",
+      "\"Need rock.\"",
+      "Sell Price: 2g 78s 15c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-96771",
+   "faction": "Alliance",
+   "name": "Vengeance of the Highborne",
+   "level": 45,
+   "minLevel": 37,
+   "text": "Travel to Krol'dok Stronghold and slay Zalfan Moonshadow.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Slay",
+     "value": "Zalfan Moonshadow",
+     "mapRef": null,
+     "needItems": null
+    }
+   ],
+   "experience": "11,500 XP in WoW Forever",
+   "money": "65s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94980",
+   "faction": "Alliance",
+   "name": "Krol'dok Moulding",
+   "level": 41,
+   "minLevel": 38,
+   "text": "Find someone in Farholde Keep who may know about the mould.",
+   "giver": {
+    "name": "From the item Krol'dok Moulding",
+    "location": "From the item Krol'dok Moulding",
+    "mapRef": null
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Krol'dok Moulding",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/267138/kroldok-moulding",
+       "name": "Krol'dok Moulding",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "3,300 XP in WoW Forever",
+   "money": "55s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94998",
+   "faction": "Alliance",
+   "name": "Curios of Curiosity",
+   "level": 42,
+   "minLevel": 38,
+   "text": "Bring the Satchel of Mementos to Melanie Sable.",
+   "giver": {
+    "name": "Ashe Amberhall",
+    "location": "Ashe Amberhall, Riverglades",
+    "mapRef": {
+     "name": "Ashe Amberhall",
+     "href": "/map/eastern-kingdoms#pin=Ashe%20Amberhall"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Satchel of Mementos",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/268036/satchel-of-mementos",
+       "name": "Satchel of Mementos",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "3,450 XP in WoW Forever",
+   "money": "55s",
+   "rewardHeading": "Reward",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Curio-Adorned Necklace",
+     "slot": "Neck",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 279850,
+     "icon": "inv_jewelry_necklace_04",
+     "quality": 3,
+     "itemLevel": 44,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+9 Intellect",
+      "+7 Spirit",
+      "Equip: +5 Spell Power",
+      "Sell Price: 69s 86c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94997",
+   "faction": "Alliance",
+   "name": "Lingering Essence",
+   "level": 42,
+   "minLevel": 38,
+   "text": "Bring the Satchel of Cursed Mementos to Ashe Amberhall in Farholde Keep.",
+   "giver": {
+    "name": "Sergeant Riftan",
+    "location": "Sergeant Riftan, Riverglades",
+    "mapRef": {
+     "name": "Sergeant Riftan",
+     "href": "/map/eastern-kingdoms#pin=Sergeant%20Riftan"
+    }
+   },
+   "prereq": "Step 2 of a chain that starts with Twilight Mementos (Sergeant Riftan, Riverglades)",
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Satchel of Cursed Mementos",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/268035/satchel-of-cursed-mementos",
+       "name": "Satchel of Cursed Mementos",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "3,450 XP in WoW Forever",
+   "money": "55s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94983",
+   "faction": "Alliance",
+   "name": "Twilight Mementos",
+   "level": 42,
+   "minLevel": 38,
+   "text": "Collect 8 Cultist Bangles from the Twilight's Hammer in Krol'dok Stronghold.",
+   "giver": {
+    "name": "Sergeant Riftan",
+    "location": "Sergeant Riftan, Riverglades",
+    "mapRef": {
+     "name": "Sergeant Riftan",
+     "href": "/map/eastern-kingdoms#pin=Sergeant%20Riftan"
+    }
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Twilight Bangle ×8",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/267234/twilight-bangle",
+       "name": "Twilight Bangle",
+       "qty": "×8",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "10,200 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94973",
+   "faction": "Horde",
+   "name": "Krol'dok Moulding",
+   "level": 41,
+   "minLevel": 38,
+   "text": "Find someone in Rog'mar who may know about the mould.",
+   "giver": {
+    "name": "From the item Krol'dok Moulding",
+    "location": "From the item Krol'dok Moulding",
+    "mapRef": null
+   },
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Krol'dok Moulding",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/267137/kroldok-moulding",
+       "name": "Krol'dok Moulding",
+       "qty": null,
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "3,300 XP in WoW Forever",
+   "money": "55s",
+   "rewardHeading": null,
+   "rewardNotes": [],
+   "rewards": [],
+   "source": "foreverchanges"
+  },
+  {
+   "id": "quest-94975",
+   "faction": "Horde",
+   "name": "A Token of Vengeance",
+   "level": 42,
+   "minLevel": 38,
+   "text": "Collect 15 Cultist Ears from the Twilight's Hammer in Krol'dok Stronghold.",
+   "giver": null,
+   "prereq": null,
+   "objectives": [
+    {
+     "label": "Bring back",
+     "value": "Cultist Ear ×15",
+     "mapRef": null,
+     "needItems": [
+      {
+       "itemHref": "/item/267091/cultist-ear",
+       "name": "Cultist Ear",
+       "qty": "×15",
+       "source": null
+      }
+     ]
+    }
+   ],
+   "experience": "8,200 XP in WoW Forever",
+   "money": null,
+   "rewardHeading": "Reward",
+   "rewardNotes": [],
+   "rewards": [
+    {
+     "name": "Semblance of Twilight",
+     "slot": "Neck",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 267090,
+     "icon": "inv_misc_ear_human_01",
+     "quality": 2,
+     "itemLevel": 44,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+8 Stamina",
+      "Equip: +8 Block Value",
+      "Sell Price: 61s 45c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "foreverchanges"
+    }
+   ],
+   "source": "foreverchanges"
+  }
+ ],
  "pinMap": null
 }

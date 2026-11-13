@@ -190,7 +190,7 @@
           "col": 1,
           "maxRank": 1,
           "ranks": [
-            "A brutal attack that deals 40% weapon damage. Deals an additional 80% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
+            "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -333,8 +333,8 @@
           "col": 1,
           "maxRank": 2,
           "ranks": [
-            "Reduces the global cooldown and cast time of your Slam ability by 0.25 sec. In addition, Slam no longer interrupts or delays your melee swing and Slam's cooldown is reduced by 2.5 sec.",
-            "Reduces the global cooldown and cast time of your Slam ability by 0.50 sec. In addition, Slam no longer interrupts or delays your melee swing and Slam's cooldown is reduced by 5.0 sec."
+            "Reduces the cooldown of your Slam ability by 2.5 sec, the cast time and global cooldown by 0.25 sec, and Slam no longer interrupts or delays your melee swing.",
+            "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -440,11 +440,11 @@
           "col": 2,
           "maxRank": 5,
           "ranks": [
-            "Increases the area of effect of your Shouts by 10% and reduces their Rage cost by 5%. Also reduces the Rage cost of Piercing Howl by 5%.",
-            "Increases the area of effect of your Shouts by 20% and reduces their Rage cost by 10%. Also reduces the Rage cost of Piercing Howl by 10%.",
-            "Increases the area of effect of your Shouts by 30% and reduces their Rage cost by 15%. Also reduces the Rage cost of Piercing Howl by 15%.",
-            "Increases the area of effect of your Shouts by 40% and reduces their Rage cost by 20%. Also reduces the Rage cost of Piercing Howl by 20%.",
-            "Increases the area of effect of your Shouts by 50% and reduces their Rage cost by 25%. Also reduces the Rage cost of Piercing Howl by 25%."
+            "Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%.",
+            "Increases the area of effect of your Shouts by 20% and reduces the Rage cost by of your Shouts and Howls by 10%.",
+            "Increases the area of effect of your Shouts by 30% and reduces the Rage cost by of your Shouts and Howls by 15%.",
+            "Increases the area of effect of your Shouts by 40% and reduces the Rage cost by of your Shouts and Howls by 20%.",
+            "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -633,24 +633,6 @@
           "passive": true
         },
         {
-          "id": "fury_raging_blows",
-          "name": "Raging Blows",
-          "tier": 4,
-          "col": 2,
-          "maxRank": 1,
-          "ranks": [
-            "Reduces the Rage cost of your Cleave and Whirlwind abilities by 3."
-          ],
-          "confidence": "confirmed",
-          "prereq": null,
-          "status": "new",
-          "icon": "ability_whirlwind",
-          "classic": {
-            "status": "new"
-          },
-          "passive": true
-        },
-        {
           "id": "fury_enrage",
           "name": "Enrage",
           "tier": 3,
@@ -663,8 +645,7 @@
             "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack.",
             "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack."
           ],
-          "confidence": "estimated",
-          "confidenceNote": "Blizzard's development notes of 2 Nov give this talent's row but not its column. The column is talentsforever's placement until the live game shows it.",
+          "confidence": "confirmed",
           "prereq": null,
           "status": "changed",
           "icon": "spell_shadow_unholyfrenzy",
@@ -778,7 +759,7 @@
           "id": "fury_flurry",
           "name": "Flurry",
           "tier": 6,
-          "col": 2,
+          "col": 3,
           "maxRank": 3,
           "ranks": [
             "Increases your melee attack speed by 10% for your next 3 swings after dealing a melee critical strike.",
@@ -806,8 +787,8 @@
           "col": 3,
           "maxRank": 2,
           "ranks": [
-            "Your Enrage, Berserker Rage, Bloodrage, Death Wish, and Bloodthirst abilities cause your next 3 melee attacks to restore 0.5% of your maximum Health.",
-            "Your Enrage, Berserker Rage, Bloodrage, Death Wish, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health."
+            "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 0.5% of your maximum Health.",
+            "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health."
           ],
           "confidence": "confirmed",
           "prereq": {
@@ -853,37 +834,35 @@
           "id": "fury_reckless_swings",
           "name": "Reckless Swings",
           "tier": 4,
-          "col": 3,
+          "col": 2,
           "maxRank": 1,
           "ranks": [
-            "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 seconds."
+            "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
           ],
-          "confidence": "estimated",
-          "confidenceNote": "Blizzard's development notes of 2 Nov give this talent's row but not its column. The column is talentsforever's placement until the live game shows it.",
+          "confidence": "confirmed",
           "prereq": null,
           "status": "new",
-          "icon": "ability_warrior_endlessrage",
+          "icon": "ability_warrior_bloodfrenzy",
           "classic": {
             "status": "new"
           },
           "passive": false,
-          "cost": "25% of base health | 15 sec cooldown"
+          "cost": "Instant | 15 sec cooldown"
         },
         {
           "id": "fury_improved_whirlwind",
           "name": "Improved Whirlwind",
           "tier": 6,
-          "col": 3,
+          "col": 1,
           "maxRank": 2,
           "ranks": [
-            "Reduces the cooldown of your Whirlwind ability by 1 second and increases the damage it deals to the closest enemy by 15%.",
-            "Reduces the cooldown of your Whirlwind ability by 2 seconds and increases the damage it deals to the closest enemy by 30%."
+            "Reduces the cooldown of your Whirlwind ability by 1 sec and increases the damage it deals to the closest enemy by 15%.",
+            "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%."
           ],
-          "confidence": "estimated",
-          "confidenceNote": "Blizzard's development notes of 2 Nov give this talent's row but not its column. The column is talentsforever's placement until the live game shows it.",
+          "confidence": "confirmed",
           "prereq": null,
           "status": "new",
-          "icon": "ability_warrior_bladestorm",
+          "icon": "ability_whirlwind",
           "classic": {
             "status": "new"
           },

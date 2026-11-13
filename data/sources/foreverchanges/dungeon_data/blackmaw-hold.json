@@ -1,0 +1,76 @@
+{
+ "id": "blackmaw-hold",
+ "bosses": [
+  {
+   "name": "Withermaw",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Impaan the Imprisoner",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Elder Shaman Bloodmane",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Bonesnout the Unbroken",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Varrox Bleakhoof",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Blackmaw Behemoth",
+   "kind": "boss",
+   "items": []
+  },
+  {
+   "name": "Unbound Spirit",
+   "kind": "boss",
+   "items": []
+  }
+ ],
+ "hints": [
+  {
+   "i": 273050,
+   "n": "Blackmaw Pouch",
+   "q": 1,
+   "l": 1,
+   "r": 0,
+   "s": null,
+   "c": 15,
+   "u": 0,
+   "t": "new",
+   "k": "inv_misc_bag_03",
+   "x": [
+    "\tJunk",
+    "\"These may be gathered for the Blackmaw furbolgs in Ursolan to earn their trust.\"",
+    "Sell Price: 2s"
+   ]
+  },
+  {
+   "i": 276893,
+   "n": "Blackmaw Ritual Totem",
+   "q": 1,
+   "l": 1,
+   "r": 1,
+   "s": null,
+   "c": 12,
+   "u": 0,
+   "t": "new",
+   "k": "spell_nature_agitatingtotem",
+   "x": [
+    "Quest Item",
+    "Unique",
+    "\tQuest"
+   ]
+  }
+ ]
+}

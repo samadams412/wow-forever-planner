@@ -149,21 +149,27 @@ test("leadingTreeIndex: null at 0/0/0, null on a tie, the max otherwise", () => 
 });
 
 test("prereqConnector: straight clear paths only", () => {
-  const rogue = JSON.parse(
-    fs.readFileSync(path.join(import.meta.dirname, "..", "data", "talents", "rogue.json"), "utf8")
-  ) as ClassTalentData;
-  const find = (data: ClassTalentData, treeName: string, id: string) => {
-    const tree = data.trees.find((t) => t.name === treeName)!;
-    return { tree, t: tree.talents.find((x) => x.id === id)! };
+  const conn = (t: TalentTree, id: string) => {
+    const talent = t.talents.find((x) => x.id === id)!;
+    return prereqConnector(t, talent, t.talents.find((x) => x.id === talent.prereq!.id)!);
   };
-  const conn = (data: ClassTalentData, treeName: string, id: string) => {
-    const { tree, t } = find(data, treeName, id);
-    return prereqConnector(tree, t, tree.talents.find((x) => x.id === t.prereq!.id)!);
-  };
+  const fury = tree("Fury");
   // Clear column: Shield Slam <- Concussion Blow.
-  assert.equal(conn(warrior, "Protection", "protection_shield_slam"), "column");
-  // A talent on the line: Gore Drinker <- Blood Craze passes Reckless Swings.
-  assert.equal(conn(warrior, "Fury", "fury_gore_drinker"), null);
-  // Different column: Dual Wield Specialization (col 4) <- Precision (col 3).
-  assert.equal(conn(rogue, "Combat", "combat_dual_wield_specialization"), null);
+  assert.equal(conn(tree("Protection"), "protection_shield_slam"), "column");
+  // Clear column: Gore Drinker (r5c3) <- Blood Craze (r3c3).
+  assert.equal(conn(fury, "fury_gore_drinker"), "column");
+  // Since 2026-11-11 no live prereq is blocked or off-column, so both null
+  // cases move a real talent. A talent on the line: Reckless Swings back at
+  // r4c3 (its 11-03 spot) sits between Gore Drinker and Blood Craze.
+  const blocked = {
+    ...fury,
+    talents: fury.talents.map((x) => (x.id === "fury_reckless_swings" ? { ...x, col: 3 } : x)),
+  };
+  assert.equal(conn(blocked, "fury_gore_drinker"), null);
+  // Different column and row: Gore Drinker moved to r5c4.
+  const offset = {
+    ...fury,
+    talents: fury.talents.map((x) => (x.id === "fury_gore_drinker" ? { ...x, col: 4 } : x)),
+  };
+  assert.equal(conn(offset, "fury_gore_drinker"), null);
 });

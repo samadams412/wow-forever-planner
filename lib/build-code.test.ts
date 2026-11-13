@@ -28,7 +28,7 @@ test("encodeBuild -> decodeBuild round-trips a current-version build", () => {
     protection_shield_slam: 1,
   };
   const code = encodeBuild(warrior, ranks);
-  assert.match(code, /^9-/); // CURRENT_VERSION
+  assert.match(code, /^10-/); // CURRENT_VERSION
   assert.deepEqual(decodeBuild(warrior, code), ranks);
 });
 
@@ -280,5 +280,29 @@ test("decodeBuild (version 8 code) carries renamed talents, drops removals and L
   const v8Elemental = "5" + "0".repeat(11) + "1" + "00" + "1";
   assert.deepEqual(decodeBuild(shaman, ["8", v8Elemental, "", ""].join("-")), {
     elemental_convection: 5,
+  });
+});
+
+test("decodeBuild (version 9 code) follows the 2026-11-11 column swaps and drops Raging Blows", () => {
+  // V9_TREE_ORDER.warrior.Fury: 9 = raging_blows (removed), 10 = reckless_swings,
+  // 16 = flurry, 17 = improved_whirlwind (all three changed column).
+  assert.deepEqual(decodeBuild(warrior, ["9", "", "0000000002100000320", ""].join("-")), {
+    fury_reckless_swings: 1,
+    fury_flurry: 3,
+    fury_improved_whirlwind: 2,
+  });
+  // V9 Combat: 5 = precision, 12 = aggression, 13 = weapon_expertise (now needs
+  // 3 Precision), 16 = dual_wield_specialization.
+  assert.deepEqual(decodeBuild(rogue, ["9", "", "0000030000003200200", ""].join("-")), {
+    combat_precision: 3,
+    combat_aggression: 3,
+    combat_weapon_expertise: 2,
+    combat_dual_wield_specialization: 2,
+  });
+  // V9 Subtlety: 3 = camouflage, 4 = dirty_deeds, 10 = ghostly_strike.
+  assert.deepEqual(decodeBuild(rogue, ["9", "", "", "00032000001"].join("-")), {
+    subtlety_camouflage: 3,
+    subtlety_dirty_deeds: 2,
+    subtlety_ghostly_strike: 1,
   });
 });

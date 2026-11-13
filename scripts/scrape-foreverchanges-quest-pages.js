@@ -110,7 +110,8 @@ async function buildManifest() {
     try {
       const html = await fetchText(url);
       const ids = new Set();
-      for (const m of html.matchAll(/href="\/quest\/(\d+)"/g)) ids.add(m[1]);
+      // Since launch (2026-11-11) links carry a slug: /quest/<id>/<name>.
+      for (const m of html.matchAll(/href="\/quest\/(\d+)(?:\/[^"]*)?"/g)) ids.add(m[1]);
       perCategoryCounts[category] = ids.size;
       for (const id of ids) {
         if (!idToPages.has(id)) idToPages.set(id, new Set());
