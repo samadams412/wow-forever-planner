@@ -3005,6 +3005,64 @@
    "abilities": []
   },
   {
+   "name": "Lord Valthalak",
+   "kind": "rare",
+   "level": 62,
+   "portraitUrl": null,
+   "items": [
+    {
+     "name": "Ironweave Cowl",
+     "slot": "Head",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 22302,
+     "icon": "inv_helmet_30",
+     "quality": 3,
+     "itemLevel": 63,
+     "requiredLevel": 58,
+     "tooltip": [
+      "Binds when picked up",
+      "Head\tCloth",
+      "73 Armor",
+      "+24 Stamina",
+      "+15 Intellect",
+      "+130 Armor",
+      "Classes: Priest, Mage, Warlock",
+      "Requires Level 58",
+      "Equip: +11 Spell Power",
+      "Ironweave Battlesuit (0/8)",
+      "(2) Set: +200 Armor.",
+      "(3) Set: Decreases the magical resistances of your spell targets by 5.",
+      "(4) Set: Reduces the hit chance of Silence and Interrupt effects against you by 10%.",
+      "(5) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+      "(6) Set: The Ironweave hardens under duress, reducing damage taken while Stunned by 15%.",
+      "Sell Price: 1g 72s 74c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Head\tCloth",
+      "73 Armor",
+      "+24 Stamina",
+      "+15 Intellect",
+      "Classes: Priest, Mage, Warlock",
+      "Requires Level 58",
+      "Ironweave Battlesuit (0/8)",
+      "(4) Set: Increases your chance to resist Silence and Interrupt effects by 10%.",
+      "(8) Set: +200 Armor.",
+      "Sell Price: 1g 75s 49c"
+     ],
+     "status": "changed",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    }
+   ],
+   "trigger": null,
+   "abilities": []
+  },
+  {
    "name": "Trash mobs",
    "kind": "trash",
    "level": null,

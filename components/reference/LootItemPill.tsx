@@ -192,6 +192,14 @@ export default function LootItemPill({
           New
         </span>
       )}
+      {!iconOnly && item.source === "forever-dungeon-journal" && (
+        <span
+          title="Reported by players (ForeverDungeonJournal addon), not read from the game client"
+          className="rounded-sm border border-amber-400/50 px-1 text-[9px] font-semibold uppercase tracking-wide text-amber-300"
+        >
+          Reported
+        </span>
+      )}
       {pos &&
         isClaimed &&
         createPortal(

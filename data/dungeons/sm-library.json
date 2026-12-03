@@ -2265,5 +2265,33 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Scarlet Monastery: Library in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/scarlet-monastery-2.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Houndmaster Loksey",
+      "xPct": 30.2,
+      "yPct": 84.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2040.webp"
+     },
+     {
+      "label": "Arcanist Doan",
+      "xPct": 83.5,
+      "yPct": 74,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/5266.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

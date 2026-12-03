@@ -312,6 +312,128 @@ function buildPinMap(fcSlug) {
   };
 }
 
+// ---- ForeverDungeonJournal addon (data/sources/forever-dungeon-journal/) ----
+// A third, ADDITIVE source on top of whichever source won above. It never
+// removes or moves anything already on a page; it only:
+//   - adds drops that appear nowhere in the dungeon yet (an item foreverchanges
+//     already attributes to another boss is left where it is),
+//   - adds bosses/rares the roster lacks, and fills null boss levels,
+//   - supplies the pin map where foreverchanges has none.
+// This is a deliberate exception to the one-source-per-dungeon rule above,
+// decided 2026-11-13 by the site owner; every added item carries
+// source "forever-dungeon-journal" so pages can say where it came from.
+// Launch dungeons (foreverchanges has no loot for them) get only the drops the
+// addon's notes back with a sighting or a Wowhead "Dropped by" table: probable
+// rows are never used, and launch-loot-exclusions.json lists the reviewed rest.
+const FDJ_DIR = path.join(ROOT, "data", "sources", "forever-dungeon-journal");
+const JOURNAL = readJsonIfExists(path.join(FDJ_DIR, "journal.json"));
+const FDJ_EXCLUDED = new Set(
+  (readJsonIfExists(path.join(FDJ_DIR, "launch-loot-exclusions.json"))?.excluded ?? []).map((e) => `${e.dungeon}|${e.itemId}`)
+);
+const FDJ_ITEM_SOURCE = "forever-dungeon-journal";
+const SANTIAGO_REYES = { artistName: "Santiago Reyes", artistUrl: "https://asguevara433.wixsite.com/srmaps" };
+const FDJ_CREDIT = "Boss positions from the ForeverDungeonJournal addon by Exehn";
+
+function parseBossLevel(s) {
+  const m = String(s ?? "").match(/^(\d+)(?:-(\d+))?$/);
+  if (!m) return null;
+  return m[2] ? [Number(m[1]), Number(m[2])] : Number(m[1]);
+}
+
+// Addon boss name -> our row's name where neither the name nor the addon's
+// aliases match. Each needs evidence.
+const FDJ_BOSS_RENAMES = {
+  // SOURCES.txt: "Knucklebone Ring (274614) from Deathless Marrow, in the Deathless Guardians encounter".
+  "Deathless Marrow": "Deathless Guardians",
+};
+
+// Our boss row for an addon boss: by name or any of the addon's aliases,
+// ignoring our "Ring of Law: " prefix. Trash groups match our trash row.
+function findOurBoss(bosses, ab) {
+  if (ab.kind === "trash") return bosses.find((b) => b.kind === "trash") ?? null;
+  const keys = new Set([ab.name, ...ab.aliases, FDJ_BOSS_RENAMES[ab.name]].filter(Boolean).map(normName));
+  return bosses.find((b) => b.kind !== "trash" && keys.has(normName(b.name.replace(/^Ring of Law: /, "")))) ?? null;
+}
+
+// Mutates `bosses`. Returns counts for the build report.
+function mergeJournalLoot(bosses, fdjName) {
+  const jd = JOURNAL?.dungeons[fdjName];
+  const stats = { items: 0, bosses: 0, levels: 0, skipped: [] };
+  if (!jd) return stats;
+  const isLaunch = bosses.every((b) => b.items.length === 0); // foreverchanges has no loot here
+  const alreadyListed = new Set(bosses.flatMap((b) => b.items.map((i) => i.itemId)));
+  const firstNonBoss = () => {
+    const i = bosses.findIndex((b) => b.kind !== "boss" && b.kind !== "rare");
+    return i === -1 ? bosses.length : i;
+  };
+  for (const ab of jd.bosses) {
+    const candidates = [...ab.loot, ...ab.sharedLoot].filter((it) => {
+      if (!it.itemId) return false;
+      if (isLaunch && FDJ_EXCLUDED.has(`${fdjName}|${it.itemId}`)) return false;
+      if (alreadyListed.has(it.itemId)) return false;
+      const raw = ITEMS_BY_ID.get(it.itemId);
+      // "missing" in a loot list reads as "no longer drops" -- the opposite of what the addon says.
+      if (!raw || raw.t === "missing") {
+        stats.skipped.push(`${ab.name}: ${it.itemId} ${it.name} (${raw ? "catalog status missing" : "not in item catalog"})`);
+        return false;
+      }
+      return true;
+    });
+    let boss = findOurBoss(bosses, ab);
+    if (!boss) {
+      // "Morphaz & Hazzas" when we list both separately: which one drops what is unknown.
+      const parts = ab.name.split(/\s+(?:&|and)\s+/);
+      if (parts.length > 1 && parts.every((p) => bosses.some((b) => normName(b.name) === normName(p)))) {
+        if (candidates.length) stats.skipped.push(`${ab.name}: ${candidates.length} item(s), combined row we list as separate bosses`);
+        continue;
+      }
+      if (!candidates.length) continue; // a roster row with nothing to show adds nothing
+      boss = { name: ab.kind === "trash" ? "Trash mobs" : ab.name, kind: ab.kind, level: parseBossLevel(ab.level), portraitUrl: null, items: [], trigger: null, abilities: [] };
+      if (ab.kind === "trash") bosses.push(boss);
+      else bosses.splice(firstNonBoss(), 0, boss);
+      stats.bosses++;
+    } else if (boss.level == null && parseBossLevel(ab.level) != null) {
+      boss.level = parseBossLevel(ab.level);
+      stats.levels++;
+    }
+    for (const it of candidates) {
+      if (boss.items.some((i) => i.itemId === it.itemId)) continue;
+      boss.items.push({ ...fcItemToUnified(ITEMS_BY_ID.get(it.itemId)), source: FDJ_ITEM_SOURCE });
+      stats.items++;
+    }
+  }
+  return stats;
+}
+
+// The addon's pin map, used only where foreverchanges has none. Pin labels use
+// our boss names so the loot list and map highlight each other.
+function buildJournalPinMap(fdjName, dungeonName, bosses) {
+  const jm = JOURNAL?.maps[fdjName];
+  const jd = JOURNAL?.dungeons[fdjName];
+  if (!jm || !jd) return null;
+  const floors = jm.floors.map((f) => ({ name: null, src: f.src, width: f.width, height: f.height, pins: [] }));
+  const pct = (v) => Math.round(v * 1000) / 10;
+  for (const p of jm.bosses) {
+    const ab = jd.bosses.find((b) => b.name === p.name) ?? { name: p.name, aliases: [], kind: "boss" };
+    const ours = findOurBoss(bosses, ab);
+    floors[p.floor - 1]?.pins.push({
+      label: ours?.name ?? p.name,
+      xPct: pct(p.x),
+      yPct: pct(p.y),
+      kind: ours?.kind === "rare" ? "rare" : "boss",
+      portraitUrl: ours?.portraitUrl ?? null,
+    });
+  }
+  if (jm.entrance) floors[jm.entrance.floor - 1]?.pins.push({ label: "Entrance", xPct: pct(jm.entrance.x), yPct: pct(jm.entrance.y), kind: "entrance", portraitUrl: null });
+  const byReyes = jm.floors.some((f) => f.art === "santiago-reyes");
+  return {
+    alt: `Map of ${dungeonName} in WoW Forever, with where each boss stands`,
+    attribution: byReyes ? SANTIAGO_REYES : null,
+    credit: byReyes ? FDJ_CREDIT : `Game map art. ${FDJ_CREDIT}`,
+    floors,
+  };
+}
+
 // A foreverchanges quest-group header is rendered as one text blob, e.g.
 // "Alliance2 quests" or "Both factions9 quests" -- pull the faction word(s)
 // back out of it rather than trying to re-derive faction from quest content.
@@ -417,7 +539,8 @@ function main() {
     }
     const { source: bossLootSource, bosses } = buildBosses(dungeon.id, map.fc, dungeon.name);
     const { source: questSource, quests } = buildQuests(dungeon.id, map.fc);
-    const pinMap = buildPinMap(map.fc);
+    const journal = mergeJournalLoot(bosses, map.fdj);
+    const pinMap = buildPinMap(map.fc) ?? buildJournalPinMap(map.fdj, dungeon.name, bosses);
 
     const out = {
       id: dungeon.id,
@@ -450,7 +573,9 @@ function main() {
       questSource,
       questCount: quests.length,
       hasPinMap: !!pinMap,
+      journal: { items: journal.items, bosses: journal.bosses, levels: journal.levels, skipped: journal.skipped.length },
     });
+    for (const s of journal.skipped) console.error(`  journal skip ${dungeon.id}: ${s}`);
   }
 
   console.log(JSON.stringify(report, null, 1));

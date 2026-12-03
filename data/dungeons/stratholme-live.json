@@ -1224,6 +1224,63 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Scarlet Malice",
+     "slot": "One-Hand",
+     "type": "Mace",
+     "itemClass": 2,
+     "itemId": 276398,
+     "icon": "inv_hammer_11",
+     "quality": 3,
+     "itemLevel": 60,
+     "requiredLevel": 55,
+     "tooltip": [
+      "Binds when picked up",
+      "One-Hand\tMace",
+      "63 - 118 Damage\tSpeed 2.30",
+      "(39.3 damage per second)",
+      "+10 Stamina",
+      "Requires Level 55",
+      "Equip: +16 Attack Power",
+      "Equip: +15 Attack Power Vs Undead",
+      "Sell Price: 5g 2s 59c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Plate of the Scarlet Bastion",
+     "slot": "Chest",
+     "type": "Plate",
+     "itemClass": 4,
+     "itemId": 276399,
+     "icon": "inv_chest_plate09",
+     "quality": 3,
+     "itemLevel": 60,
+     "requiredLevel": 55,
+     "tooltip": [
+      "Binds when picked up",
+      "Chest\tPlate",
+      "627 Armor",
+      "+18 Stamina",
+      "Requires Level 55",
+      "Equip: +12 Spell Damage",
+      "Equip: +7 Mana Regeneration",
+      "Sell Price: 3g 48s 19c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -4786,5 +4843,82 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Stratholme: Live in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/stratholme-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Skul",
+      "xPct": 57.4,
+      "yPct": 65.2,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2606.webp"
+     },
+     {
+      "label": "Hearthsinger Forresten",
+      "xPct": 60.5,
+      "yPct": 32.7,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10482.webp"
+     },
+     {
+      "label": "The Unforgiven",
+      "xPct": 73.4,
+      "yPct": 20.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10771.webp"
+     },
+     {
+      "label": "Timmy the Cruel",
+      "xPct": 49.5,
+      "yPct": 18,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/571.webp"
+     },
+     {
+      "label": "Postmaster Malown",
+      "xPct": 55.8,
+      "yPct": 68.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10669.webp"
+     },
+     {
+      "label": "Cannon Master Willey",
+      "xPct": 4.2,
+      "yPct": 51,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10674.webp"
+     },
+     {
+      "label": "Archivist Galford",
+      "xPct": 27.2,
+      "yPct": 75,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10544.webp"
+     },
+     {
+      "label": "Balnazzar",
+      "xPct": 20.4,
+      "yPct": 81.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10545.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 67.5,
+      "yPct": 87.7,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

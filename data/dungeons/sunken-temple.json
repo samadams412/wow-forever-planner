@@ -762,6 +762,30 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Essence of Hakkar",
+     "slot": null,
+     "type": "Other",
+     "itemClass": 0,
+     "itemId": 10663,
+     "icon": "spell_shadow_demonbreath",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "Unique",
+      "\tOther",
+      "Use: Use to fill the Egg of Hakkar."
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -2163,6 +2187,94 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Tooth of Morphaz",
+     "slot": null,
+     "type": "Junk",
+     "itemClass": 15,
+     "itemId": 20019,
+     "icon": "inv_misc_monsterfang_01",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "\tJunk"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Azure Key",
+     "slot": null,
+     "type": "Junk",
+     "itemClass": 15,
+     "itemId": 20022,
+     "icon": "inv_misc_key_08",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "\tJunk"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Blood of Morphaz",
+     "slot": null,
+     "type": "Quest",
+     "itemClass": 12,
+     "itemId": 20025,
+     "icon": "inv_potion_08",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "\tQuest"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Arcane Shard",
+     "slot": null,
+     "type": "Junk",
+     "itemClass": 15,
+     "itemId": 20085,
+     "icon": "inv_misc_gem_topaz_03",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "\tJunk"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -4361,5 +4473,61 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Sunken Temple in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/the-temple-of-atal-hakkar-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Avatar of Hakkar",
+      "xPct": 24.3,
+      "yPct": 45.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/8053.webp"
+     },
+     {
+      "label": "Jammal'an the Prophet",
+      "xPct": 76,
+      "yPct": 37,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6708.webp"
+     },
+     {
+      "label": "Ogom the Wretched",
+      "xPct": 78,
+      "yPct": 38.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6709.webp"
+     },
+     {
+      "label": "Dreamscythe",
+      "xPct": 43,
+      "yPct": 86.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7553.webp"
+     },
+     {
+      "label": "Morphaz",
+      "xPct": 46.1,
+      "yPct": 84.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7975.webp"
+     },
+     {
+      "label": "Shade of Eranikus",
+      "xPct": 68.6,
+      "yPct": 87.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7806.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

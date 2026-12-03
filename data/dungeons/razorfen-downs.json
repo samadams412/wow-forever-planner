@@ -318,6 +318,59 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Abomination Chain",
+     "slot": "Neck",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 274385,
+     "icon": "inv_belt_18",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 37,
+     "tooltip": [
+      "Binds when picked up",
+      "Neck",
+      "+10 Stamina",
+      "Requires Level 37",
+      "Equip: +3 Defense Rating",
+      "Equip: +6 Attack Power Vs Humanoids",
+      "Equip: +6 Attack Power",
+      "Sell Price: 62s 59c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Plans: Justicar's Boots",
+     "slot": null,
+     "type": "Blacksmithing",
+     "itemClass": 9,
+     "itemId": 251402,
+     "icon": "inv_scroll_03",
+     "quality": 3,
+     "itemLevel": 45,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "\tBlacksmithing",
+      "Requires Blacksmithing (200)",
+      "\"Teaches you how to craft Justicar's Boots.\"",
+      "Sell Price: 20s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -438,6 +491,31 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Plans: Sentinel's Boots",
+     "slot": null,
+     "type": "Blacksmithing",
+     "itemClass": 9,
+     "itemId": 251399,
+     "icon": "inv_scroll_03",
+     "quality": 3,
+     "itemLevel": 45,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "\tBlacksmithing",
+      "Requires Blacksmithing (200)",
+      "\"Teaches you how to craft Sentinel's Boots.\"",
+      "Sell Price: 20s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -631,6 +709,35 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Coldbringer Spine",
+     "slot": "Two-Hand",
+     "type": "Staff",
+     "itemClass": 2,
+     "itemId": 274381,
+     "icon": "inv_skeletonspinepet_bone",
+     "quality": 3,
+     "itemLevel": 43,
+     "requiredLevel": 38,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tStaff",
+      "63 - 95 Damage\tSpeed 2.80",
+      "(28.2 damage per second)",
+      "+20 Spirit",
+      "Requires Level 38",
+      "Equip: +10 Hit Rating",
+      "Equip: +48 Spell Power",
+      "Sell Price: 2g 8s 37c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -714,6 +821,33 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Decaying Flesh Bands",
+     "slot": "Wrist",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 274380,
+     "icon": "inv_bracer_12",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 37,
+     "tooltip": [
+      "Binds when picked up",
+      "Wrist\tCloth",
+      "27 Armor",
+      "+9 Agility",
+      "+13 Nature Resistance",
+      "Requires Level 37",
+      "Sell Price: 30s 87c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -1712,5 +1846,54 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Razorfen Downs in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/razorfen-downs-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Tuten'kash",
+      "xPct": 58.9,
+      "yPct": 34.2,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7845.webp"
+     },
+     {
+      "label": "Mordresh Fire Eye",
+      "xPct": 86,
+      "yPct": 46.7,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/8055.webp"
+     },
+     {
+      "label": "Glutton",
+      "xPct": 34.5,
+      "yPct": 66.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7864.webp"
+     },
+     {
+      "label": "Amnennar the Coldbringer",
+      "xPct": 45.5,
+      "yPct": 58.2,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7971.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 23.4,
+      "yPct": 18.5,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

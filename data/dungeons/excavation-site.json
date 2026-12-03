@@ -438,6 +438,31 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Titan Relic",
+     "slot": null,
+     "type": "Quest",
+     "itemClass": 12,
+     "itemId": 270866,
+     "icon": "inv_pet_scorchedstone",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 1,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique",
+      "This Item Begins a Quest",
+      "\tQuest",
+      "\"Fragmented remnants of the construct, refracting light like a kaleidoscope.\""
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": {

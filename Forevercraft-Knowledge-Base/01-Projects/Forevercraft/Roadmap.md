@@ -72,6 +72,12 @@ Every feature that is live but incomplete, with its real state. Re-check when on
 - [ ] Data-refresh passes as beta patches land (expect 2–3+ before launch): follow [[Data-Sync-Runbook]]. ⏫ 📅 2026-11-04 #data #recurring #launch *(priority unconfirmed; it was listed under "Recurring" with no priority)*
 
 ## Next up
+- [ ] **Dungeon loot from the ForeverDungeonJournal addon: open points** (added 2026-11-13; handoff `03-Handoffs/data-pipeline/2026-11-13-forever-dungeon-journal-import.md`). 🔼 #data #dungeons
+  - Shaper's Terrace: is the addon's "Izha'Rel and Tor'Rel" the same encounter as foreverchanges' "Ravasaur Hunters"? Both rows show now; merge in `FDJ_BOSS_RENAMES` once confirmed.
+  - Blackmaw Hold Shamanic Wristguards and Satyr's Touch are seen drops with no item ID in the addon (our catalog has items of those names, 280069 / 287036; not joined by name).
+  - No pin map yet: Blackmaw Hold, Scholomance, LBRS, UBRS (not in the addon / art not shipped with it).
+  - 10 Classic drops the addon lists (Theldren, Lord Valthalak) are "missing" in the catalog, so they were skipped.
+  - Santiago Reyes' permission was recorded for his first 3 maps; confirm it covers Alcaz, Drowned City, Krol'dok and Shaper's Terrace too.
 - [ ] **Data pipeline automation: `npm run sync-items` / `npm run sync-dungeons`** (fetch, archive, diff, build, verify in one command), diff-script fixes, shared verification + sentinels, fail-loudly `dungeon_overrides.json`, weekly drift check. Design only so far: `03-Handoffs/data-pipeline/2026-10-06-pipeline-automation-design.md`. Do phases 1–2 (diff-script fixes, `verify-data.ts`) before the next beta patch. ⏫ #data #automation #pipeline *(added 2026-10-06; priority provisional)*
 - [ ] Saved/shared builds via **Vercel KV** (simple key-value storage) instead of Postgres + Auth, enabling a browsable "most used builds" list. ⏫ #planner #kv #feature
   - Design notes and open questions in [[Architecture]] "Saved builds". Not started: no KV dependency in `package.json` yet.

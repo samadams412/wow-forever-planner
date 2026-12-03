@@ -174,6 +174,34 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Band of Crimson Light",
+     "slot": "Finger",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 274295,
+     "icon": "inv_jewelry_ring_25",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 37,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique-Equipped",
+      "Finger",
+      "Requires Level 37",
+      "Equip: +3 Spell Penetration",
+      "Equip: +18 Healing",
+      "Equip: +6 Spell Damage",
+      "Sell Price: 63s 27c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -2032,5 +2060,33 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Scarlet Monastery: Armory in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/scarlet-monastery-3.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Herod",
+      "xPct": 78.5,
+      "yPct": 11.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2041.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 61,
+      "yPct": 94.5,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

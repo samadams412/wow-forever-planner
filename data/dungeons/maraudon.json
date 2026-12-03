@@ -2693,5 +2693,97 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Maraudon in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/maraudon-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Noxxion",
+      "xPct": 36.2,
+      "yPct": 9.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11172.webp"
+     },
+     {
+      "label": "Razorlash",
+      "xPct": 16.6,
+      "yPct": 34.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12389.webp"
+     },
+     {
+      "label": "Lord Vyletongue",
+      "xPct": 37.8,
+      "yPct": 70.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12334.webp"
+     },
+     {
+      "label": "Meshlok the Harvester",
+      "xPct": 24.6,
+      "yPct": 87.4,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/9014.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 61.8,
+      "yPct": 28.1,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   },
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/maraudon-2.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Celebras the Cursed",
+      "xPct": 24.5,
+      "yPct": 14.3,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12350.webp"
+     },
+     {
+      "label": "Landslide",
+      "xPct": 40.8,
+      "yPct": 48.7,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12293.webp"
+     },
+     {
+      "label": "Tinkerer Gizlock",
+      "xPct": 48.4,
+      "yPct": 68.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7125.webp"
+     },
+     {
+      "label": "Rotgrip",
+      "xPct": 41.3,
+      "yPct": 81.7,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/13589.webp"
+     },
+     {
+      "label": "Princess Theradras",
+      "xPct": 25.8,
+      "yPct": 78.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12292.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

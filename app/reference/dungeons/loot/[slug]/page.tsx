@@ -43,6 +43,7 @@ export default async function DungeonLootDetailPage({ params }: { params: Promis
 
   const { dungeon, data } = entry;
   const totalItems = data.bosses.reduce((n, b) => n + b.items.length, 0);
+  const reportedCount = data.bosses.reduce((n, b) => n + b.items.filter((i) => i.source === "forever-dungeon-journal").length, 0);
   // Null for dungeons with no client-placed entrance yet (most new-in-Forever
   // ones) -- the link is simply omitted rather than pointing at nothing.
   const mapHref = getEntranceMapHref(dungeon.id);
@@ -160,7 +161,7 @@ export default async function DungeonLootDetailPage({ params }: { params: Promis
 
             {totalItems > 0 && (
               <div className="mt-4">
-                <LootDisclaimer source={data.bossLootSource} dungeonType={dungeon.type} />
+                <LootDisclaimer source={data.bossLootSource} dungeonType={dungeon.type} reportedCount={reportedCount} />
               </div>
             )}
           </ItemLinkSourceProvider>

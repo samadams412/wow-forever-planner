@@ -73,6 +73,40 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Obsidian Bauble",
+     "slot": "Held In Off-hand",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 18316,
+     "icon": "inv_misc_orb_04",
+     "quality": 3,
+     "itemLevel": 58,
+     "requiredLevel": 53,
+     "tooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
+      "+9 Intellect",
+      "Requires Level 53",
+      "Equip: +15 Spell Power",
+      "Equip: +7 Critical Strike Rating",
+      "Sell Price: 1g 80s 47c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Held In Off-hand",
+      "+7 Intellect",
+      "Requires Level 53",
+      "Equip: Increases damage and healing done by magical spells and effects by up to 19.",
+      "Sell Price: 1g 31s 17c"
+     ],
+     "status": "changed",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -3868,5 +3902,62 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Dire Maul: East in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-6.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Zevrim Thornhoof",
+      "xPct": 57.5,
+      "yPct": 74.3,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11335.webp"
+     },
+     {
+      "label": "Hydrospawn",
+      "xPct": 53.6,
+      "yPct": 71.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/5489.webp"
+     },
+     {
+      "label": "Alzzin the Wildshaper",
+      "xPct": 56.6,
+      "yPct": 28.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/14416.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 28.1,
+      "yPct": 55.4,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   },
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-5.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Lethtendris",
+      "xPct": 43.8,
+      "yPct": 48.1,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/14378.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

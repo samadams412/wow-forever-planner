@@ -2564,5 +2564,40 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Scarlet Monastery: Graveyard in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/scarlet-monastery-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Interrogator Vishas",
+      "xPct": 72.4,
+      "yPct": 60,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2044.webp"
+     },
+     {
+      "label": "Bloodmage Thalnos",
+      "xPct": 24.6,
+      "yPct": 56.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11396.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 84.1,
+      "yPct": 83.1,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -607,6 +607,34 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Axe of Inevitable Ruin",
+     "slot": "Two-Hand",
+     "type": "Axe",
+     "itemClass": 2,
+     "itemId": 274484,
+     "icon": "inv_axe_01",
+     "quality": 3,
+     "itemLevel": 42,
+     "requiredLevel": 37,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tAxe",
+      "89 - 134 Damage\tSpeed 3.00",
+      "(37.2 damage per second)",
+      "Requires Level 37",
+      "Chance on hit: Wounds the target for 140 to 196 damage.",
+      "Use: Combines Axe of Lingering Dread and Axe of Inevitable Ruin to reconstruct the Pendulum of Doom.",
+      "Sell Price: 1g 99s 90c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -859,6 +887,35 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Sandstorm Staff",
+     "slot": "Two-Hand",
+     "type": "Staff",
+     "itemClass": 2,
+     "itemId": 274431,
+     "icon": "inv_staff_10",
+     "quality": 3,
+     "itemLevel": 46,
+     "requiredLevel": 41,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tStaff",
+      "72 - 108 Damage\tSpeed 3.00",
+      "(30.0 damage per second)",
+      "+13 Stamina",
+      "Requires Level 41",
+      "Equip: +64 Nature Spell Damage",
+      "Equip: +8 Mana Regeneration",
+      "Sell Price: 2g 52s 54c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -1270,6 +1327,36 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Stone Keeper Spire",
+     "slot": "Two-Hand",
+     "type": "Staff",
+     "itemClass": 2,
+     "itemId": 274432,
+     "icon": "inv_staff_11",
+     "quality": 3,
+     "itemLevel": 49,
+     "requiredLevel": 44,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tStaff",
+      "81 - 122 Damage\tSpeed 3.20",
+      "(31.7 damage per second)",
+      "+19 Stamina",
+      "+180 Armor",
+      "Requires Level 44",
+      "Equip: +103 Healing",
+      "Equip: +34 Spell Damage",
+      "Sell Price: 3g 16s 39c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -3501,5 +3588,83 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Uldaman in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/uldaman-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Eric \"The Swift\"",
+      "xPct": 58.4,
+      "yPct": 92,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/5708.webp"
+     },
+     {
+      "label": "Revelosh",
+      "xPct": 53.4,
+      "yPct": 72.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/5945.webp"
+     },
+     {
+      "label": "Ironaya",
+      "xPct": 37.2,
+      "yPct": 73.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6089.webp"
+     },
+     {
+      "label": "Ancient Stone Keeper",
+      "xPct": 47.5,
+      "yPct": 44,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10798.webp"
+     },
+     {
+      "label": "Galgann Firehammer",
+      "xPct": 26.7,
+      "yPct": 32.7,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6059.webp"
+     },
+     {
+      "label": "Grimlok",
+      "xPct": 21.9,
+      "yPct": 25.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11165.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 67.9,
+      "yPct": 72.5,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   },
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/uldaman-2.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Archaedas",
+      "xPct": 55.3,
+      "yPct": 50.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/5988.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

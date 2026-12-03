@@ -2258,5 +2258,47 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Scarlet Monastery: Cathedral in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/scarlet-monastery-4.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "High Inquisitor Fairbanks",
+      "xPct": 55.5,
+      "yPct": 25,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2605.webp"
+     },
+     {
+      "label": "Scarlet Commander Mograine",
+      "xPct": 49,
+      "yPct": 28.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2042.webp"
+     },
+     {
+      "label": "High Inquisitor Whitemane",
+      "xPct": 49,
+      "yPct": 16.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/2043.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 61.8,
+      "yPct": 91.5,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

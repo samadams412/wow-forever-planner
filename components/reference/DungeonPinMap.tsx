@@ -128,7 +128,7 @@ function FloorTabs({
   );
 }
 
-function Attribution({ attribution }: { attribution: DungeonPinMapData["attribution"] }) {
+function Attribution({ attribution, credit }: { attribution: DungeonPinMapData["attribution"]; credit?: string | null }) {
   return (
     <p className="mt-1 text-center text-[10px] text-foreground-muted/50">
       {attribution ? (
@@ -140,7 +140,13 @@ function Attribution({ attribution }: { attribution: DungeonPinMapData["attribut
           , used with permission
         </>
       ) : (
-        "Map data via the Atlas addon"
+        !credit && "Map data via the Atlas addon"
+      )}
+      {credit && (
+        <>
+          {attribution && ". "}
+          {credit}
+        </>
       )}
     </p>
   );
@@ -203,7 +209,7 @@ export default function DungeonPinMap({
           <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
         </button>
       </div>
-      <Attribution attribution={pinMap.attribution} />
+      <Attribution attribution={pinMap.attribution} credit={pinMap.credit} />
 
       {fullscreen && (
         <div
@@ -228,7 +234,7 @@ export default function DungeonPinMap({
             </button>
             <FloorTabs floors={pinMap.floors} activeIndex={floorIdx} onSelect={setManualFloor} />
             <MapCanvas floor={floor} alt={pinMap.alt} activeBossLabel={activeBossLabel} anchorForLabel={anchorForLabel} large />
-            <Attribution attribution={pinMap.attribution} />
+            <Attribution attribution={pinMap.attribution} credit={pinMap.credit} />
           </div>
         </div>
       )}

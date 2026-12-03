@@ -5208,5 +5208,75 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Stratholme: Undead in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/stratholme-2.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Magistrate Barthilas",
+      "xPct": 56.6,
+      "yPct": 16.1,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10433.webp"
+     },
+     {
+      "label": "Stonespine",
+      "xPct": 64.9,
+      "yPct": 48.9,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7856.webp"
+     },
+     {
+      "label": "Nerub'enkan",
+      "xPct": 57.2,
+      "yPct": 46.1,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/9793.webp"
+     },
+     {
+      "label": "Baroness Anastari",
+      "xPct": 74.5,
+      "yPct": 46.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10698.webp"
+     },
+     {
+      "label": "Maleki the Pallid",
+      "xPct": 67.4,
+      "yPct": 22.7,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10546.webp"
+     },
+     {
+      "label": "Ramstein the Gorger",
+      "xPct": 45.6,
+      "yPct": 19.8,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/12818.webp"
+     },
+     {
+      "label": "Baron Rivendare",
+      "xPct": 37.2,
+      "yPct": 19.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/10729.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 65.8,
+      "yPct": 90.2,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

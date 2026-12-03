@@ -1,0 +1,11 @@
+{
+ "_readme": "Hand-reviewed (2026-11-13) against the addon's own notes: each launch-dungeon drop in journal.json was checked for a 'seen dropping' / 'confirmed' / Wowhead 'Dropped by' note in Data/Dungeons.lua, Data/QuestUpdates.lua or SOURCES.txt (addon 2.0.4). These are the rows WITHOUT such evidence; build-dungeons.js leaves them off the launch dungeons. probableLoot rows and rows with no item ID are always left off and are not listed here. Classic dungeons are not filtered by this file. Re-review on every addon update: a newly confirmed item comes off this list, and a new unconfirmed one goes on it. Every entry needs a reason.",
+ "excluded": [
+  { "dungeon": "Krol'dok Stronghold", "boss": "Trash Drops", "itemId": 287008, "name": "Ogre Magi's Mantle", "reason": "No drop evidence; the addon's block comment says the trash sources are not verified." },
+  { "dungeon": "Krol'dok Stronghold", "boss": "Trash Drops", "itemId": 287014, "name": "Krol'dok Warplate Pauldrons", "reason": "SOURCES.txt: Warplate set placed under trash from foreverchanges' hidden-items list, 'nobody has seen them drop yet'." },
+  { "dungeon": "Krol'dok Stronghold", "boss": "Trash Drops", "itemId": 287013, "name": "Krol'dok Warplate Legplates", "reason": "SOURCES.txt: Warplate set placed under trash from foreverchanges' hidden-items list, 'nobody has seen them drop yet'." },
+  { "dungeon": "Krol'dok Stronghold", "boss": "Trash Drops", "itemId": 287010, "name": "Outrider's Gloves", "reason": "No drop evidence; the addon's block comment says the trash sources are not verified." },
+  { "dungeon": "Blackmaw Hold", "boss": "Tunnelweb Matriarch", "itemId": 280085, "name": "Tunnelweb Pincer", "reason": "No note for this row (only the Octofinger Gauntlets have Wowhead evidence)." },
+  { "dungeon": "Blackmaw Hold", "boss": "Trash Drops", "itemId": 287028, "name": "Tormented Cuffs", "reason": "No note for this row." }
+ ]
+}

@@ -50,7 +50,11 @@ export type LootItem = {
   // wowtbc.gg itself shows "Not Yet Discovered" for this item's slot/type --
   // genuinely unknown at the source, not a gap in our own scraping.
   unknown: boolean;
-  source: "foreverchanges" | "wowtbc";
+  // "forever-dungeon-journal": a foreverchanges catalog item that the
+  // ForeverDungeonJournal addon (players' loot screenshots, Wowhead Forever drop
+  // tables) attributes to this boss; added by build-dungeons.js's
+  // mergeJournalLoot only where the dungeon didn't list the item already.
+  source: "foreverchanges" | "wowtbc" | "forever-dungeon-journal";
 };
 
 // One "what to watch for" fight note, parsed from foreverchanges.pro's own
@@ -150,9 +154,15 @@ export type DungeonMapFloor = {
 // lordaeron) are a commissioned fan map by artist Santiago Reyes, used here
 // with his permission specifically (see `attribution`); the credit + link to
 // the artist's own site must stay visible wherever this map renders.
+// Dungeons foreverchanges has no map for use the ForeverDungeonJournal addon's
+// instead (build-dungeons.js's buildJournalPinMap): the game's own map art, or
+// for the new dungeons Santiago Reyes' maps (same permission and attribution
+// as above), with the addon's boss positions. `credit` names that source and
+// must render with the map; foreverchanges maps leave it out.
 export type DungeonPinMap = {
   alt: string;
   attribution: DungeonPinMapAttribution | null;
+  credit?: string | null;
   floors: DungeonMapFloor[];
 };
 

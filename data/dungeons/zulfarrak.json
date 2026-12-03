@@ -164,6 +164,73 @@
    "abilities": []
   },
   {
+   "name": "Ruuzlu",
+   "kind": "boss",
+   "level": 46,
+   "portraitUrl": null,
+   "items": [
+    {
+     "name": "Sandfury Guillotine",
+     "slot": "Two-Hand",
+     "type": "Axe",
+     "itemClass": 2,
+     "itemId": 274654,
+     "icon": "inv_axe_16",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tAxe",
+      "112 - 168 Damage\tSpeed 3.40",
+      "(41.2 damage per second)",
+      "Requires Level 43",
+      "Equip: +47 Healing",
+      "Equip: +16 Spell Damage",
+      "Equip: +14 Critical Strike Rating",
+      "Sell Price: 2g 69s 62c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Peacekeeper Wand",
+     "slot": "Ranged",
+     "type": "Wand",
+     "itemClass": 2,
+     "itemId": 274655,
+     "icon": "inv_wand_14",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Ranged\tWand",
+      "60 - 113 Shadow Damage\tSpeed 1.90",
+      "(45.5 damage per second)",
+      "Requires Level 43",
+      "Equip: +4 Spell Power",
+      "Equip: +3 Mana Regeneration",
+      "Sell Price: 1g 75s 37c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    }
+   ],
+   "trigger": null,
+   "abilities": []
+  },
+  {
    "name": "Theka the Martyr",
    "kind": "quest",
    "level": [
@@ -193,6 +260,89 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Theka's Last Breath",
+     "slot": "Trinket",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 274641,
+     "icon": "inv_misc_stonetablet_03",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique-Equipped",
+      "Trinket",
+      "Requires Level 42",
+      "Equip: +6 Mana Regeneration",
+      "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)",
+      "Sell Price: 88s 62c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Sacrificial Chain Vest",
+     "slot": "Chest",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 274639,
+     "icon": "inv_chest_plate12",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Chest\tMail",
+      "284 Armor",
+      "+6 Intellect",
+      "+16 Spirit",
+      "Requires Level 42",
+      "Equip: +34 Attack Power",
+      "Sell Price: 1g 36s 7c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Sandfury Pauldrons",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 274638,
+     "icon": "inv_shoulder_19",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "213 Armor",
+      "+7 Intellect",
+      "+11 Spirit",
+      "Requires Level 42",
+      "Equip: +15 Spell Power",
+      "Sell Price: 1g 2s 51c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -225,6 +375,63 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Sandarr's Shoulders",
+     "slot": "Shoulder",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 274660,
+     "icon": "inv_shoulder_07",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Shoulder\tMail",
+      "213 Armor",
+      "+6 Strength",
+      "+12 Stamina",
+      "+12 Spirit",
+      "Requires Level 42",
+      "Sell Price: 99s 75c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Bloodsand Belt",
+     "slot": "Waist",
+     "type": "Plate",
+     "itemClass": 4,
+     "itemId": 274659,
+     "icon": "inv_belt_27",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Waist\tPlate",
+      "281 Armor",
+      "+7 Stamina",
+      "Requires Level 42",
+      "Equip: +18 Healing",
+      "Equip: +6 Spell Damage",
+      "Equip: +6 Mana Regeneration",
+      "Sell Price: 77s 38c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -317,6 +524,33 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Blood Ritual Ring",
+     "slot": "Finger",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 274642,
+     "icon": "inv_jewelry_ring_25",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique-Equipped",
+      "Finger",
+      "+13 Stamina",
+      "Requires Level 43",
+      "Equip: +3 Defense Rating",
+      "Sell Price: 96s 7c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -352,6 +586,91 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Undying Headdress",
+     "slot": "Head",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 274644,
+     "icon": "inv_helmet_17",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Head\tMail",
+      "235 Armor",
+      "+17 Stamina",
+      "+8 Intellect",
+      "Requires Level 43",
+      "Equip: +26 Attack Power",
+      "Equip: +8 Health Regeneration",
+      "Sell Price: 1g 10s 71c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Desert Ziggurat Drape",
+     "slot": "Back",
+     "type": "Cloth",
+     "itemClass": 4,
+     "itemId": 274645,
+     "icon": "inv_misc_cape_07",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Back\tCloth",
+      "34 Armor",
+      "+9 Stamina",
+      "+7 Fire Resistance",
+      "+7 Nature Resistance",
+      "Requires Level 43",
+      "Sell Price: 73s 48c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Gutcutter Hatchet",
+     "slot": "Thrown",
+     "type": "Speed 2.00",
+     "itemClass": 2,
+     "itemId": 274643,
+     "icon": "inv_throwingaxe_04",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Thrown",
+      "40 - 76 Damage\tSpeed 2.00",
+      "(29.0 damage per second)",
+      "+6 Stamina",
+      "Requires Level 43",
+      "Equip: +12 Attack Power",
+      "Sell Price: 1c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -551,6 +870,42 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Mutilator",
+     "slot": "Two-Hand",
+     "type": "Sword",
+     "itemClass": 2,
+     "itemId": 12469,
+     "icon": "inv_sword_02",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Two-Hand\tSword",
+      "82 - 124 Damage\tSpeed 2.50",
+      "(41.2 damage per second)",
+      "Requires Level 42",
+      "Equip: +15 Parry Rating",
+      "Chance on hit: Leave lacerations on the target, increasing physical damage taken by 1 for 1 min. Stacks up to 5 times.",
+      "Sell Price: 2g 83s 48c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": [
+      "Binds when picked up",
+      "Two-Hand\tSword",
+      "82 - 124 Damage\tSpeed 2.50",
+      "(41.2 damage per second)",
+      "Requires Level 42",
+      "Chance on hit: Increases damage done to target by physical attacks by 5 for 1 min. Stacks up to 5 times.",
+      "Sell Price: 2g 91s 79c"
+     ],
+     "status": "changed",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -652,6 +1007,112 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Arch of the Covenant",
+     "slot": "Ranged",
+     "type": "Bow",
+     "itemClass": 2,
+     "itemId": 274646,
+     "icon": "inv_weapon_bow_15",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Ranged\tBow",
+      "44 - 84 Damage\tSpeed 2.60",
+      "(24.6 damage per second)",
+      "+5 Agility",
+      "+6 Nature Resistance",
+      "Requires Level 42",
+      "Sell Price: 1g 69s 29c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Farraki Kris",
+     "slot": "Main Hand",
+     "type": "Dagger",
+     "itemClass": 2,
+     "itemId": 274647,
+     "icon": "inv_weapon_shortblade_15",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Main Hand\tDagger",
+      "23 - 44 Damage\tSpeed 1.60",
+      "(20.9 damage per second)",
+      "Requires Level 42",
+      "Equip: +2 Spell Penetration",
+      "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 19 health every 2 sec for 6 sec.",
+      "Sell Price: 2g 26s 79c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "The Desert Rose",
+     "slot": "Trinket",
+     "type": "Trinket",
+     "itemClass": 4,
+     "itemId": 274648,
+     "icon": "inv_misc_gem_ruby_01",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Unique-Equipped",
+      "Trinket",
+      "Requires Level 42",
+      "Equip: Increases mount speed by 7% in Desert areas.",
+      "Sell Price: 90s 95c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Pattern: Stalker's Mail Boots",
+     "slot": null,
+     "type": "Leatherworking",
+     "itemClass": 9,
+     "itemId": 252896,
+     "icon": "inv_scroll_06",
+     "quality": 3,
+     "itemLevel": 45,
+     "requiredLevel": 0,
+     "tooltip": [
+      "\tLeatherworking",
+      "Requires Leatherworking (200)",
+      "\"Teaches you how to craft Stalker's Mail Boots.\"",
+      "Sell Price: 11s 25c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -707,6 +1168,34 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Deep Ritual Girdle",
+     "slot": "Waist",
+     "type": "Mail",
+     "itemClass": 4,
+     "itemId": 274653,
+     "icon": "inv_belt_15",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Waist\tMail",
+      "163 Armor",
+      "+11 Strength",
+      "+12 Spirit",
+      "Requires Level 43",
+      "Equip: +6 Spell Damage",
+      "Sell Price: 73s 48c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -791,6 +1280,34 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Hydra Leather Legs",
+     "slot": "Legs",
+     "type": "Leather",
+     "itemClass": 4,
+     "itemId": 274657,
+     "icon": "inv_pants_13",
+     "quality": 3,
+     "itemLevel": 48,
+     "requiredLevel": 43,
+     "tooltip": [
+      "Binds when picked up",
+      "Legs\tLeather",
+      "124 Armor",
+      "+11 Stamina",
+      "+12 Spirit",
+      "Requires Level 43",
+      "Equip: +22 Spell Power",
+      "Sell Price: 1g 22s 46c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -1035,6 +1552,34 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Dune Hacker",
+     "slot": "Main Hand",
+     "type": "Axe",
+     "itemClass": 2,
+     "itemId": 274658,
+     "icon": "inv_axe_13",
+     "quality": 3,
+     "itemLevel": 47,
+     "requiredLevel": 42,
+     "tooltip": [
+      "Binds when picked up",
+      "Main Hand\tAxe",
+      "34 - 63 Damage\tSpeed 2.30",
+      "(21.1 damage per second)",
+      "+10 Stamina",
+      "+10 Nature Resistance",
+      "Requires Level 42",
+      "Sell Price: 2g 26s 79c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -1932,5 +2477,82 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Zul'Farrak in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/zul-farrak-map.webp",
+    "width": 1024,
+    "height": 683,
+    "pins": [
+     {
+      "label": "Antu'sul",
+      "xPct": 64.6,
+      "yPct": 27.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7353.webp"
+     },
+     {
+      "label": "Witch Doctor Zum'rah",
+      "xPct": 44.2,
+      "yPct": 17.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6434.webp"
+     },
+     {
+      "label": "Shadowpriest Sezz'ziz",
+      "xPct": 29.6,
+      "yPct": 17.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6441.webp"
+     },
+     {
+      "label": "Gahz'rilla",
+      "xPct": 31.2,
+      "yPct": 41.4,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/7271.webp"
+     },
+     {
+      "label": "Zerillis",
+      "xPct": 54.8,
+      "yPct": 40.1,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/9293.webp"
+     },
+     {
+      "label": "Sandarr Dunereaver",
+      "xPct": 52.4,
+      "yPct": 42.8,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/9291.webp"
+     },
+     {
+      "label": "Dustwraith",
+      "xPct": 31,
+      "yPct": 16,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/9292.webp"
+     },
+     {
+      "label": "Chief Ukorz Sandscalp",
+      "xPct": 42.2,
+      "yPct": 32.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/6439.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 55.2,
+      "yPct": 88,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }

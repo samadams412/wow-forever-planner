@@ -4118,5 +4118,84 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Dire Maul: West in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-2.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Tendris Warpwood",
+      "xPct": 33.6,
+      "yPct": 53.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/14383.webp"
+     },
+     {
+      "label": "Illyanna Ravenoak",
+      "xPct": 20.3,
+      "yPct": 77.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11270.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 93.5,
+      "yPct": 50.7,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   },
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-3.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Magister Kalendris",
+      "xPct": 33.8,
+      "yPct": 45,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/14384.webp"
+     },
+     {
+      "label": "Tsu'zee",
+      "xPct": 32.2,
+      "yPct": 14.3,
+      "kind": "rare",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11250.webp"
+     }
+    ]
+   },
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-4.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Immol'thar",
+      "xPct": 34.9,
+      "yPct": 57.5,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/14173.webp"
+     },
+     {
+      "label": "Prince Tortheldrin",
+      "xPct": 62.2,
+      "yPct": 23.1,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11256.webp"
+     }
+    ]
+   }
+  ]
+ }
 }

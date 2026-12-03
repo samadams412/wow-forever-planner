@@ -675,6 +675,28 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Vial of Phlogiston",
+     "slot": null,
+     "type": "Other",
+     "itemClass": 0,
+     "itemId": 6841,
+     "icon": "inv_potion_01",
+     "quality": 1,
+     "itemLevel": 1,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Quest Item",
+      "\tOther"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -909,6 +931,56 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Plans: Crusader's Silvered Chain Leggings",
+     "slot": null,
+     "type": "Blacksmithing",
+     "itemClass": 9,
+     "itemId": 251379,
+     "icon": "inv_scroll_03",
+     "quality": 3,
+     "itemLevel": 30,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "\tBlacksmithing",
+      "Requires Blacksmithing (125)",
+      "\"Teaches you how to craft Crusader's Silvered Chain Leggings.\"",
+      "Sell Price: 6s 25c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Pattern: Trapper's Leather Legguards",
+     "slot": null,
+     "type": "Leatherworking",
+     "itemClass": 9,
+     "itemId": 252821,
+     "icon": "inv_scroll_06",
+     "quality": 3,
+     "itemLevel": 30,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "\tLeatherworking",
+      "Requires Leatherworking (125)",
+      "\"Teaches you how to craft Trapper's Leather Legguards.\"",
+      "Sell Price: 6s 25c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -1212,6 +1284,31 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Plans: Acolyte's Silvered Chain Leggings",
+     "slot": null,
+     "type": "Blacksmithing",
+     "itemClass": 9,
+     "itemId": 251378,
+     "icon": "inv_scroll_03",
+     "quality": 3,
+     "itemLevel": 30,
+     "requiredLevel": 0,
+     "tooltip": [
+      "Binds when picked up",
+      "\tBlacksmithing",
+      "Requires Blacksmithing (125)",
+      "\"Teaches you how to craft Acolyte's Silvered Chain Leggings.\"",
+      "Sell Price: 6s 25c"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": {
@@ -1645,6 +1742,31 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Tattered Note",
+     "slot": null,
+     "type": "Quest",
+     "itemClass": 12,
+     "itemId": 274463,
+     "icon": "inv_scroll_08",
+     "quality": 1,
+     "itemLevel": 30,
+     "requiredLevel": 30,
+     "tooltip": [
+      "Quest Item",
+      "Unique",
+      "\tQuest",
+      "Classes: Shaman",
+      "Requires Level 30"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "new",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,

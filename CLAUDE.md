@@ -220,6 +220,19 @@ shared components. Steps use a functional `setIndex`. Banner dismissal key:
   empty `items` is onboarded anyway (boss cards say "No loot recorded … yet");
   never attach drops by item name. Change quest 96403's faction in the
   foreverchanges source, not the generated file.
+- **ForeverDungeonJournal addon** (`data/sources/forever-dungeon-journal/`,
+  owner's decision 2026-11-13): an *additive* third source on top of the rule
+  above. `build-dungeons.js` adds drops not yet anywhere in the dungeon (item
+  `source: "forever-dungeon-journal"`, shown as "Reported"), missing bosses
+  that bring drops, null boss levels, and the pin map where foreverchanges has
+  none. Launch dungeons take only drops the addon's notes back with a sighting
+  or Wowhead table: never `probableLoot`, never ID-less rows, and
+  `launch-loot-exclusions.json` (hand-reviewed, re-review per addon version).
+  Refresh: `node scripts/extract-forever-dungeon-journal.js "<addon folder>"`
+  (parses the Lua, never runs it; replays the addon's two load-time loot
+  patches by hand, so check `QuestUpdates.lua` for new ones), then
+  `node scripts/build-dungeons.js`. Map art in `public/images/dungeon-pin-maps/`:
+  game art, except the new dungeons' Santiago Reyes maps (credited).
 - **Professions:** 8 crafting (Recipes/Leveling/Merchant's Favor/Camp) and 3
   gathering (separate page type, excluded from `getProfessionIds()`); fully
   static, client-side filtering. Raw recipe files `data/professions/*.json`

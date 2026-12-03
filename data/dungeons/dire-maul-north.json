@@ -4413,6 +4413,102 @@
      "dropChanceUnder": false,
      "unknown": false,
      "source": "foreverchanges"
+    },
+    {
+     "name": "Major Healing Potion",
+     "slot": null,
+     "type": "Potions",
+     "itemClass": 0,
+     "itemId": 13446,
+     "icon": "inv_potion_54",
+     "quality": 1,
+     "itemLevel": 55,
+     "requiredLevel": 45,
+     "tooltip": [
+      "\tPotions",
+      "Requires Level 45",
+      "Use: Restores 1050 to 1750 health. (2 Min Cooldown)",
+      "Sell Price: 10s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Major Mana Potion",
+     "slot": null,
+     "type": "Potions",
+     "itemClass": 0,
+     "itemId": 13444,
+     "icon": "inv_potion_76",
+     "quality": 1,
+     "itemLevel": 59,
+     "requiredLevel": 49,
+     "tooltip": [
+      "\tPotions",
+      "Requires Level 49",
+      "Use: Restores 1350 to 2250 mana. (2 Min Cooldown)",
+      "Sell Price: 15s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Morning Glory Dew",
+     "slot": null,
+     "type": "Food & Drink",
+     "itemClass": 0,
+     "itemId": 8766,
+     "icon": "inv_potion_01",
+     "quality": 1,
+     "itemLevel": 55,
+     "requiredLevel": 45,
+     "tooltip": [
+      "\tFood & Drink",
+      "Requires Level 45",
+      "Use: Restores 489 mana over 30 sec. Must remain seated while drinking.",
+      "Sell Price: 2s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
+    },
+    {
+     "name": "Roasted Quail",
+     "slot": null,
+     "type": "Food & Drink",
+     "itemClass": 0,
+     "itemId": 8952,
+     "icon": "inv_misc_food_15",
+     "quality": 1,
+     "itemLevel": 55,
+     "requiredLevel": 45,
+     "tooltip": [
+      "\tFood & Drink",
+      "Requires Level 45",
+      "Use: Restores 358 health over 30 sec. Must remain seated while eating.",
+      "Sell Price: 2s"
+     ],
+     "tooltipSynthesized": false,
+     "classicTooltip": null,
+     "status": "same",
+     "dropChance": null,
+     "dropChanceUnder": false,
+     "unknown": false,
+     "source": "forever-dungeon-journal"
     }
    ],
    "trigger": null,
@@ -6066,5 +6162,75 @@
    "source": "foreverchanges"
   }
  ],
- "pinMap": null
+ "pinMap": {
+  "alt": "Map of Dire Maul: North in WoW Forever, with where each boss stands",
+  "attribution": null,
+  "credit": "Game map art. Boss positions from the ForeverDungeonJournal addon by Exehn",
+  "floors": [
+   {
+    "name": null,
+    "src": "/images/dungeon-pin-maps/dire-maul-1.webp",
+    "width": 1002,
+    "height": 668,
+    "pins": [
+     {
+      "label": "Guard Mol'dar",
+      "xPct": 69.5,
+      "yPct": 76,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11561.webp"
+     },
+     {
+      "label": "Stomper Kreeg",
+      "xPct": 61.2,
+      "yPct": 69.2,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11545.webp"
+     },
+     {
+      "label": "Guard Fengus",
+      "xPct": 49.4,
+      "yPct": 78,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11561.webp"
+     },
+     {
+      "label": "Guard Slip'kik",
+      "xPct": 26.6,
+      "yPct": 57.1,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11561.webp"
+     },
+     {
+      "label": "Captain Kromcrush",
+      "xPct": 31.8,
+      "yPct": 50.6,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11564.webp"
+     },
+     {
+      "label": "Cho'Rush the Observer",
+      "xPct": 30,
+      "yPct": 29,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11537.webp"
+     },
+     {
+      "label": "King Gordok",
+      "xPct": 31.9,
+      "yPct": 22.9,
+      "kind": "boss",
+      "portraitUrl": "https://foreverchanges.pro/wow-ui/bosses/11583.webp"
+     },
+     {
+      "label": "Entrance",
+      "xPct": 71.7,
+      "yPct": 92.4,
+      "kind": "entrance",
+      "portraitUrl": null
+     }
+    ]
+   }
+  ]
+ }
 }
