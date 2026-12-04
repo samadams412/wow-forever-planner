@@ -531,7 +531,7 @@
       "name": "Oath of Light",
       "kind": "talent",
       "source": "Talent · Holy, row 4",
-      "description": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
       "icon": "spell_holy_greaterblessingoflight"
     }
   ],
@@ -1800,7 +1800,7 @@
       "name": "Vampiric Embrace",
       "kind": "talent",
       "source": "Talent · Shadow, row 4",
-      "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec.",
+      "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
       "icon": "spell_shadow_unsummonbuilding"
     }
   ],
@@ -2142,14 +2142,14 @@
       "name": "Windfury Weapon",
       "kind": "spell",
       "source": "Shaman spell, rank 4",
-      "description": "Imbue the Shaman's weapon with wind. Each hit has a 20% chance of granting you 2 extra attacks with 333 extra melee attack power. When applied to main hand, disables any benefit you personally receive from Windfury Totem. Lasts for 60 minutes.",
+      "description": "Imbue the Shaman's weapon with wind. Each hit has a 20% chance of granting you 2 extra attacks with 333 extra melee attack power. Lasts for 60 minutes.",
       "icon": "spell_nature_cyclone"
     },
     {
       "name": "Flametongue Weapon",
       "kind": "spell",
       "source": "Shaman spell, rank 6",
-      "description": "Imbue the Shaman's weapon with fire. Each hit causes 35 to 112 additional Fire damage, based on the speed of the weapon. Slower weapons cause more fire damage per swing. When applied to main hand, disables any benefit you personally receive from Flametongue Totem. Lasts for 60 minutes.",
+      "description": "Imbue the Shaman's weapon with fire. Each hit causes 35 to 112 additional Fire damage, based on the speed of the weapon. Slower weapons cause more fire damage per swing. Lasts for 60 minutes.",
       "icon": "spell_fire_flametounge"
     },
     {
@@ -3230,24 +3230,6 @@
       "icon": "spell_fire_immolation"
     }
   ],
-  "druid:balance_improved_wrath": [
-    {
-      "name": "Wrath",
-      "kind": "spell",
-      "source": "Druid spell, rank 8",
-      "description": "Causes 92 to 102 Nature damage to the target.",
-      "icon": "spell_nature_abolishmagic"
-    }
-  ],
-  "druid:balance_improved_moonfire": [
-    {
-      "name": "Moonfire",
-      "kind": "spell",
-      "source": "Druid spell, rank 10",
-      "description": "Burns the enemy for 128 to 150 Arcane damage and then an additional 240 Arcane damage over 12 sec.",
-      "icon": "spell_nature_starfall"
-    }
-  ],
   "druid:balance_improved_entangling_roots": [
     {
       "name": "Entangling Roots",
@@ -3328,6 +3310,47 @@
       "source": "Druid spell",
       "description": "Your spells and attacks have a chance to grant you Clearcasting, reducing the Mana, Rage, or Energy cost of your next damage or healing spell or offensive ability by 100%. Clearcasting is not consumed by Wrath or by spells or abilities that cost no resources.",
       "icon": "spell_nature_crystalball"
+    }
+  ],
+  "druid:balance_starlight_wrath": [
+    {
+      "name": "Wrath",
+      "kind": "spell",
+      "source": "Druid spell, rank 8",
+      "description": "Causes 92 to 102 Nature damage to the target.",
+      "icon": "spell_nature_abolishmagic"
+    },
+    {
+      "name": "Starfire",
+      "kind": "spell",
+      "source": "Druid spell, rank 7",
+      "description": "Causes 490 to 576 Arcane damage to the target.",
+      "icon": "spell_arcane_starfire"
+    }
+  ],
+  "druid:balance_moon_and_stars": [
+    {
+      "name": "Moonfire",
+      "kind": "spell",
+      "source": "Druid spell, rank 10",
+      "description": "Burns the enemy for 128 to 150 Arcane damage and then an additional 240 Arcane damage over 12 sec.",
+      "icon": "spell_nature_starfall"
+    },
+    {
+      "name": "Starfire",
+      "kind": "spell",
+      "source": "Druid spell, rank 7",
+      "description": "Causes 490 to 576 Arcane damage to the target.",
+      "icon": "spell_arcane_starfire"
+    }
+  ],
+  "druid:balance_dreamstate": [
+    {
+      "name": "Innervate",
+      "kind": "spell",
+      "source": "Druid spell",
+      "description": "Increases the target's Mana regeneration by 400% and allows 100% of the target's Mana regeneration to continue while casting. Lasts 20 sec.",
+      "icon": "spell_nature_lightning"
     }
   ],
   "druid:feral_ferocity": [
@@ -3434,7 +3457,7 @@
       "name": "Moonkin Form",
       "kind": "talent",
       "source": "Talent · Balance, row 7",
-      "description": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "description": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "icon": "spell_nature_forceofnature"
     }
   ],

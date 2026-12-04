@@ -5,33 +5,6 @@
       "name": "Balance",
       "talents": [
         {
-          "id": "balance_improved_wrath",
-          "name": "Improved Wrath",
-          "tier": 1,
-          "col": 2,
-          "maxRank": 5,
-          "ranks": [
-            "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
-            "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
-            "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
-            "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
-            "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
-          ],
-          "confidence": "confirmed",
-          "prereq": null,
-          "status": "changed",
-          "icon": "spell_nature_abolishmagic",
-          "classic": {
-            "status": "changed",
-            "tree": "Balance",
-            "tier": 1,
-            "col": 1,
-            "maxRank": 5,
-            "text": "Reduces the cast time of your Wrath spell by 0.1 sec."
-          },
-          "passive": true
-        },
-        {
           "id": "balance_genesis",
           "name": "Genesis",
           "tier": 1,
@@ -75,30 +48,6 @@
             "col": 3,
             "maxRank": 3,
             "text": "Reduces the Mana cost of your Moonfire, Starfire, Wrath, Healing Touch, Regrowth and Rejuvenation spells by 3%."
-          },
-          "passive": true
-        },
-        {
-          "id": "balance_improved_moonfire",
-          "name": "Improved Moonfire",
-          "tier": 2,
-          "col": 2,
-          "maxRank": 2,
-          "ranks": [
-            "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
-            "Increases the damage and critical strike chance of your Moonfire spell by 10%."
-          ],
-          "confidence": "confirmed",
-          "prereq": null,
-          "status": "changed",
-          "icon": "spell_nature_starfall",
-          "classic": {
-            "status": "changed",
-            "tree": "Balance",
-            "tier": 2,
-            "col": 2,
-            "maxRank": 5,
-            "text": "Increases the damage and critical strike chance of your Moonfire spell by 2%."
           },
           "passive": true
         },
@@ -206,7 +155,7 @@
           ],
           "confidence": "confirmed",
           "prereq": {
-            "id": "balance_improved_moonfire",
+            "id": "balance_moon_and_stars",
             "ranks": 2
           },
           "status": "changed",
@@ -250,13 +199,10 @@
           "name": "Improved Starfire",
           "tier": 4,
           "col": 3,
-          "maxRank": 5,
+          "maxRank": 2,
           "ranks": [
-            "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec.",
-            "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+            "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+            "Your Starfire spell has a 15% chance to stun its target for 3 sec."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -321,9 +267,9 @@
           "col": 3,
           "maxRank": 3,
           "ranks": [
-            "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
-            "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
-            "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
+            "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+            "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+            "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -335,40 +281,13 @@
           "passive": true
         },
         {
-          "id": "balance_moonfury",
-          "name": "Moonfury",
-          "tier": 6,
-          "col": 2,
-          "maxRank": 5,
-          "ranks": [
-            "Increases the damage done by your Arcane and Nature spells by 2%.",
-            "Increases the damage done by your Arcane and Nature spells by 4%.",
-            "Increases the damage done by your Arcane and Nature spells by 6%.",
-            "Increases the damage done by your Arcane and Nature spells by 8%.",
-            "Increases the damage done by your Arcane and Nature spells by 10%."
-          ],
-          "confidence": "confirmed",
-          "prereq": null,
-          "status": "changed",
-          "icon": "spell_nature_moonglow",
-          "classic": {
-            "status": "changed",
-            "tree": "Balance",
-            "tier": 6,
-            "col": 2,
-            "maxRank": 5,
-            "text": "Increases the damage done by your Starfire, Moonfire and Wrath spells by 2%."
-          },
-          "passive": true
-        },
-        {
           "id": "balance_moonkin_form",
           "name": "Moonkin Form",
           "tier": 7,
           "col": 2,
           "maxRank": 1,
           "ranks": [
-            "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+            "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -384,6 +303,81 @@
           },
           "passive": false,
           "cost": "35% of base mana | Instant"
+        },
+        {
+          "id": "balance_starlight_wrath",
+          "name": "Starlight Wrath",
+          "tier": 1,
+          "col": 2,
+          "maxRank": 5,
+          "ranks": [
+            "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
+            "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
+          ],
+          "confidence": "confirmed",
+          "prereq": null,
+          "status": "changed",
+          "icon": "spell_nature_abolishmagic",
+          "classic": {
+            "status": "changed",
+            "tree": "Balance",
+            "tier": 1,
+            "col": 1,
+            "maxRank": 5,
+            "text": "Reduces the cast time of your Wrath spell by 0.1 sec.",
+            "renamedFrom": "Improved Wrath"
+          },
+          "passive": true
+        },
+        {
+          "id": "balance_moon_and_stars",
+          "name": "Moon and Stars",
+          "tier": 2,
+          "col": 2,
+          "maxRank": 2,
+          "ranks": [
+            "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
+            "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
+          ],
+          "confidence": "confirmed",
+          "prereq": null,
+          "status": "changed",
+          "icon": "spell_nature_starfall",
+          "classic": {
+            "status": "changed",
+            "tree": "Balance",
+            "tier": 2,
+            "col": 2,
+            "maxRank": 5,
+            "text": "Increases the damage and critical strike chance of your Moonfire spell by 2%.",
+            "renamedFrom": "Improved Moonfire"
+          },
+          "passive": true
+        },
+        {
+          "id": "balance_dreamstate",
+          "name": "Dreamstate",
+          "tier": 6,
+          "col": 2,
+          "maxRank": 5,
+          "ranks": [
+            "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
+            "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
+          ],
+          "confidence": "confirmed",
+          "prereq": null,
+          "status": "new",
+          "icon": "ability_druid_dreamstate",
+          "classic": {
+            "status": "new"
+          },
+          "passive": true
         }
       ]
     },
