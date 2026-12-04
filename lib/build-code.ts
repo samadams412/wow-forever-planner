@@ -24,7 +24,7 @@ function orderedTalents(classData: ClassTalentData) {
 // (pre-versioning) code -- no new characters needed in the format, just
 // one more segment, so codes stay plain base36+"-" and drop safely into
 // any URL segment or the OG image route's path with no escaping questions.
-const CURRENT_VERSION = 10;
+const CURRENT_VERSION = 11;
 
 // One base36 digit per talent (max rank is well under 36), trees separated by "-".
 export function encodeBuild(classData: ClassTalentData, ranks: RankState): string {
@@ -62,26 +62,33 @@ export function decodeBuild(classData: ClassTalentData, code: string): RankState
       // likewise older snapshots of Warrior Fury and Shaman Elemental win.
       // Every version below 10 predates the 2026-11-11 reshape (V9_TREE_ORDER);
       // older snapshots of Warrior Fury and Rogue Combat/Subtlety win.
+      // Every version below 11 predates the 2026-12-03 Druid Balance reshape
+      // (V10_TREE_ORDER); no older versioned snapshot freezes that tree.
       const orders = mergeOrders(
-        V9_TREE_ORDER,
-        version < 9
+        V10_TREE_ORDER,
+        version < 10
           ? mergeOrders(
-              V8_TREE_ORDER,
-              version < 8
+              V9_TREE_ORDER,
+              version < 9
                 ? mergeOrders(
-                    V7_TREE_ORDER,
-                    version < 7
+                    V8_TREE_ORDER,
+                    version < 8
                       ? mergeOrders(
-                          V6_TREE_ORDER,
-                          version < 3
-                            ? mergeOrders(V5_TREE_ORDER, V2_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
-                            : version < 4
-                              ? mergeOrders(V5_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
-                              : version < 5
-                                ? mergeOrders(V5_TREE_ORDER, V4_TREE_ORDER)
-                                : version < 6
-                                  ? V5_TREE_ORDER
-                                  : {}
+                          V7_TREE_ORDER,
+                          version < 7
+                            ? mergeOrders(
+                                V6_TREE_ORDER,
+                                version < 3
+                                  ? mergeOrders(V5_TREE_ORDER, V2_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
+                                  : version < 4
+                                    ? mergeOrders(V5_TREE_ORDER, V3_TREE_ORDER, V4_TREE_ORDER)
+                                    : version < 5
+                                      ? mergeOrders(V5_TREE_ORDER, V4_TREE_ORDER)
+                                      : version < 6
+                                        ? V5_TREE_ORDER
+                                        : {}
+                              )
+                            : {}
                         )
                       : {}
                   )
@@ -308,6 +315,12 @@ const LEGACY_ID_TRANSLATION: Record<string, string | null> = {
   elemental_elemental_mastery: "elemental_lightning_mastery",
   // Removed 2026-11-11, server hotfixes of 3-10 Nov (see V9_TREE_ORDER below).
   fury_raging_blows: null,
+  // Druid Balance, server hotfix 2026-11-25 (see V10_TREE_ORDER below). The
+  // vendor calls the first two renames (classic.renamed); Dreamstate is a
+  // new talent in Moonfury's cell, so Moonfury's points are refunded.
+  balance_improved_wrath: "balance_starlight_wrath",
+  balance_improved_moonfire: "balance_moon_and_stars",
+  balance_moonfury: null,
 };
 
 // Keys above are class-agnostic, but a removed id can still be live in
@@ -1137,6 +1150,39 @@ const V9_TREE_ORDER: Record<string, Record<string, string[]>> = {
   },
 };
 
+// --- v10 tree shape (2026-11-11 .. 2026-12-03) --------------------------------
+//
+// The 2026-12-03 sync (talentsforever snapshot of 2026-11-27, server hotfix of
+// 25 Nov) put three different talents in Druid Balance's existing cells:
+// Improved Wrath -> Starlight Wrath, Improved Moonfire -> Moon and Stars,
+// Moonfury -> Dreamstate. The positions are unchanged but the ids are not.
+//
+// V10_TREE_ORDER freezes that tree's tier/col-sorted id order as it stood at
+// CURRENT_VERSION 10 (generated from the talent files at commit 1a2b56ee).
+// Never edit after the fact, same rule as the other frozen orders above.
+const V10_TREE_ORDER: Record<string, Record<string, string[]>> = {
+  druid: {
+    Balance: [
+      "balance_improved_wrath",
+      "balance_genesis",
+      "balance_moonglow",
+      "balance_improved_moonfire",
+      "balance_natures_majesty",
+      "balance_natures_reach",
+      "balance_improved_entangling_roots",
+      "balance_natures_splendor",
+      "balance_insect_swarm",
+      "balance_vengeance",
+      "balance_improved_starfire",
+      "balance_overgrowth",
+      "balance_natures_grace",
+      "balance_eclipse",
+      "balance_moonfury",
+      "balance_moonkin_form",
+    ],
+  },
+};
+
 type FrozenOrders = Record<string, Record<string, string[]>>;
 function mergeOrders(...orders: FrozenOrders[]): FrozenOrders {
   const out: FrozenOrders = {};
@@ -1193,7 +1239,8 @@ function decodeLegacyBuild(classData: ClassTalentData, treeCodes: string[]): Ran
       V6_TREE_ORDER[classData.class]?.[tree.name] ??
       V7_TREE_ORDER[classData.class]?.[tree.name] ??
       V8_TREE_ORDER[classData.class]?.[tree.name] ??
-      V9_TREE_ORDER[classData.class]?.[tree.name];
+      V9_TREE_ORDER[classData.class]?.[tree.name] ??
+      V10_TREE_ORDER[classData.class]?.[tree.name];
     const order = legacyOrder ?? orderedTalents(classData)[i].map((t) => t.id);
     const treeCode = treeCodes[i] ?? "";
     order.forEach((oldId, j) => {

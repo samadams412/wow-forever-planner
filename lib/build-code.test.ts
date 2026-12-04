@@ -28,7 +28,7 @@ test("encodeBuild -> decodeBuild round-trips a current-version build", () => {
     protection_shield_slam: 1,
   };
   const code = encodeBuild(warrior, ranks);
-  assert.match(code, /^10-/); // CURRENT_VERSION
+  assert.match(code, /^11-/); // CURRENT_VERSION
   assert.deepEqual(decodeBuild(warrior, code), ranks);
 });
 
@@ -305,4 +305,36 @@ test("decodeBuild (version 9 code) follows the 2026-11-11 column swaps and drops
     subtlety_dirty_deeds: 2,
     subtlety_ghostly_strike: 1,
   });
+});
+
+const druid = JSON.parse(
+  fs.readFileSync(path.join(import.meta.dirname, "..", "data", "talents", "druid.json"), "utf8")
+) as ClassTalentData;
+
+test("decodeBuild (version 10 code) carries the Balance renames, refunds Moonfury, clamps Improved Starfire", () => {
+  // V10_TREE_ORDER.druid.Balance: 0 = improved_wrath (-> starlight_wrath),
+  // 3 = improved_moonfire (-> moon_and_stars), 9 = vengeance (needs 2 there),
+  // 10 = improved_starfire (5 -> 2 ranks), 14 = moonfury (removed), 15 = moonkin_form.
+  // Without the frozen order, Moonfury's 5 points would land on Dreamstate (same cell).
+  assert.deepEqual(decodeBuild(druid, ["10", "5002000005500051", "", ""].join("-")), {
+    balance_starlight_wrath: 5,
+    balance_moon_and_stars: 2,
+    balance_vengeance: 5,
+    balance_improved_starfire: 2,
+    balance_moonkin_form: 1,
+  });
+});
+
+test("decodeBuild (version 10 code) leaves classes untouched by the 12-03 sync as they were", () => {
+  const ranks = {
+    arms_improved_rend: 3,
+    arms_deep_wounds: 3,
+    fury_death_wish: 1,
+    fury_bloodthirst: 1,
+    protection_shield_specialization: 5,
+    protection_concussion_blow: 1,
+    protection_shield_slam: 1,
+  };
+  const v10 = encodeBuild(warrior, ranks).replace(/^11-/, "10-");
+  assert.deepEqual(decodeBuild(warrior, v10), ranks);
 });
