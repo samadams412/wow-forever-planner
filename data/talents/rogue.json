@@ -317,7 +317,7 @@
           "col": 2,
           "maxRank": 1,
           "ranks": [
-            "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+            "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
           ],
           "confidence": "confirmed",
           "prereq": {
@@ -751,9 +751,9 @@
           "col": 4,
           "maxRank": 3,
           "ranks": [
-            "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
             "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
-            "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+            "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+            "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -1241,7 +1241,7 @@
           "col": 3,
           "maxRank": 1,
           "ranks": [
-            "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+            "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
           ],
           "confidence": "confirmed",
           "prereq": {
@@ -1290,11 +1290,11 @@
           "col": 3,
           "maxRank": 5,
           "ranks": [
-            "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
-            "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+            "Grants your Shank ability a 20% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+            "Grants your Shank ability a 40% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+            "Grants your Shank ability a 60% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+            "Grants your Shank ability a 80% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+            "Grants your Shank ability a 100% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy."
           ],
           "confidence": "confirmed",
           "prereq": null,

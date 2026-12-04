@@ -756,11 +756,11 @@
           "col": 4,
           "maxRank": 5,
           "ranks": [
-            "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
-            "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
-            "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
-            "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
-            "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+            "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+            "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+            "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+            "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+            "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
           ],
           "confidence": "confirmed",
           "prereq": null,
@@ -831,7 +831,7 @@
           "col": 2,
           "maxRank": 1,
           "ranks": [
-            "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+            "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
           ],
           "confidence": "confirmed",
           "prereq": {

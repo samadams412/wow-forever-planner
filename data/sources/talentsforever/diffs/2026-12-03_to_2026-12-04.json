@@ -1,0 +1,415 @@
+{
+  "oldPath": "data/sources/talentsforever/talentsforever-2026-12-03.json",
+  "newPath": "data/sources/talentsforever/talentsforever-2026-12-04.json",
+  "oldLabel": "2026-12-03",
+  "newLabel": "2026-12-04",
+  "talents": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "className": "Paladin",
+        "treeName": "Holy",
+        "name": "Holy Shock",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally."
+            ],
+            "new": [
+              "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Paladin",
+        "treeName": "Protection",
+        "name": "Improved Righteous Fury",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "While Righteous Fury is active, all damage taken is reduced by 3%.",
+              "While Righteous Fury is active, all damage taken is reduced by 6%.",
+              "While Righteous Fury is active, all damage taken is reduced by 9%."
+            ],
+            "new": [
+              "While Righteous Fury is active, all damage taken is reduced by 4%.",
+              "While Righteous Fury is active, all damage taken is reduced by 8%.",
+              "While Righteous Fury is active, all damage taken is reduced by 12%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Hunter",
+        "treeName": "Beast Mastery",
+        "name": "Summon Hawk",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Command a hawk to dive-bomb your targeted enemy, dealing 32 plus 5% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+            ],
+            "new": [
+              "Command a hawk to dive-bomb your targeted enemy, dealing 24 plus 4% of your Ranged Attack Power Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Hunter",
+        "treeName": "Marksmanship",
+        "name": "Lone Wolf",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "You deal 20% increased damage with all attacks while you do not have an active pet."
+            ],
+            "new": [
+              "You deal 15% increased damage with all attacks while you do not have an active pet."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Hunter",
+        "treeName": "Marksmanship",
+        "name": "Trueshot Aura",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+            ],
+            "new": [
+              "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Assassination",
+        "name": "Mutilate",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+            ],
+            "new": [
+              "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Combat",
+        "name": "Aggression",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+            ],
+            "new": [
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+              "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Subtlety",
+        "name": "Hemorrhage",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+            ],
+            "new": [
+              "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Subtlety",
+        "name": "Boot Knife",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
+              "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
+              "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
+              "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
+              "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+            ],
+            "new": [
+              "Grants your Shank ability a 20% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 40% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 60% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 80% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 100% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Priest",
+        "treeName": "Shadow",
+        "name": "Improved Mind Flay",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
+              "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage."
+            ],
+            "new": [
+              "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+              "Each instance of damage of Mind Flay deals 25% more damage than its previous instance of damage."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Priest",
+        "treeName": "Shadow",
+        "name": "Shadow Weaving",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+              "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+              "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+            ],
+            "new": [
+              "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+              "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+              "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Shaman",
+        "treeName": "Elemental",
+        "name": "Call of Thunder",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%."
+            ],
+            "new": [
+              "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%, and reduces their Mana cost by 50%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Shaman",
+        "treeName": "Elemental",
+        "name": "Lightning Mastery",
+        "fieldChanges": [
+          {
+            "field": "cost",
+            "old": "Instant | 3 min cooldown",
+            "new": "Instant | 2 min cooldown",
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Shaman",
+        "treeName": "Enhancement",
+        "name": "Maelstrom Weapon",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute."
+            ],
+            "new": [
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. Also increases your spell hit chance by 1%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 6%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute. Also increases your spell hit chance by 3%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 9%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute. Also increases your spell hit chance by 5%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 12%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute. Also increases your spell hit chance by 7%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. Also increases your spell hit chance by 9%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Druid",
+        "treeName": "Feral Combat",
+        "name": "Lacerate",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+            ],
+            "new": [
+              "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Druid",
+        "treeName": "Feral Combat",
+        "name": "Natural Reaction",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+            ],
+            "new": [
+              "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+              "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      }
+    ],
+    "newFields": [],
+    "removedArrayAdded": [],
+    "removedArrayRemoved": []
+  },
+  "legacy": {
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "newFields": []
+  },
+  "spellbooks": {
+    "added": [],
+    "removed": [],
+    "notesChanges": []
+  },
+  "spellDesc": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      "Paladin|Holy Shock|Rank 1",
+      "Paladin|Holy Shock|Rank 2",
+      "Paladin|Holy Shock|Rank 3",
+      "Paladin|Holy Shock|Rank 4",
+      "Paladin|Righteous Fury|",
+      "Paladin|Seal of Fury|Rank 1",
+      "Paladin|Seal of Fury|Rank 2",
+      "Paladin|Seal of Fury|Rank 3",
+      "Paladin|Seal of Fury|Rank 4",
+      "Paladin|Seal of Fury|Rank 5",
+      "Paladin|Seal of Fury|Rank 6",
+      "Paladin|Seal of Fury|Rank 7",
+      "Hunter|Summon Hawk|Rank 1",
+      "Hunter|Summon Hawk|Rank 2",
+      "Hunter|Summon Hawk|Rank 3",
+      "Hunter|Summon Hawk|Rank 4",
+      "Hunter|Arcane Shot|Rank 1",
+      "Hunter|Arcane Shot|Rank 2",
+      "Hunter|Arcane Shot|Rank 3",
+      "Hunter|Arcane Shot|Rank 4",
+      "Hunter|Arcane Shot|Rank 5",
+      "Hunter|Arcane Shot|Rank 6",
+      "Hunter|Arcane Shot|Rank 7",
+      "Hunter|Arcane Shot|Rank 8",
+      "Hunter|Hunter's Mark|Rank 1",
+      "Hunter|Hunter's Mark|Rank 2",
+      "Hunter|Hunter's Mark|Rank 3",
+      "Hunter|Hunter's Mark|Rank 4",
+      "Hunter|Trueshot Aura|Rank 1",
+      "Hunter|Trueshot Aura|Rank 2",
+      "Hunter|Trueshot Aura|Rank 3",
+      "Hunter|Trueshot Aura|Rank 4",
+      "Hunter|Trueshot Aura|Rank 5",
+      "Hunter|Volley|Rank 1",
+      "Hunter|Volley|Rank 2",
+      "Hunter|Volley|Rank 3",
+      "Rogue|Mutilate|Rank 1",
+      "Rogue|Mutilate|Rank 2",
+      "Rogue|Mutilate|Rank 3",
+      "Rogue|Hemorrhage|",
+      "Shaman|Lightning Mastery|",
+      "Druid|Lacerate|Rank 1",
+      "Druid|Lacerate|Rank 2",
+      "Druid|Lacerate|Rank 3",
+      "Druid|Lacerate|Rank 4",
+      "Druid|Lacerate|Rank 5"
+    ],
+    "newFields": []
+  },
+  "opaque": {
+    "racials": {
+      "changed": false,
+      "newFields": []
+    },
+    "class_racials": {
+      "changed": false,
+      "newFields": []
+    },
+    "class_abilities": {
+      "changed": false,
+      "newFields": []
+    }
+  }
+}
