@@ -116,7 +116,13 @@ in that folder). **Outputs:** `data/talents/<class>.json`, `data/racials.json`,
    - add `LEGACY_ID_TRANSLATION` entries: removed → `null`, renamed or moved
      tree → new id (points carry over);
    - wire the new snapshot into `decodeBuild`'s merge chain (older snapshots of
-     the same tree win) and the legacy fallback;
+     the same tree win) and the legacy fallback. The new frozen order applies to
+     **every** older version, not just the previous one: a tree no older
+     snapshot freezes otherwise decodes v1…v(n-1) codes against the live order;
+   - a swap in the **same cell** still needs the bump (2026-12-03 Druid
+     Balance: Moonfury → Dreamstate kept row 6 col 2; without the bump old
+     points silently moved onto Dreamstate). Also note the version is global:
+     the bump hides old `?order=` panels for every class;
    - add a decode test for the old version in `lib/build-code.test.ts`, and
      update the `^<version>-` assertion in the round-trip test;
    - don't run `npx prettier` on `lib/build-code.ts`: the repo has no

@@ -28,13 +28,14 @@ and update this file only for rules or architecture that changed.
 Forensic history: `03-Handoffs/project-history/2026-09-30-claude-md-archive.md`
 and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
 
-## Current state (2026-11-11)
-- Talent planner (9 classes, build codes v10), raid comp, reference section
+## Current state (2026-12-03)
+- Talent planner (9 classes, build codes v11), raid comp, reference section
   (racials, legacy perks, spellbooks, dungeons and loot, professions, crafting
   calculator, items, quests, world map), Beta Wrapped, blog: live.
-- Data: talents/spellbooks/racials from talentsforever 2026-11-11 (live build
-  1.60.1.70888 plus the 10 Nov hotfixes, all read from the game; the vendor's
-  `source` lines still say 70755, see Data-Sync-Runbook §1.2; no talent is
+- Data: talents/spellbooks/racials from talentsforever 2026-12-03 (vendor
+  `generated` 2026-11-27: live build 1.60.1.70888 plus server hotfixes up to
+  25 Nov, all read from the game; the vendor's `source` lines still say 70755,
+  its Legacy line says 71139, see Data-Sync-Runbook §1.2; no talent is
   `estimated`); items from foreverchanges 1.60.1.70888
   (22,300 items; quests 5,729); map data from client extract 70009. The 5
   launch dungeons have rosters and quests but no loot yet (foreverchanges
@@ -45,13 +46,11 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
   Roadmap → "Partially built".
 - No relational database: static JSON + MDX; Upstash Redis only for build
   tracking.
-- `origin/main` is at `ae5b036b` (pushed 2026-11-03). Branch
-  `talent-sync-2026-11-11` adds two commits (docs, header `z-30`) and the
-  **uncommitted** 11-11 talent sync and 11-11 item sync, both awaiting the
-  owner's review (`03-Handoffs/talents/2026-11-11-full-launch-talentsforever-sync.md`,
-  `03-Handoffs/data-pipeline/2026-11-11-full-launch-item-sync.md`; each lists
-  its own files).
-  Vercel deploys are live again (paid plan): a push to `main` ships.
+- `origin/main` (pushed 2026-12-04) has the talentsforever 12-03 sync: Druid
+  Balance reshape → build codes v11 (`V10_TREE_ORDER`), plus the guild recipe
+  export. Research: `docs/research/talentsforever-refresh-2026-12-03.md`;
+  session note: `03-Handoffs/talents/2026-12-03-talentsforever-sync-applied.md`.
+  Vercel deploys are live (paid plan): a push to `main` ships.
 
 ## Standing rules
 - **No runtime-variable or full-file disk reads in server code.** Never read
@@ -109,11 +108,11 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
 
 ### Build codes (`lib/build-code.ts`)
 Positional: one base36 digit per talent, tier then col order, trees joined by
-`-`, with a leading version segment (currently **10**). Any change to a tree's
+`-`, with a leading version segment (currently **11**). Any change to a tree's
 membership **or order** needs a version bump, or old links decode onto the
 wrong talents.
 - Older versions decode against frozen orders `LEGACY_TREE_ORDER`,
-  `V2`…`V9_TREE_ORDER`, merged **per tree** (`mergeOrders`; an older snapshot of
+  `V2`…`V10_TREE_ORDER`, merged **per tree** (`mergeOrders`; an older snapshot of
   the same tree wins), then `LEGACY_ID_TRANSLATION` (removed → `null`; renamed
   or moved tree → new id), clamp to `maxRank`, and `repairPrereqs` drops points
   whose prereq is no longer met.
@@ -240,6 +239,11 @@ shared components. Steps use a functional `setIndex`. Banner dismissal key:
   (`scripts/lib/profession-item-resolver.js`, first match wins, `new.json`
   first). Unverified leveling paths render under `LevelingUnderConstruction`;
   verify by adding the id to `LEVELING_VERIFIED_PROFESSION_IDS`.
+- **Guild recipe export:** `npm run export:guild-recipes`
+  (`scripts/export-guild-recipes.js`, read-only) writes every recipe the
+  profession pages show (8 crafting catalogs plus Mining's smelting) to
+  `exports/guild-recipes/` (gitignored): `recipes.csv`/`.json`,
+  `recipe-reagents.csv`, `README.md`. Rerun after a profession or item rebuild.
 - **Sources** (`data/sources/`): talentsforever (dated, immutable snapshots),
   foreverchanges (items with archive/diffs, dungeon data, quests), wowtbc,
   wowhead, client-db2. See `data/sources/README.md`.
