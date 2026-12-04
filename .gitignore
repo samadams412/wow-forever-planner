@@ -105,3 +105,6 @@ data/sources/client-db2/*/zone-grid-*.bin
 .vercel
 .env*
 !.env.example
+
+# Local data exports (scripts/export-guild-recipes.js)
+/exports/

@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --test"
+    "test": "node --test",
+    "export:guild-recipes": "node scripts/export-guild-recipes.js"
   },
   "dependencies": {
     "@pinta365/blp": "npm:@jsr/pinta365__blp@^0.2.0",
