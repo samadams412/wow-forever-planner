@@ -1,0 +1,324 @@
+{
+  "oldPath": "data/sources/talentsforever/talentsforever-2026-12-04.json",
+  "newPath": "data/sources/talentsforever/talentsforever-2026-12-10.json",
+  "oldLabel": "2026-12-04",
+  "newLabel": "2026-12-10",
+  "talents": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "className": "Paladin",
+        "treeName": "Holy",
+        "name": "Oath of Light",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time."
+            ],
+            "new": [
+              "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Paladin",
+        "treeName": "Protection",
+        "name": "Holy Shield",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+            ],
+            "new": [
+              "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Hunter",
+        "treeName": "Survival",
+        "name": "Strider Kick",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+            ],
+            "new": [
+              "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Assassination",
+        "name": "Mutilate",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
+            ],
+            "new": [
+              "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Combat",
+        "name": "Dual Wield Specialization",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases the damage done by your off-hand weapon by 25%.",
+              "Increases the damage done by your off-hand weapon by 50%."
+            ],
+            "new": [
+              "Increases the damage done by your off-hand weapon by 50%.",
+              "Increases the damage done by your off-hand weapon by 100%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Rogue",
+        "treeName": "Subtlety",
+        "name": "Boot Knife",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Grants your Shank ability a 20% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 40% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 60% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 80% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy.",
+              "Grants your Shank ability a 100% chance to add 2 Combo Points to the target. When it triggers, your next Finishing Move also costs 10 less Energy."
+            ],
+            "new": [
+              "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+              "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+              "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+              "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+              "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Priest",
+        "treeName": "Shadow",
+        "name": "Improved Mind Flay",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+              "Each instance of damage of Mind Flay deals 25% more damage than its previous instance of damage."
+            ],
+            "new": [
+              "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+              "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Shaman",
+        "treeName": "Elemental",
+        "name": "Call of Thunder",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%, and reduces their Mana cost by 50%."
+            ],
+            "new": [
+              "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Shaman",
+        "treeName": "Enhancement",
+        "name": "Maelstrom Weapon",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute. Also increases your spell hit chance by 1%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 6%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute. Also increases your spell hit chance by 3%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 9%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute. Also increases your spell hit chance by 5%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 12%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute. Also increases your spell hit chance by 7%.",
+              "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. Also increases your spell hit chance by 9%."
+            ],
+            "new": [
+              "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec. Activates about 6 times per minute.",
+              "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec. Activates about 7 times per minute.",
+              "Increases your chance to hit with spells by 5% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec. Activates about 8 times per minute.",
+              "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec. Activates about 9 times per minute.",
+              "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      },
+      {
+        "className": "Druid",
+        "treeName": "Feral Combat",
+        "name": "Thick Hide",
+        "fieldChanges": [
+          {
+            "field": "desc",
+            "old": [
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 1.33 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+            ],
+            "new": [
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+              "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+            ],
+            "trivial": false
+          }
+        ],
+        "allTrivial": false
+      }
+    ],
+    "newFields": [],
+    "removedArrayAdded": [],
+    "removedArrayRemoved": []
+  },
+  "legacy": {
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "newFields": []
+  },
+  "spellbooks": {
+    "added": [],
+    "removed": [],
+    "notesChanges": []
+  },
+  "spellDesc": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      "Paladin|Holy Shock|Rank 1",
+      "Paladin|Holy Shock|Rank 2",
+      "Paladin|Holy Shock|Rank 3",
+      "Paladin|Holy Shock|Rank 4",
+      "Paladin|Oath of Light|",
+      "Paladin|Holy Shield|Rank 1",
+      "Paladin|Holy Shield|Rank 2",
+      "Paladin|Holy Shield|Rank 3",
+      "Paladin|Holy Shield|Rank 4",
+      "Paladin|Righteous Fury|",
+      "Paladin|Seal of Fury|Rank 1",
+      "Paladin|Seal of Fury|Rank 2",
+      "Paladin|Seal of Fury|Rank 3",
+      "Paladin|Seal of Fury|Rank 4",
+      "Paladin|Seal of Fury|Rank 5",
+      "Paladin|Seal of Fury|Rank 6",
+      "Paladin|Seal of Fury|Rank 7",
+      "Hunter|Summon Hawk|Rank 1",
+      "Hunter|Summon Hawk|Rank 2",
+      "Hunter|Summon Hawk|Rank 3",
+      "Hunter|Summon Hawk|Rank 4",
+      "Hunter|Arcane Shot|Rank 1",
+      "Hunter|Arcane Shot|Rank 2",
+      "Hunter|Arcane Shot|Rank 3",
+      "Hunter|Arcane Shot|Rank 4",
+      "Hunter|Arcane Shot|Rank 5",
+      "Hunter|Arcane Shot|Rank 6",
+      "Hunter|Arcane Shot|Rank 7",
+      "Hunter|Arcane Shot|Rank 8",
+      "Hunter|Hunter's Mark|Rank 1",
+      "Hunter|Hunter's Mark|Rank 2",
+      "Hunter|Hunter's Mark|Rank 3",
+      "Hunter|Hunter's Mark|Rank 4",
+      "Hunter|Trueshot Aura|Rank 1",
+      "Hunter|Trueshot Aura|Rank 2",
+      "Hunter|Trueshot Aura|Rank 3",
+      "Hunter|Trueshot Aura|Rank 4",
+      "Hunter|Trueshot Aura|Rank 5",
+      "Hunter|Volley|Rank 1",
+      "Hunter|Volley|Rank 2",
+      "Hunter|Volley|Rank 3",
+      "Hunter|Strider Kick|",
+      "Rogue|Eviscerate|Rank 1",
+      "Rogue|Eviscerate|Rank 2",
+      "Rogue|Eviscerate|Rank 3",
+      "Rogue|Eviscerate|Rank 4",
+      "Rogue|Eviscerate|Rank 5",
+      "Rogue|Eviscerate|Rank 6",
+      "Rogue|Eviscerate|Rank 7",
+      "Rogue|Eviscerate|Rank 8",
+      "Rogue|Eviscerate|Rank 9",
+      "Rogue|Garrote|Rank 1",
+      "Rogue|Garrote|Rank 2",
+      "Rogue|Garrote|Rank 3",
+      "Rogue|Garrote|Rank 4",
+      "Rogue|Garrote|Rank 5",
+      "Rogue|Garrote|Rank 6",
+      "Rogue|Mutilate|Rank 1",
+      "Rogue|Mutilate|Rank 2",
+      "Rogue|Mutilate|Rank 3",
+      "Rogue|Rupture|Rank 1",
+      "Rogue|Rupture|Rank 2",
+      "Rogue|Rupture|Rank 3",
+      "Rogue|Rupture|Rank 4",
+      "Rogue|Rupture|Rank 5",
+      "Rogue|Rupture|Rank 6",
+      "Rogue|Hemorrhage|",
+      "Shaman|Lightning Mastery|",
+      "Druid|Lacerate|Rank 1",
+      "Druid|Lacerate|Rank 2",
+      "Druid|Lacerate|Rank 3",
+      "Druid|Lacerate|Rank 4",
+      "Druid|Lacerate|Rank 5"
+    ],
+    "newFields": []
+  },
+  "opaque": {
+    "racials": {
+      "changed": false,
+      "newFields": []
+    },
+    "class_racials": {
+      "changed": false,
+      "newFields": []
+    },
+    "class_abilities": {
+      "changed": false,
+      "newFields": []
+    }
+  }
+}

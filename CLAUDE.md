@@ -32,11 +32,10 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
 - Talent planner (9 classes, build codes v11), raid comp, reference section
   (racials, legacy perks, spellbooks, dungeons and loot, professions, crafting
   calculator, items, quests, world map), Beta Wrapped, blog: live.
-- Data: talents/spellbooks/racials from talentsforever 2026-12-04 (vendor
-  `generated` 2026-12-04: live build 1.60.1.70888 plus server hotfixes up to
-  25 Nov read from the game, plus 16 talents and 46 tooltips taken from
-  Blizzard's 4 Dec notes ahead of the game data, positions unchanged, so kept
-  `confirmed`; the vendor's `source` lines still say 70755,
+- Data: talents/spellbooks/racials from talentsforever 2026-12-10 (vendor
+  `generated` 2026-12-08: live build 1.60.1.70888 plus server hotfixes up to
+  4 Dec, all read from the game; no notes-only entries left; the vendor's
+  `source` lines still say 70755,
   its Legacy line says 71139, see Data-Sync-Runbook §1.2; no talent is
   `estimated`); items from foreverchanges 1.60.1.70888
   (22,300 items; quests 5,729); map data from client extract 70009. The 5
@@ -48,10 +47,12 @@ and `2026-10-31-claude-md-archive.md` (the full pre-trim copy of this file).
   Roadmap → "Partially built".
 - No relational database: static JSON + MDX; Upstash Redis only for build
   tracking.
-- `origin/main` (pushed 2026-12-04) has the talentsforever 12-03 sync (Druid
+- `origin/main` (pushed 2026-12-10) has the talentsforever 12-03 sync (Druid
   Balance reshape → build codes v11, `V10_TREE_ORDER`), the guild recipe
   export, and the 12-04 sync (text and numbers only, no build-code bump;
-  session note `03-Handoffs/talents/2026-12-04-talentsforever-notes-sync.md`). Research: `docs/research/talentsforever-refresh-2026-12-03.md`;
+  session note `03-Handoffs/talents/2026-12-04-talentsforever-notes-sync.md`).
+  The 12-10 sync (4 Dec hotfix read from the game; text and numbers only) is
+  session note `03-Handoffs/talents/2026-12-10-talentsforever-hotfix-sync.md`. Research: `docs/research/talentsforever-refresh-2026-12-03.md`;
   session note: `03-Handoffs/talents/2026-12-03-talentsforever-sync-applied.md`.
   Vercel deploys are live (paid plan): a push to `main` ships.
 

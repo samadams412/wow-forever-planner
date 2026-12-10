@@ -531,7 +531,7 @@
       "name": "Oath of Light",
       "kind": "talent",
       "source": "Talent · Holy, row 4",
-      "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time.",
       "icon": "spell_holy_greaterblessingoflight"
     }
   ],
@@ -629,7 +629,7 @@
       "name": "Holy Shield",
       "kind": "talent",
       "source": "Talent · Protection, row 5",
-      "description": "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+      "description": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
       "icon": "spell_holy_blessingofprotection"
     },
     {
@@ -988,6 +988,22 @@
       "icon": "ability_whirlwind"
     }
   ],
+  "hunter:survival_strider_kick": [
+    {
+      "name": "Aimed Shot",
+      "kind": "spell",
+      "source": "Hunter spell, rank 6",
+      "description": "An aimed shot that increases ranged damage by 350. Aimed Shot shares its cooldown with Multi-Shot.",
+      "icon": "inv_spear_07"
+    },
+    {
+      "name": "Multi-Shot",
+      "kind": "spell",
+      "source": "Hunter spell",
+      "description": "Fires several missiles, hitting 3 targets. Multi-Shot shares its cooldown with Aimed Shot.",
+      "icon": "ability_upgrademoonglaive"
+    }
+  ],
   "hunter:survival_lacerating_strikes": [
     {
       "name": "Mongoose Bite",
@@ -1032,7 +1048,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     },
     {
@@ -1087,7 +1103,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     },
     {
@@ -1131,14 +1147,14 @@
       "name": "Eviscerate",
       "kind": "spell",
       "source": "Rogue spell, rank 9",
-      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
       "icon": "ability_rogue_eviscerate"
     },
     {
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1165,14 +1181,14 @@
       "name": "Rupture",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
       "icon": "ability_rogue_rupture"
     },
     {
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     }
   ],
@@ -1197,7 +1213,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1249,7 +1265,7 @@
       "name": "Eviscerate",
       "kind": "spell",
       "source": "Rogue spell, rank 9",
-      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
       "icon": "ability_rogue_eviscerate"
     }
   ],
@@ -1265,7 +1281,7 @@
       "name": "Eviscerate",
       "kind": "spell",
       "source": "Rogue spell, rank 9",
-      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
       "icon": "ability_rogue_eviscerate"
     }
   ],
@@ -1274,7 +1290,7 @@
       "name": "Eviscerate",
       "kind": "spell",
       "source": "Rogue spell, rank 9",
-      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 224-332 damage\n 2 points: 394-502 damage\n 3 points: 564-672 damage\n 4 points: 734-842 damage\n 5 points: 904-1,012 damage",
+      "description": "Finishing move that causes damage per combo point, increased by Attack Power:\n 1 point : 249-369 damage\n 2 points: 438-558 damage\n 3 points: 627-747 damage\n 4 points: 816-936 damage\n 5 points: 1,005-1,125 damage",
       "icon": "ability_rogue_eviscerate"
     },
     {
@@ -1349,7 +1365,7 @@
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     },
     {
@@ -1363,7 +1379,7 @@
       "name": "Mutilate",
       "kind": "talent",
       "source": "Talent · Assassination, row 7",
-      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 36 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
       "icon": "ability_rogue_deadlybrew"
     }
   ],
@@ -1420,7 +1436,7 @@
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     },
     {
@@ -1443,7 +1459,7 @@
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     },
     {
@@ -1468,7 +1484,7 @@
       "name": "Rupture",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
       "icon": "ability_rogue_rupture"
     }
   ],
@@ -1484,7 +1500,7 @@
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     }
   ],
@@ -1493,14 +1509,14 @@
       "name": "Rupture",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
       "icon": "ability_rogue_rupture"
     },
     {
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     }
   ],
@@ -1518,14 +1534,14 @@
       "name": "Garrote",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Garrote the enemy, causing 552 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
+      "description": "Garrote the enemy, causing 654 damage over 18 sec, increased by your Attack Power. Must be stealthed and behind the target. Awards 1 combo point.",
       "icon": "ability_rogue_garrote"
     },
     {
       "name": "Rupture",
       "kind": "spell",
       "source": "Rogue spell, rank 6",
-      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 159 damage over 8 secs\n 2 points: 222 damage over 10 secs\n 3 points: 295 damage over 12 secs\n 4 points: 377 damage over 14 secs\n 5 points: 469 damage over 16 secs",
+      "description": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point:\n 1 point : 186 damage over 8 secs\n 2 points: 261 damage over 10 secs\n 3 points: 346 damage over 12 secs\n 4 points: 443 damage over 14 secs\n 5 points: 551 damage over 16 secs",
       "icon": "ability_rogue_rupture"
     },
     {
