@@ -19,7 +19,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         // AI-training crawlers, plus MJ12bot and Amazonbot: heavy crawl
         // volume (2026-10-19 audit) with no search value for this site.
-        userAgent: ["GPTBot", "ClaudeBot", "CCBot", "Bytespider", "MJ12bot", "Amazonbot"],
+        // meta-webindexer: ~12% of CDN requests (16K / 12 h, 2026-12-13).
+        userAgent: ["GPTBot", "ClaudeBot", "CCBot", "Bytespider", "MJ12bot", "Amazonbot", "meta-webindexer"],
         disallow: "/",
       },
     ],
