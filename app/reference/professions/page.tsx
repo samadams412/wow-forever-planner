@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import InTheWorksCard from "@/components/professions/InTheWorksCard";
 import { getAllProfessionSummaries } from "@/lib/profession-recipes";
@@ -44,7 +44,7 @@ export default function ProfessionsPage() {
             );
           }
           return (
-            <Link
+            <IntentLink
               key={profession.id}
               href={`/reference/professions/${profession.id}`}
               className="group flex items-center gap-4 rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent hover:bg-surface-hover"
@@ -63,7 +63,7 @@ export default function ProfessionsPage() {
                   {profession.recipeCount} recipes -- leveling guide available
                 </p>
               </div>
-            </Link>
+            </IntentLink>
           );
         })}
       </div>
@@ -91,7 +91,7 @@ export default function ProfessionsPage() {
                 );
               }
               return (
-                <Link
+                <IntentLink
                   key={profession.id}
                   href={`/reference/professions/${profession.id}`}
                   className="group flex items-center gap-4 rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent hover:bg-surface-hover"
@@ -108,7 +108,7 @@ export default function ProfessionsPage() {
                     <h2 className="font-medium text-foreground group-hover:text-accent">{profession.name}</h2>
                     <p className="mt-0.5 text-xs text-foreground-muted">{profession.itemCount} nodes/bands</p>
                   </div>
-                </Link>
+                </IntentLink>
               );
             })}
           </div>

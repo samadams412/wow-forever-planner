@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import ItemsTable from "@/components/reference/ItemsTable";
 import ItemsSearchInput from "@/components/reference/ItemsSearchInput";
@@ -144,7 +144,7 @@ export default async function ItemsPage({
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
         <div className="inline-flex flex-wrap rounded border border-border bg-surface p-0.5 text-xs">
           {STATUS_TABS.map((tab) => (
-            <Link
+            <IntentLink
               key={tab.value}
               href={buildHref({ ...baseFilters, status: tab.value })}
               className={`rounded-sm px-2 py-1 transition-colors ${
@@ -152,23 +152,23 @@ export default async function ItemsPage({
               }`}
             >
               {tab.label} <span className="text-foreground-muted">{counts[tab.value].toLocaleString()}</span>
-            </Link>
+            </IntentLink>
           ))}
         </div>
         <ItemsSearchInput initialValue={q} placeholder="Search by name or item ID..." />
       </div>
 
       <div className="mt-2 inline-flex flex-wrap items-center gap-1 rounded border border-border bg-surface p-0.5 text-xs">
-        <Link
+        <IntentLink
           href={buildHref({ ...baseFilters, rarity: undefined })}
           className={`rounded-sm px-2 py-1 font-medium transition-colors ${
             rarity === undefined ? "bg-accent/20 text-accent" : "text-foreground-muted hover:text-foreground"
           }`}
         >
           Any rarity
-        </Link>
+        </IntentLink>
         {RARITY_VALUES.map((value) => (
-          <Link
+          <IntentLink
             key={value}
             href={buildHref({ ...baseFilters, rarity: value })}
             // Colored whether active or not -- matching the WoW-standard
@@ -181,7 +181,7 @@ export default async function ItemsPage({
             }`}
           >
             {ITEM_QUALITY_NAME[value]}
-          </Link>
+          </IntentLink>
         ))}
       </div>
 
@@ -275,7 +275,7 @@ export default async function ItemsPage({
               Apply
             </button>
             {hasRangeFilter && (
-              <Link
+              <IntentLink
                 href={buildHref({
                   ...baseFilters,
                   dungeon: undefined,
@@ -287,7 +287,7 @@ export default async function ItemsPage({
                 className="text-foreground-muted underline hover:text-foreground"
               >
                 Clear advanced filters
-              </Link>
+              </IntentLink>
             )}
           </form>
 
@@ -303,12 +303,12 @@ export default async function ItemsPage({
           {result.pageCount > 1 && (
             <nav className="mt-4 flex items-center justify-between border-t border-border pt-4">
               {result.page > 1 ? (
-                <Link
+                <IntentLink
                   href={buildHref({ ...baseFilters, page: result.page - 1 })}
                   className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
                 >
                   &larr; Previous
-                </Link>
+                </IntentLink>
               ) : (
                 <div />
               )}
@@ -316,12 +316,12 @@ export default async function ItemsPage({
                 Page <strong className="text-foreground">{result.page}</strong> of {result.pageCount}
               </span>
               {result.page < result.pageCount ? (
-                <Link
+                <IntentLink
                   href={buildHref({ ...baseFilters, page: result.page + 1 })}
                   className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
                 >
                   Next &rarr;
-                </Link>
+                </IntentLink>
               ) : (
                 <div />
               )}

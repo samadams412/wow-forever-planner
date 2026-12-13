@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { createPortal } from "react-dom";
 import { useEffect, useRef } from "react";
 import { useHoverTooltip } from "@/lib/use-hover-tooltip";
@@ -171,14 +171,14 @@ export default function LootItemPill({
           // iconOnly drops the visible name (and with it, the name's own
           // Link) -- put the link on the icon itself instead so the item
           // is still reachable by click, not just by hover.
-          return iconOnly && itemHref ? <Link href={itemHref}>{iconEl}</Link> : iconEl;
+          return iconOnly && itemHref ? <IntentLink href={itemHref}>{iconEl}</IntentLink> : iconEl;
         })()}
       {!iconOnly && (
         <span className={stacked ? "flex min-w-0 flex-col leading-tight" : "contents"}>
           {itemHref ? (
-            <Link href={itemHref} className={`hover:underline ${stacked ? "block whitespace-nowrap" : ""}`}>
+            <IntentLink href={itemHref} className={`hover:underline ${stacked ? "block whitespace-nowrap" : ""}`}>
               {nameEl}
-            </Link>
+            </IntentLink>
           ) : (
             <span className={stacked ? "block whitespace-nowrap" : ""}>{nameEl}</span>
           )}

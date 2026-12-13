@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import LootItemPill from "@/components/reference/LootItemPill";
 import { MoneyRewardRow, RewardPill } from "@/components/reference/RewardPills";
 import { formatRequiredClasses, formatRequiredProfession, formatRequiredRaces } from "@/lib/quest-requirements";
@@ -36,7 +36,7 @@ type SortProps = {
   sortHref: (key: QuestSortKey) => string;
 };
 
-// A plain Link (no client JS/state) that navigates to this column's sort
+// A plain IntentLink (no state of its own) that navigates to this column's sort
 // href -- same server-rendered-navigation pattern as the page's own
 // location-kind tabs and pagination links. Shows an ascending/descending
 // arrow only on the currently active column.
@@ -44,12 +44,12 @@ function SortableHeader({ label, sortKey, sort, dir, sortHref }: { label: string
   const active = sort === sortKey;
   return (
     <th className="px-3 py-2 font-semibold" aria-sort={active ? (dir === "asc" ? "ascending" : "descending") : "none"}>
-      <Link href={sortHref(sortKey)} className="inline-flex items-center gap-1 hover:text-foreground">
+      <IntentLink href={sortHref(sortKey)} className="inline-flex items-center gap-1 hover:text-foreground">
         {label}
         <span className={`text-[9px] ${active ? "text-accent" : "text-foreground-muted/40"}`}>
           {active ? (dir === "asc" ? "▲" : "▼") : "▲"}
         </span>
-      </Link>
+      </IntentLink>
     </th>
   );
 }
@@ -119,9 +119,9 @@ export default function QuestsTable({ quests, sort, dir, sortHref }: { quests: Q
             {quests.map((quest) => (
               <tr key={quest.id} className="border-b border-border/60 last:border-b-0 even:bg-surface/40">
                 <td className="px-3 py-1.5 text-foreground">
-                  <Link href={questHref(quest)} className="hover:text-accent hover:underline">
+                  <IntentLink href={questHref(quest)} className="hover:text-accent hover:underline">
                     {quest.name}
-                  </Link>
+                  </IntentLink>
                 </td>
                 <td className="px-3 py-1.5 text-foreground-muted">{quest.level ?? "--"}</td>
                 <td className="px-3 py-1.5 text-foreground-muted">{quest.requiredLevel ?? "--"}</td>
@@ -152,9 +152,9 @@ export default function QuestsTable({ quests, sort, dir, sortHref }: { quests: Q
         {quests.map((quest) => (
           <div key={quest.id} className="rounded-lg border border-border bg-surface p-3">
             <div className="flex items-center justify-between gap-2">
-              <Link href={questHref(quest)} className="text-sm font-medium text-foreground hover:text-accent hover:underline">
+              <IntentLink href={questHref(quest)} className="text-sm font-medium text-foreground hover:text-accent hover:underline">
                 {quest.name}
-              </Link>
+              </IntentLink>
               <span className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${SIDE_BADGE[quest.side]}`}>
                 {quest.side === "Both" ? "Both" : quest.side}
               </span>

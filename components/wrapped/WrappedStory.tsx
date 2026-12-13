@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { X } from "lucide-react";
 import { LazyMotion, MotionConfig, domAnimation, m, useReducedMotion } from "motion/react";
 import CornerBracket from "@/components/site/CornerBracket";
@@ -145,13 +145,13 @@ export default function WrappedStory({ edition, classes }: { edition: WrappedEdi
               <p className="sr-only" aria-live="polite">
                 Slide {index + 1} of {slides.length}
               </p>
-              <Link
+              <IntentLink
                 href="/"
                 aria-label="Close"
                 className="absolute right-2 top-6 z-20 p-2 text-foreground-muted hover:text-foreground sm:hidden"
               >
                 <X className="h-5 w-5" />
-              </Link>
+              </IntentLink>
 
               {/* Press feedback: a faint wash on the side about to be used. */}
               <m.div

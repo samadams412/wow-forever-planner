@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Image from "next/image";
 
 export default function NotFound() {
@@ -44,27 +44,27 @@ export default function NotFound() {
           hasn&apos;t been built yet.
         </p>
 
-        <Link
+        <IntentLink
           href="/"
           className="mt-7 inline-block rounded-lg bg-accent px-5 py-2.5 font-medium text-background transition-colors hover:bg-accent-hover"
           data-cursor="hearth"
         >
           Back to camp
-        </Link>
+        </IntentLink>
 
         <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-foreground-muted">
-          <Link href="/planner" className="hover:text-accent hover:underline">
+          <IntentLink href="/planner" className="hover:text-accent hover:underline">
             Planner
-          </Link>
-          <Link href="/reference" className="hover:text-accent hover:underline">
+          </IntentLink>
+          <IntentLink href="/reference" className="hover:text-accent hover:underline">
             Reference
-          </Link>
-          <Link href="/guides" className="hover:text-accent hover:underline">
+          </IntentLink>
+          <IntentLink href="/guides" className="hover:text-accent hover:underline">
             Guides
-          </Link>
-          <Link href="/blog" className="hover:text-accent hover:underline">
+          </IntentLink>
+          <IntentLink href="/blog" className="hover:text-accent hover:underline">
             Blog
-          </Link>
+          </IntentLink>
         </div>
       </div>
 

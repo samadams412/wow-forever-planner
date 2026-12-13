@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import LootItemPill from "@/components/reference/LootItemPill";
 import { MoneyRewardRow, RewardPill } from "@/components/reference/RewardPills";
 import type { Quest } from "@/lib/dungeon-loot";
@@ -44,12 +44,12 @@ export default function QuestCard({
     <div>
       <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
         {href ? (
-          <Link
+          <IntentLink
             href={`${href}?from=${encodeURIComponent(`/reference/dungeons/loot/${dungeonId}`)}&fromLabel=${encodeURIComponent(dungeonName)}`}
             className={`font-medium text-foreground underline decoration-dotted hover:text-accent ${compact ? "text-xs" : "text-sm"}`}
           >
             {quest.name}
-          </Link>
+          </IntentLink>
         ) : (
           <span className={`font-medium text-foreground ${compact ? "text-xs" : "text-sm"}`}>{quest.name}</span>
         )}

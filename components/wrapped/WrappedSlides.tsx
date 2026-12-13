@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { animate, m, useReducedMotion } from "motion/react";
 import { CLASS_TEXT_SHADOW } from "@/lib/class-text";
 import type { WrappedClassId, WrappedSlide } from "@/lib/beta-wrapped";
@@ -334,12 +334,12 @@ function CloserSlide({ slide, onShare, shareLabel }: { slide: SlideOf<"closer">;
       </h2>
       <p className="max-w-[18rem] text-[15px] leading-snug text-foreground">{slide.body}</p>
       <div className="flex flex-col gap-2">
-        <Link
+        <IntentLink
           href={slide.cta.href}
           className="bg-accent px-4 py-3 text-center font-semibold text-background transition-colors hover:bg-accent-hover"
         >
           {slide.cta.label} →
-        </Link>
+        </IntentLink>
         <button
           type="button"
           onClick={onShare}

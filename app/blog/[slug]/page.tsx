@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getAllPosts, getPost } from "@/lib/blog";
@@ -69,7 +69,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <h2 className="font-heading text-lg font-medium text-foreground">Other Posts</h2>
           <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {otherPosts.slice(0, 2).map((other) => (
-              <Link
+              <IntentLink
                 key={other.slug}
                 href={`/blog/${other.slug}`}
                 className="group flex items-center justify-between rounded-lg border border-foreground/10 p-4 transition-colors hover:border-accent/50 hover:bg-accent/5"
@@ -80,7 +80,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <span className="text-sm text-foreground-muted/70 transition-transform group-hover:translate-x-0.5 shrink-0 ml-2">
                   &rarr;
                 </span>
-              </Link>
+              </IntentLink>
             ))}
           </div>
         </section>

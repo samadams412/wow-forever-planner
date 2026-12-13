@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Image from "next/image";
 import { getAllGuides } from "@/lib/guides";
 import Card from "@/components/site/Card";
@@ -89,7 +89,7 @@ export default function GuidesPage() {
             <p className="text-sm text-foreground-muted pt-2">No guides published yet -- check back soon.</p>
           ) : (
             guides.map((guide) => (
-              <Link
+              <IntentLink
                 key={guide.slug}
                 href={`/guides/${guide.slug}`}
                 className="block rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent hover:bg-surface-hover"
@@ -118,7 +118,7 @@ export default function GuidesPage() {
                     ))}
                   </div>
                 )}
-              </Link>
+              </IntentLink>
             ))
           )}
         </div>

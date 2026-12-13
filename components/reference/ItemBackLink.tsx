@@ -1,6 +1,6 @@
 "use client";
 import { Suspense } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { useSearchParams } from "next/navigation";
 
 // The item page's back link. It reads ?from= on the client, so app/items/[itemId]
@@ -19,9 +19,9 @@ function BackLinkInner({ fallbackHref, fallbackLabel }: { fallbackHref: string; 
   const backHref = from && from.startsWith("/") && !from.startsWith("//") ? from : fallbackHref;
   const backLabel = from && fromLabel ? fromLabel : fallbackLabel;
   return (
-    <Link href={backHref} className={LINK_CLASS}>
+    <IntentLink href={backHref} className={LINK_CLASS}>
       &larr; Back to {backLabel}
-    </Link>
+    </IntentLink>
   );
 }
 
@@ -29,9 +29,9 @@ export default function ItemBackLink(props: { fallbackHref: string; fallbackLabe
   return (
     <Suspense
       fallback={
-        <Link href={props.fallbackHref} className={LINK_CLASS}>
+        <IntentLink href={props.fallbackHref} className={LINK_CLASS}>
           &larr; Back to {props.fallbackLabel}
-        </Link>
+        </IntentLink>
       }
     >
       <BackLinkInner {...props} />

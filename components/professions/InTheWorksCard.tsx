@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { mediumIconUrl } from "@/lib/wow-data";
 
 // Quick-glance marker on the Professions listing for a profession whose
@@ -43,12 +43,12 @@ export default function InTheWorksCard({
         </div>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs">
-        <Link href="/contact" className="text-foreground-muted transition-colors hover:text-accent">
+        <IntentLink href="/contact" className="text-foreground-muted transition-colors hover:text-accent">
           Leveling 1 to 300 guide coming soon. Send feedback &rarr;
-        </Link>
-        <Link href={`/reference/professions/${id}`} className="text-accent hover:underline">
+        </IntentLink>
+        <IntentLink href={`/reference/professions/${id}`} className="text-accent hover:underline">
           {browseLabel} &rarr;
-        </Link>
+        </IntentLink>
       </div>
     </div>
   );

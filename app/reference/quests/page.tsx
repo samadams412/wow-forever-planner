@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import QuestsTable from "@/components/reference/QuestsTable";
 import ItemsSearchInput from "@/components/reference/ItemsSearchInput";
@@ -138,7 +138,7 @@ export default async function QuestsPage({
                 dungeonActive={locationKind === "dungeon" || dungeon !== undefined}
               />
             ) : (
-              <Link
+              <IntentLink
                 key={tab.value}
                 href={buildHref({ ...baseFilters, locationKind: tab.value })}
                 className={`rounded-sm px-2 py-1 transition-colors ${
@@ -146,7 +146,7 @@ export default async function QuestsPage({
                 }`}
               >
                 {tab.label} <span className="text-foreground-muted">{counts[tab.value].toLocaleString()}</span>
-              </Link>
+              </IntentLink>
             ),
           )}
         </div>
@@ -163,7 +163,7 @@ export default async function QuestsPage({
           {/* One reset for every filter here (location tab, dungeon, class/race/profession,
               search). Sort and direction are ordering, not filters, so they survive the reset. */}
           {(locationKind !== "all" || dungeon !== undefined || anyRequirementFilter || q !== "") && (
-            <Link
+            <IntentLink
               href={buildHref({
                 sort,
                 dir,
@@ -173,7 +173,7 @@ export default async function QuestsPage({
               className="rounded border border-border bg-surface px-2.5 py-1.5 text-xs font-semibold text-foreground-muted transition-colors hover:border-accent hover:text-foreground"
             >
               Clear filters
-            </Link>
+            </IntentLink>
           )}
         </div>
       </div>
@@ -188,12 +188,12 @@ export default async function QuestsPage({
       {result.pageCount > 1 && (
         <nav className="mt-4 flex items-center justify-between border-t border-border pt-4">
           {result.page > 1 ? (
-            <Link
+            <IntentLink
               href={buildHref({ ...baseFilters, page: result.page - 1 })}
               className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
             >
               &larr; Previous
-            </Link>
+            </IntentLink>
           ) : (
             <div />
           )}
@@ -201,12 +201,12 @@ export default async function QuestsPage({
             Page <strong className="text-foreground">{result.page}</strong> of {result.pageCount}
           </span>
           {result.page < result.pageCount ? (
-            <Link
+            <IntentLink
               href={buildHref({ ...baseFilters, page: result.page + 1 })}
               className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
             >
               Next &rarr;
-            </Link>
+            </IntentLink>
           ) : (
             <div />
           )}

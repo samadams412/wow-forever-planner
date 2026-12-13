@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { ItemLinkSourceProvider } from "@/components/reference/ItemLinkSource";
 import LootItemPill from "@/components/reference/LootItemPill";
 import { friz, morpheus } from "@/components/reference/quest-fonts";
@@ -59,12 +59,12 @@ export default function QuestJournal({
         <p className={`${friz.className} mt-2 text-center text-sm text-(--ink2)`}>
           {quest.locationName ? (
             quest.locationContinent && quest.locationZoneId !== null ? (
-              <Link
+              <IntentLink
                 href={`/reference/map/${quest.locationContinent}#sel=zone:${quest.locationZoneId}`}
                 className="underline decoration-dotted hover:opacity-80"
               >
                 {quest.locationName}
-              </Link>
+              </IntentLink>
             ) : (
               quest.locationName
             )

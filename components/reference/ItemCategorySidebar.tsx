@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 
 // Left-side category filter for /reference/items, matching the profession
 // pages' own ProfessionCategorySidebar layout/styling (a vertical list,
@@ -26,7 +26,7 @@ export default function ItemCategorySidebar({
 }) {
   return (
     <nav className="flex shrink-0 flex-row flex-wrap gap-1 sm:w-56 sm:flex-col sm:flex-nowrap sm:gap-0.5">
-      <Link
+      <IntentLink
         href={buildHref(undefined)}
         className={`grid grid-cols-[1fr_auto] items-baseline gap-x-2 rounded px-2.5 py-1.5 text-sm transition-colors ${
           active === undefined ? "bg-accent/20 text-accent" : "text-foreground-muted hover:bg-surface-hover hover:text-foreground"
@@ -34,9 +34,9 @@ export default function ItemCategorySidebar({
       >
         <span>All categories</span>
         <span className="text-xs text-foreground-muted">{totalCount.toLocaleString()}</span>
-      </Link>
+      </IntentLink>
       {categoryValues.map((value) => (
-        <Link
+        <IntentLink
           key={value}
           href={buildHref(value)}
           // Grid, not a flex row, so a name long enough to wrap keeps the
@@ -51,7 +51,7 @@ export default function ItemCategorySidebar({
         >
           <span>{categoryNames[value]}</span>
           <span className="shrink-0 text-xs text-foreground-muted">{(counts[value] ?? 0).toLocaleString()}</span>
-        </Link>
+        </IntentLink>
       ))}
     </nav>
   );

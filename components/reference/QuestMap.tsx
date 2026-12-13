@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { Maximize2, X } from "lucide-react";
 import PanZoomViewport from "@/components/reference/PanZoomViewport";
 import type { QuestMapGroup } from "@/lib/quests";
@@ -99,12 +99,12 @@ export default function QuestMap({
 
       <p className="mt-1.5 text-center text-xs text-[#e8dcc0]/80">
         {group.continent ? (
-          <Link
+          <IntentLink
             href={`/reference/map/${group.continent}#sel=zone:${group.zoneId}`}
             className="underline decoration-dotted hover:opacity-80"
           >
             Open {group.zoneName} on the world map
-          </Link>
+          </IntentLink>
         ) : (
           group.zoneName
         )}

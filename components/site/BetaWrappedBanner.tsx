@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { X } from "lucide-react";
 
 const STORAGE_KEY = "forevercraft:beta-wrapped-banner-dismissed";
@@ -38,9 +38,9 @@ export default function BetaWrappedBanner() {
     <div className="absolute inset-x-0 top-0 z-10 border-b border-accent/40 bg-surface/85 backdrop-blur-sm">
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2 text-sm">
         <span className="hidden font-heading text-xs font-bold tracking-wide text-accent sm:inline">New</span>
-        <Link href="/beta-wrapped" className="min-w-0 flex-1 text-foreground hover:text-accent">
+        <IntentLink href="/beta-wrapped" className="min-w-0 flex-1 text-foreground hover:text-accent">
           <span className="font-semibold text-accent">Beta Wrapped:</span> six weeks of beta changes, one tap at a time →
-        </Link>
+        </IntentLink>
         <button
           type="button"
           onClick={dismiss}

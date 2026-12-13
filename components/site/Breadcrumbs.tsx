@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 
 export type Crumb = {
   label: string;
@@ -20,9 +20,9 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
               </span>
             )}
             {item.href && !isLast ? (
-              <Link href={item.href} className="shrink-0 hover:text-foreground hover:underline">
+              <IntentLink href={item.href} className="shrink-0 hover:text-foreground hover:underline">
                 {item.label}
-              </Link>
+              </IntentLink>
             ) : (
               <span
                 title={item.truncate ? item.label : undefined}

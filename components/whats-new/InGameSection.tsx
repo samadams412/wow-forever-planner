@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { useState, type ReactNode } from "react";
 import { mediumIconUrl, CLASS_ICON, classLabel } from "@/lib/wow-data";
 import type { PatchBuild } from "@/lib/patch-notes";
@@ -227,9 +227,9 @@ function BuildCard({ build, isLatest }: { build: PatchBuild; isLatest: boolean }
                           {p.links && (
                             <span className="ml-1.5 inline-flex flex-wrap gap-x-2">
                               {p.links.map((l) => (
-                                <Link key={l.href} href={l.href} className="text-accent hover:underline">
+                                <IntentLink key={l.href} href={l.href} className="text-accent hover:underline">
                                   {l.label}
-                                </Link>
+                                </IntentLink>
                               ))}
                             </span>
                           )}

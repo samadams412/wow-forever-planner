@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import DungeonsTimeline from "@/components/reference/DungeonsTimeline";
 import DungeonLevelRangesMobile from "@/components/reference/DungeonLevelRangesMobile";
@@ -61,9 +61,9 @@ export default function DungeonsPage() {
 
       <p className="mt-4 text-sm text-foreground-muted">
         Looking for what actually drops?{" "}
-        <Link href="/reference/dungeons/loot" className="text-accent hover:underline">
+        <IntentLink href="/reference/dungeons/loot" className="text-accent hover:underline">
           Boss-by-boss dungeon loot tables
-        </Link>
+        </IntentLink>
         .
       </p>
     </main>

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Image from "next/image";
 import { GitBranch, BookOpen, Compass, PenLine } from "lucide-react";
 import Card from "@/components/site/Card";
@@ -105,12 +105,12 @@ export default function Home() {
               Card.tsx uses -- this button sits over the hero photo, so its
               hover state has to stay translucent same as its resting state
               instead of going solid. */}
-          <Link
+          <IntentLink
             href="/planner"
             className="relative flex items-center justify-center rounded-lg bg-surface/80 px-5 py-2.5 font-medium text-accent backdrop-blur-sm transition-colors hover:bg-surface-hover/85"
           >
             Start planning →
-          </Link>
+          </IntentLink>
         </div>
 
         <div className="mt-8 grid gap-3 sm:grid-cols-2">

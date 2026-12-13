@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { FACTION_BADGE_CLASS } from "@/components/reference/QuestCard";
 import type { Quest } from "@/lib/dungeon-loot";
 
@@ -101,9 +101,9 @@ export default function QuestGiversTable({
                         return (
                           <li key={quest.id} className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
                             {href ? (
-                              <Link href={href} className="text-sky-300 hover:text-accent hover:underline">
+                              <IntentLink href={href} className="text-sky-300 hover:text-accent hover:underline">
                                 {quest.name}
-                              </Link>
+                              </IntentLink>
                             ) : (
                               <span className="text-foreground">{quest.name}</span>
                             )}

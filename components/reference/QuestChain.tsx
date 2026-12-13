@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { ArrowDown, ArrowUp } from "lucide-react";
 import type { QuestChainQuest, QuestChainLink, QuestDetail } from "@/lib/quests";
 import { friz, morpheus } from "@/components/reference/quest-fonts";
@@ -11,9 +11,9 @@ import { mediumIconUrl } from "@/lib/wow-data";
 
 function ChainQuestLink({ link }: { link: QuestChainLink }) {
   return (
-    <Link href={`/quests/${link.id}`} className="underline decoration-dotted hover:text-[#f0c040]">
+    <IntentLink href={`/quests/${link.id}`} className="underline decoration-dotted hover:text-[#f0c040]">
       {link.name}
-    </Link>
+    </IntentLink>
   );
 }
 
@@ -42,18 +42,18 @@ function ChainRow({
             ) : quest.variants ? (
               <span>{quest.name}</span>
             ) : (
-              <Link href={`/quests/${quest.questId}`} className="font-semibold underline decoration-dotted hover:text-[#f0c040]">
+              <IntentLink href={`/quests/${quest.questId}`} className="font-semibold underline decoration-dotted hover:text-[#f0c040]">
                 {quest.name}
-              </Link>
+              </IntentLink>
             )}
             {current && <span className="ml-2 text-[10px] uppercase tracking-wide text-[#c9a961]">This quest</span>}
           </p>
           {quest.variants && (
             <p className={`${friz.className} mt-1 flex flex-wrap gap-x-2 text-xs text-[#e8dcc0]/80`}>
               {quest.variants.map((v) => (
-                <Link key={v.questId} href={`/quests/${v.questId}`} className="underline decoration-dotted hover:text-[#f0c040]">
+                <IntentLink key={v.questId} href={`/quests/${v.questId}`} className="underline decoration-dotted hover:text-[#f0c040]">
                   {v.label}
-                </Link>
+                </IntentLink>
               ))}
             </p>
           )}
@@ -82,24 +82,24 @@ function ChainRow({
           {current && (
             <span className="flex items-center gap-1">
               {prevQuest && (
-                <Link
+                <IntentLink
                   href={`/quests/${prevQuest.id}`}
                   aria-label={`Previous quest: ${prevQuest.name}`}
                   title={`Previous: ${prevQuest.name}`}
                   className="rounded border border-[#8a6d3b]/60 p-1 text-[#c9a961] hover:border-[#c9a961] hover:text-[#f0c040]"
                 >
                   <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
+                </IntentLink>
               )}
               {nextQuest && (
-                <Link
+                <IntentLink
                   href={`/quests/${nextQuest.id}`}
                   aria-label={`Next quest: ${nextQuest.name}`}
                   title={`Next: ${nextQuest.name}`}
                   className="rounded border border-[#8a6d3b]/60 p-1 text-[#c9a961] hover:border-[#c9a961] hover:text-[#f0c040]"
                 >
                   <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
+                </IntentLink>
               )}
             </span>
           )}

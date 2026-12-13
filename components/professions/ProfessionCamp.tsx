@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import LootItemPill from "@/components/reference/LootItemPill";
 import { mediumIconUrl } from "@/lib/wow-data";
 import type { CampSection, CampMilestone } from "@/lib/profession-recipes";
@@ -93,9 +93,9 @@ export default function ProfessionCamp({ camp, professionId }: { camp: CampSecti
                     {perk.prereqName && `, needs a rank in ${perk.prereqName}`}
                   </p>
                 </div>
-                <Link href="/reference/legacy-perks" className="shrink-0 self-center text-xs text-accent hover:underline">
+                <IntentLink href="/reference/legacy-perks" className="shrink-0 self-center text-xs text-accent hover:underline">
                   Plan it &rsaquo;
-                </Link>
+                </IntentLink>
               </li>
             ))}
           </ul>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { notFound } from "next/navigation";
 import { MapPin } from "lucide-react";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
@@ -106,13 +106,13 @@ export default async function DungeonLootDetailPage({ params }: { params: Promis
                 Level {dungeon.levelMin}-{dungeon.levelMax}
               </span>
               {mapHref && (
-                <Link
+                <IntentLink
                   href={mapHref}
                   className="inline-flex items-center gap-1.5 rounded border border-accent/60 bg-accent/10 px-2.5 py-1 text-xs font-semibold text-accent transition-colors hover:bg-accent/20"
                 >
                   <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                   View entrance on map
-                </Link>
+                </IntentLink>
               )}
             </div>
           </div>

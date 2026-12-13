@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 
 // Update this value if the community feedback form changes.
 const GOOGLE_FORM_EMBED_URL =
@@ -47,9 +47,9 @@ export default function ContactPage() {
         By submitting this form, you agree to share the information you enter with Forevercraft and
         Google so we can review and address your feedback or bug report. A contact email is optional
         and will only be used to follow up about your submission. See our{" "}
-        <Link href="/privacy" className="text-accent underline underline-offset-4 hover:text-foreground">
+        <IntentLink href="/privacy" className="text-accent underline underline-offset-4 hover:text-foreground">
           Privacy Policy
-        </Link>
+        </IntentLink>
         .
       </p>
     </main>

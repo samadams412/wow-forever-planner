@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import { getDungeonLootIndex } from "@/lib/dungeon-loot";
 
@@ -52,12 +52,12 @@ export default function DungeonLootIndexPage() {
                 }
               >
                 <td className="px-3 py-2">
-                  <Link
+                  <IntentLink
                     href={`/reference/dungeons/loot/${d.id}`}
                     className="hero-text-accent font-medium [text-shadow:0_1px_2px_rgba(0,0,0,0.8)] hover:underline"
                   >
                     {d.name}
-                  </Link>
+                  </IntentLink>
                   {d.faction && (
                     <span
                       className={`ml-2 rounded px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${FACTION_BADGE_CLASS[d.faction as "Alliance" | "Horde"]}`}

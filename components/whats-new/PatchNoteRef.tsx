@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { createPortal } from "react-dom";
 import { useEffect, useRef } from "react";
 import { useHoverTooltip } from "@/lib/use-hover-tooltip";
@@ -63,9 +63,9 @@ export default function PatchNoteRef({
         // eslint-disable-next-line @next/next/no-img-element
         <img src={mediumIconUrl(refData.icon)} alt="" className="h-5 w-5 shrink-0 rounded-sm" />
       )}
-      <Link href={refData.href} className="font-medium text-foreground hover:underline">
+      <IntentLink href={refData.href} className="font-medium text-foreground hover:underline">
         {label ?? refData.name}
-      </Link>
+      </IntentLink>
       {pos &&
         isClaimed &&
         createPortal(

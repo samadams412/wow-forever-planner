@@ -1,7 +1,7 @@
 "use client";
 
 import { Suspense } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { useSearchParams } from "next/navigation";
 import ProfessionCategorySidebar from "@/components/professions/ProfessionCategorySidebar";
 import ProfessionRecipeSearchInput from "@/components/professions/ProfessionRecipeSearchInput";
@@ -106,26 +106,26 @@ function CraftingView({ data, params }: { data: CraftingProfessionData; params: 
   return (
     <>
       <div className="mt-4 inline-flex flex-wrap rounded border border-border bg-surface p-0.5 text-xs">
-        <Link href={`/reference/professions/${data.id}`} className={viewLinkClass("recipes")}>
+        <IntentLink href={`/reference/professions/${data.id}`} className={viewLinkClass("recipes")}>
           {tabIcon("recipes")}
           Recipes
-        </Link>
+        </IntentLink>
         {data.leveling && (
-          <Link href={`/reference/professions/${data.id}?view=leveling`} className={viewLinkClass("leveling")}>
+          <IntentLink href={`/reference/professions/${data.id}?view=leveling`} className={viewLinkClass("leveling")}>
             {tabIcon("leveling")}
             Leveling 1 to 300
-          </Link>
+          </IntentLink>
         )}
         {data.favorSupported && (
-          <Link href={`/reference/professions/${data.id}?view=favor`} className={viewLinkClass("favor")}>
+          <IntentLink href={`/reference/professions/${data.id}?view=favor`} className={viewLinkClass("favor")}>
             {tabIcon("favor")}
             Merchant&apos;s Favor
-          </Link>
+          </IntentLink>
         )}
-        <Link href={`/reference/professions/${data.id}?view=camp`} className={viewLinkClass("camp")}>
+        <IntentLink href={`/reference/professions/${data.id}?view=camp`} className={viewLinkClass("camp")}>
           {tabIcon("camp")}
           Camp, Skill Rewards and Perks
-        </Link>
+        </IntentLink>
       </div>
 
       {activeView === "recipes" && (
@@ -150,12 +150,12 @@ function CraftingView({ data, params }: { data: CraftingProfessionData; params: 
               {pageCount > 1 && (
                 <nav className="mt-4 flex items-center justify-between border-t border-border pt-4">
                   {activePage > 1 ? (
-                    <Link
+                    <IntentLink
                       href={buildRecipesHref(data.id, activeCategory, activePage - 1, query)}
                       className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
                     >
                       &larr; Previous
-                    </Link>
+                    </IntentLink>
                   ) : (
                     <div />
                   )}
@@ -163,12 +163,12 @@ function CraftingView({ data, params }: { data: CraftingProfessionData; params: 
                     Page <strong className="text-foreground">{activePage}</strong> of {pageCount}
                   </span>
                   {activePage < pageCount ? (
-                    <Link
+                    <IntentLink
                       href={buildRecipesHref(data.id, activeCategory, activePage + 1, query)}
                       className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
                     >
                       Next &rarr;
-                    </Link>
+                    </IntentLink>
                   ) : (
                     <div />
                   )}
@@ -242,13 +242,13 @@ function GatheringView({ catalog, view }: { catalog: GatheringCatalog; view: str
     <>
       <div className="mt-4 inline-flex flex-wrap rounded border border-border bg-surface p-0.5 text-xs">
         {tabs.map((tab) => (
-          <Link
+          <IntentLink
             key={tab.key}
             href={tab.key === tabs[0].key ? `/reference/professions/${catalog.id}` : `/reference/professions/${catalog.id}?view=${tab.key}`}
             className={viewLinkClass(tab.key)}
           >
             {tab.label}
-          </Link>
+          </IntentLink>
         ))}
       </div>
 

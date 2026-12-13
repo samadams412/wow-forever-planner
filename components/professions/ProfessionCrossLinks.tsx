@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { getAllProfessionSummaries } from "@/lib/profession-recipes";
 import { PROFESSION_ICON } from "@/lib/profession-icons";
 import { mediumIconUrl } from "@/lib/wow-data";
@@ -36,7 +36,7 @@ export default function ProfessionCrossLinks({ activeId }: { activeId: string })
               {profession.name}
             </span>
           ) : (
-            <Link
+            <IntentLink
               key={profession.id}
               href={`/reference/professions/${profession.id}`}
               className="flex items-center gap-2 rounded-lg border border-border bg-surface px-3 py-1.5 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
@@ -50,7 +50,7 @@ export default function ProfessionCrossLinks({ activeId }: { activeId: string })
                 />
               )}
               {profession.name}
-            </Link>
+            </IntentLink>
           )
         )}
       </div>

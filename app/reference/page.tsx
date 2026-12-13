@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Image from "next/image";
 import Card from "@/components/site/Card";
 import { mediumIconUrl } from "@/lib/wow-data";
@@ -48,9 +48,9 @@ export default function ReferencePage() {
           <p className="mt-2 max-w-[70ch] text-sm leading-relaxed text-foreground-muted [text-shadow:0_1px_3px_rgba(0,0,0,0.8)]">
             Race and class rules, racials, Legacy Perks, and every class spellbook -- browsable on their own or
             inline as part of the{" "}
-            <Link href="/planner" className="text-accent hover:underline">
+            <IntentLink href="/planner" className="text-accent hover:underline">
               planner
-            </Link>
+            </IntentLink>
             .
           </p>
         </div>

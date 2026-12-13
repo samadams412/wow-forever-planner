@@ -1,6 +1,6 @@
 "use client";
 import { Suspense } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { useSearchParams } from "next/navigation";
 
 export type BlogListItem = {
@@ -37,7 +37,7 @@ function BlogPostListView({ posts: allPosts, currentPage }: { posts: BlogListIte
     <div className="space-y-6">
       <div className="space-y-3">
         {posts.map((post) => (
-          <Link
+          <IntentLink
             key={post.slug}
             href={`/blog/${post.slug}`}
             className="fx-standard-hover block rounded-lg border border-border bg-surface p-4"
@@ -66,7 +66,7 @@ function BlogPostListView({ posts: allPosts, currentPage }: { posts: BlogListIte
                 ))}
               </div>
             )}
-          </Link>
+          </IntentLink>
         ))}
       </div>
 
@@ -74,12 +74,12 @@ function BlogPostListView({ posts: allPosts, currentPage }: { posts: BlogListIte
       {totalPages > 1 && (
         <nav className="flex items-center justify-between border-t border-border pt-6">
           {currentPage > 1 ? (
-            <Link
+            <IntentLink
               href={`/blog?page=${currentPage - 1}`}
               className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
             >
               &larr; Previous Page
-            </Link>
+            </IntentLink>
           ) : (
             <div /> // Spacer to keep layout flex aligned
           )}
@@ -89,12 +89,12 @@ function BlogPostListView({ posts: allPosts, currentPage }: { posts: BlogListIte
           </span>
 
           {currentPage < totalPages ? (
-            <Link
+            <IntentLink
               href={`/blog?page=${currentPage + 1}`}
               className="rounded-lg border border-border bg-surface px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:bg-surface-hover"
             >
               Next Page &rarr;
-            </Link>
+            </IntentLink>
           ) : (
             <div />
           )}

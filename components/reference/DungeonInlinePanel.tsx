@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import BossCard from "@/components/reference/BossCard";
 import BossPortrait from "@/components/reference/BossPortrait";
 import QuestCard from "@/components/reference/QuestCard";
@@ -170,9 +170,9 @@ export default function DungeonInlinePanel({ data, onClose }: { data: DungeonDat
 
           {data.bosses.length > 0 && (
             <div className="border-t border-border px-3 py-2">
-              <Link href={`/reference/dungeons/loot/${data.id}`} className="text-xs text-accent hover:underline">
+              <IntentLink href={`/reference/dungeons/loot/${data.id}`} className="text-xs text-accent hover:underline">
                 Full loot table, {totalItems} item{totalItems === 1 ? "" : "s"}
-              </Link>
+              </IntentLink>
             </div>
           )}
         </div>

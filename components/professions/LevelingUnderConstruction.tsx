@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import type { ReactNode } from "react";
 
 // Wraps a profession's leveling view. Verified paths render untouched. For
@@ -43,9 +43,9 @@ export default function LevelingUnderConstruction({
         <p className="mt-1 text-sm leading-relaxed text-foreground-muted">
           It&apos;s shown below so it can be reviewed, but it&apos;s withheld rather than published as final: the steps and
           numbers haven&apos;t been tested in the beta. Want to help check it?{" "}
-          <Link href="/contact" className="text-accent hover:underline">
+          <IntentLink href="/contact" className="text-accent hover:underline">
             Send feedback &rarr;
-          </Link>
+          </IntentLink>
         </p>
       </div>
 

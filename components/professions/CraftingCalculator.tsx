@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Clipboard, ChevronDown, ChevronRight, Minus, Plus } from "lucide-react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import LootItemPill from "@/components/reference/LootItemPill";
 import LootItemIcon from "@/components/reference/LootItemIcon";
 import { itemQualityColor, mediumIconUrl } from "@/lib/wow-data";
@@ -185,7 +185,7 @@ function MaterialRow({
           <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px] text-foreground-muted">
             <span>Optional craft:</span>
             {optionalProfessions.map((profession) => (
-              <Link
+              <IntentLink
                 key={profession.id}
                 href={`/reference/professions/${profession.id}`}
                 title={`Craft with ${profession.name}`}
@@ -196,7 +196,7 @@ function MaterialRow({
                   <img src={mediumIconUrl(PROFESSION_ICON[profession.id])} alt="" className="h-4 w-4 rounded-sm" />
                 )}
                 {profession.name}
-              </Link>
+              </IntentLink>
             ))}
           </div>
         )}
@@ -232,7 +232,7 @@ function PlanTree({
         <span className="text-xs text-foreground-muted">Need {node.quantity.toLocaleString()}</span>
         {recipe && <span className="text-xs text-foreground-muted">· craft {node.batches}× ({node.output} made)</span>}
         {recipe && isCrossProfession && (
-          <Link
+          <IntentLink
             href={`/reference/professions/${recipe.professionId}`}
             title={`${professionName} recipe: ${recipe.name}`}
             aria-label={`View ${professionName} recipe for ${recipe.name}`}
@@ -243,7 +243,7 @@ function PlanTree({
               <img src={mediumIconUrl(PROFESSION_ICON[recipe.professionId])} alt="" className="h-4 w-4 rounded-sm" />
             )}
             {professionName}
-          </Link>
+          </IntentLink>
         )}
         {node.cycle && <span className="text-xs text-amber-300">· recipe loop; counted as a gathered material</span>}
       </div>
@@ -361,9 +361,9 @@ export default function CraftingCalculator({
   return (
     <>
       <div className="mb-3 flex justify-end">
-        <Link href={`/reference/professions/${selectedProfession.id}`} className="text-sm text-accent hover:underline">
+        <IntentLink href={`/reference/professions/${selectedProfession.id}`} className="text-sm text-accent hover:underline">
           Browse all {selectedProfession.name} recipes →
-        </Link>
+        </IntentLink>
       </div>
       <div className="grid gap-4 lg:grid-cols-[minmax(17rem,0.8fr)_minmax(0,1.6fr)]">
         <section className="h-fit rounded-lg border border-border bg-surface p-4 sm:p-5">
@@ -477,7 +477,7 @@ export default function CraftingCalculator({
                 const ingredients = [...craft.ingredients].map(([key, amount]) => `${amount.toLocaleString()} × ${items[key]?.name ?? key}`).join(", ");
                 return (
                   <li key={craft.key} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
-                    <Link
+                    <IntentLink
                       href={`/reference/professions/${craft.professionId}`}
                       className="inline-flex items-center gap-1.5 text-accent hover:underline"
                       title={`View ${professionName} recipes`}
@@ -487,7 +487,7 @@ export default function CraftingCalculator({
                         <img src={mediumIconUrl(PROFESSION_ICON[craft.professionId])} alt="" className="h-5 w-5 rounded-sm" />
                       )}
                       <span>{professionName}</span>
-                    </Link>
+                    </IntentLink>
                     <span className="text-foreground">{items[craft.recipe.outputKey]?.name ?? craft.recipe.name} ×{craft.quantity.toLocaleString()}</span>
                     {ingredients && <span className="text-xs text-foreground-muted">· uses {ingredients}</span>}
                   </li>

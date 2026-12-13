@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
@@ -56,7 +56,7 @@ export default function SiteHeader() {
   return (
     <header className="relative z-30 border-b border-border bg-surface">
       <div className="relative mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link
+        <IntentLink
           href="/"
           data-cursor="hearth"
           className="flex items-center gap-2 font-heading text-lg font-semibold tracking-wide text-accent"
@@ -64,7 +64,7 @@ export default function SiteHeader() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/logo/gold-talent-tree-transparent.svg" alt="" className="h-7 w-7" />
           Forevercraft
-        </Link>
+        </IntentLink>
         <nav className="hidden items-center gap-5 sm:flex">
           {NAV_LINKS.map((link) => {
             const active = pathname === link.href || pathname.startsWith(`${link.href}/`);
@@ -74,9 +74,9 @@ export default function SiteHeader() {
 
             if (!link.children) {
               return (
-                <Link key={link.href} href={link.href} className={linkClass}>
+                <IntentLink key={link.href} href={link.href} className={linkClass}>
                   {link.label}
-                </Link>
+                </IntentLink>
               );
             }
 
@@ -96,9 +96,9 @@ export default function SiteHeader() {
                   }
                 }}
               >
-                <Link href={link.href} className={linkClass} onClick={() => setOpenDropdown(null)}>
+                <IntentLink href={link.href} className={linkClass} onClick={() => setOpenDropdown(null)}>
                   {link.label}
-                </Link>
+                </IntentLink>
                 <div
                   className={`absolute left-0 top-full z-20 w-56 pt-2 transition-opacity ${
                     isOpen ? "visible opacity-100" : "invisible opacity-0"
@@ -108,7 +108,7 @@ export default function SiteHeader() {
                     {link.children.map((child) => {
                       const childActive = pathname === child.href;
                       return (
-                        <Link
+                        <IntentLink
                           key={child.href}
                           href={child.href}
                           onClick={() => setOpenDropdown(null)}
@@ -128,7 +128,7 @@ export default function SiteHeader() {
                             </div>
                           )}
                           <span className="truncate">{child.label}</span>
-                        </Link>
+                        </IntentLink>
                       );
                     })}
                   </div>
@@ -155,7 +155,7 @@ export default function SiteHeader() {
             const active = pathname === link.href || pathname.startsWith(`${link.href}/`);
             return (
               <div key={link.href} className="flex flex-col gap-2">
-                <Link
+                <IntentLink
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
                   className={`text-sm transition-colors ${
@@ -163,13 +163,13 @@ export default function SiteHeader() {
                   }`}
                 >
                   {link.label}
-                </Link>
+                </IntentLink>
                 {link.children && (
                   <div className="flex flex-col gap-2.5 border-l border-border pl-3">
                     {link.children.map((child) => {
                       const childActive = pathname === child.href;
                       return (
-                        <Link
+                        <IntentLink
                           key={child.href}
                           href={child.href}
                           onClick={() => setMenuOpen(false)}
@@ -189,7 +189,7 @@ export default function SiteHeader() {
                             </div>
                           )}
                           <span className="truncate">{child.label}</span>
-                        </Link>
+                        </IntentLink>
                       );
                     })}
                   </div>

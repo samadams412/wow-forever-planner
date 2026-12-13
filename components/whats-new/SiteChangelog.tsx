@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import type { SiteChangelogEntry } from "@/lib/patch-notes";
 
 function formatDate(iso: string): string {
@@ -27,9 +27,9 @@ export default function SiteChangelog({ entries }: { entries: SiteChangelogEntry
             ))}
           </ul>
           {e.link && (
-            <Link href={e.link.href} className="mt-3 inline-block text-sm text-accent hover:underline">
+            <IntentLink href={e.link.href} className="mt-3 inline-block text-sm text-accent hover:underline">
               {e.link.label} →
-            </Link>
+            </IntentLink>
           )}
         </li>
       ))}

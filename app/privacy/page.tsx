@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -98,9 +98,9 @@ export default function PrivacyPage() {
           </h2>
           <p>
             If you have a privacy question or request, please reach out through our{" "}
-            <Link href="/contact" className="text-accent underline underline-offset-4 hover:text-foreground">
+            <IntentLink href="/contact" className="text-accent underline underline-offset-4 hover:text-foreground">
               feedback and contact form
-            </Link>
+            </IntentLink>
             .
           </p>
         </section>

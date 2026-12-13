@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import { mediumIconUrl } from "@/lib/wow-data";
 
 // Left-side category filter, matching foreverchanges.pro/professions/<id>'s
@@ -114,7 +114,7 @@ export default function ProfessionCategorySidebar({
   };
   return (
     <nav className="flex shrink-0 flex-row flex-wrap gap-1 sm:w-56 sm:flex-col sm:flex-nowrap sm:gap-0.5">
-      <Link
+      <IntentLink
         href={hrefForCategory()}
         className={`grid grid-cols-[1fr_auto] items-baseline gap-x-2 rounded px-2.5 py-1.5 text-sm transition-colors ${
           active === "All" ? "bg-accent/20 text-accent" : "text-foreground-muted hover:bg-surface-hover hover:text-foreground"
@@ -124,9 +124,9 @@ export default function ProfessionCategorySidebar({
         <span className="text-xs text-foreground-muted">
           {Object.values(counts).reduce((n, c) => n + c, 0)}
         </span>
-      </Link>
+      </IntentLink>
       {categories.map((category) => (
-        <Link
+        <IntentLink
           key={category}
           href={hrefForCategory(category)}
           // A grid, not a flex row -- a long name (e.g. Blacksmithing's
@@ -152,7 +152,7 @@ export default function ProfessionCategorySidebar({
             {category}
           </span>
           <span className="shrink-0 text-xs text-foreground-muted">{counts[category] ?? 0}</span>
-        </Link>
+        </IntentLink>
       ))}
     </nav>
   );

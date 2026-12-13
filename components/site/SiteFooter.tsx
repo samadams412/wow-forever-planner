@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/site/IntentLink";
 import ModeToggle from "@/components/site/ModeToggle";
 
 export default function SiteFooter() {
@@ -18,30 +18,30 @@ export default function SiteFooter() {
           className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-end"
         >
           {/* Deliberately low-key: discoverable if you look, not advertised in the nav. */}
-          <Link
+          <IntentLink
             href="/contact"
             className="text-foreground-muted/70 transition-colors hover:text-foreground hover:underline"
           >
             Contact
-          </Link>
-          <Link
+          </IntentLink>
+          <IntentLink
             href="/whats-new"
             className="text-foreground-muted/70 transition-colors hover:text-foreground hover:underline"
           >
             What&apos;s new
-          </Link>
-          <Link
+          </IntentLink>
+          <IntentLink
             href="/beta-wrapped"
             className="text-foreground-muted/70 transition-colors hover:text-foreground hover:underline"
           >
             Beta Wrapped
-          </Link>
-          <Link
+          </IntentLink>
+          <IntentLink
             href="/privacy"
             className="text-foreground-muted/70 transition-colors hover:text-foreground hover:underline"
           >
             Privacy
-          </Link>
+          </IntentLink>
           <ModeToggle />
         </nav>
       </div>
